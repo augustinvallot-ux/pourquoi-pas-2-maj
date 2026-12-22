@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_artifacts"
+	group: ""
+	id: "0DDABD0C266B30A8"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "E23B92D77A4EA232"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "D0F1C763C36F45D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B9B4D826D775EFA5"
+					type: "command"
+					command: "/destins xp add {p} 400"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CC0992E122B62058"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"E23B92D77A4EA232"
+			]
+			tasks: [
+				{
+					id: "2172E70C432FFE2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:power_glove"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C5B5A6C34F02E9F8"
+					type: "command"
+					command: "/destins xp add {p} 600"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "46B2C0A4C0FE9559"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"CC0992E122B62058"
+			]
+			tasks: [
+				{
+					id: "ADB5EC394EBB055F"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:crystal_heart"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "558D22001B57E683"
+					type: "command"
+					command: "/destins xp add {p} 1000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "5E9A373864D9D8A5"
+					type: "command"
+					command: "/destins bonusperso {p} 2 30"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

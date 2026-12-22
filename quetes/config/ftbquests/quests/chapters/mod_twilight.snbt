@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_twilight"
+	group: ""
+	id: "E654FD52F0D52365"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "431FCC33F88E6799"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "19B02BA17FEDDF41"
+					type: "kill"
+					entity: "twilightforest:naga"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "EAB0EC8B348B71EF"
+					type: "command"
+					command: "/destins xp add {p} 800"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DEC6A09C989003C0"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"431FCC33F88E6799"
+			]
+			tasks: [
+				{
+					id: "03D8FA639528254C"
+					type: "kill"
+					entity: "twilightforest:lich"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "11D77E0A517E84BE"
+					type: "command"
+					command: "/destins xp add {p} 1200"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0C3DEFC45F7CC076"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"DEC6A09C989003C0"
+			]
+			tasks: [
+				{
+					id: "B18D77796743D9F6"
+					type: "kill"
+					entity: "twilightforest:minoshroom"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7E8031B2D6E1F351"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FA0A577E0C056A09"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"0C3DEFC45F7CC076"
+			]
+			tasks: [
+				{
+					id: "DDABF4963983C61C"
+					type: "kill"
+					entity: "twilightforest:hydra"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2A5D2AAD24D9CC04"
+					type: "command"
+					command: "/destins xp add {p} 2500"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "2E0F3721724CD288"
+					type: "command"
+					command: "/destins relique hasard {p}"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0C015150BE93835C"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"FA0A577E0C056A09"
+			]
+			tasks: [
+				{
+					id: "A63EC73A7660EE5E"
+					type: "kill"
+					entity: "twilightforest:knight_phantom"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "53D0B2D17BBB0DF8"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D6F538F5C72DE9EF"
+			x: 10.0d
+			y: 0.8d
+			dependencies: [
+				"0C015150BE93835C"
+			]
+			tasks: [
+				{
+					id: "2F35832E3905CB51"
+					type: "kill"
+					entity: "twilightforest:alpha_yeti"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C55C40268FF9A467"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "449C0DDFB1A6C2AD"
+			x: 12.0d
+			y: 0.0d
+			dependencies: [
+				"D6F538F5C72DE9EF"
+			]
+			tasks: [
+				{
+					id: "9C467374974DBC31"
+					type: "kill"
+					entity: "twilightforest:snow_queen"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "E88A4387072F8A3B"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "CAB56C1E9F85FAAC"
+					type: "command"
+					command: "/destins bonusperso {p} 2 30"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

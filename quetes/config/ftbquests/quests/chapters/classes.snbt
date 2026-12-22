@@ -1,0 +1,7863 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classes"
+	group: ""
+	id: "CA75B074FBF65C80"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "AA92CB0336CD2973"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			tasks: [
+				{
+					id: "374C5BD92BE37441"
+					type: "stage"
+					stage: "destins:classe_alchimiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A32B47B5D0B499DB"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "734E981B1B3CAD41"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"AA92CB0336CD2973"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "40F5C3F7110FCBA2"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7DBA22647A4BF31F"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "68BA2CC405A417E7"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"734E981B1B3CAD41"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "C88D4826AA1ED748"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "466DE979FA41FDDA"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "EA4A3A2D499BB8CB"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"68BA2CC405A417E7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "55F3258513CEAA70"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4426D28B2FCF763F"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F2E30256E9803B90"
+			x: 8.0d
+			y: -0.5d
+			dependencies: [
+				"68BA2CC405A417E7"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "0CACB8957ADAB7D5"
+					type: "stage"
+					stage: "destins:specialisation_herboriste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4B01B247D1479AAC"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "783251CB3C851E10"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"68BA2CC405A417E7"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "02E0C6AA8934B70B"
+					type: "stage"
+					stage: "destins:specialisation_empoisonneur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "75BEBE0E9EC8DCE3"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B272297B942151F1"
+			x: 8.0d
+			y: 0.5d
+			dependencies: [
+				"68BA2CC405A417E7"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "2028151F4413339D"
+					type: "stage"
+					stage: "destins:specialisation_transmutateur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "41B97236FAEC01CB"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0CA3BFC3988D0BE0"
+			x: 4.0d
+			y: 0.7d
+			dependencies: [
+				"734E981B1B3CAD41"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68FC689252955F8B"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8372124EDC7E369C"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B615FA6EB00829BF"
+			x: 4.6d
+			y: 0.7d
+			dependencies: [
+				"734E981B1B3CAD41"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2089A9029459A353"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B39E08C959CE2386"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "11F188F178CC34B7"
+			x: 5.2d
+			y: 0.7d
+			dependencies: [
+				"734E981B1B3CAD41"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6DE1533724000F82"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2F2519511195A058"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0B616DA55ECD9D5A"
+			x: 0.0d
+			y: 1.5d
+			invisible: true
+			tasks: [
+				{
+					id: "3FB2DD8E1308C558"
+					type: "stage"
+					stage: "destins:classe_arbaletrier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2DCCB22D0E1CB83B"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DB52EC1B702301F1"
+			x: 2.0d
+			y: 1.5d
+			dependencies: [
+				"0B616DA55ECD9D5A"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "76D89F5302C2EE40"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "63E6775BF0B69452"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "ED593187125469EA"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"DB52EC1B702301F1"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "B089708D0839F6E7"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9DA635DFECACB387"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C683B349A712257B"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"ED593187125469EA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "A68576FBB4E22358"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "EBD59ECDDCDD24D8"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C7424A1A30430010"
+			x: 8.0d
+			y: 1.0d
+			dependencies: [
+				"ED593187125469EA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "6AF58091BF4C359E"
+					type: "stage"
+					stage: "destins:specialisation_pistolero"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "168699124489E32C"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1EF1A083913560C5"
+			x: 8.0d
+			y: 1.5d
+			dependencies: [
+				"ED593187125469EA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "AA7E557838223396"
+					type: "stage"
+					stage: "destins:specialisation_ingenieur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "98FD97EAB1DD45CE"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "36A47A3782D94BFB"
+			x: 8.0d
+			y: 2.0d
+			dependencies: [
+				"ED593187125469EA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "210103E07FBC8F18"
+					type: "stage"
+					stage: "destins:specialisation_chasseur_de_primes"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "74D4052369407851"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DF53C2CEB435B6E7"
+			x: 4.0d
+			y: 2.2d
+			dependencies: [
+				"DB52EC1B702301F1"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "EE675A47D71B7F54"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A26D2F4D73960FB0"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "688D8B10CC410090"
+			x: 4.6d
+			y: 2.2d
+			dependencies: [
+				"DB52EC1B702301F1"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8BE8B4D29FEB2C91"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B0C41D000C99E773"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "44E85D45905A7B7E"
+			x: 5.2d
+			y: 2.2d
+			dependencies: [
+				"DB52EC1B702301F1"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "05DB3B946048297B"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "77443143B6D28361"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "05AEA4E563F6FBE3"
+			x: 0.0d
+			y: 3.0d
+			invisible: true
+			tasks: [
+				{
+					id: "26B29E7708EE232D"
+					type: "stage"
+					stage: "destins:classe_archeologue"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "BCF380BEE0B05404"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1C2634AA17BF697C"
+			x: 2.0d
+			y: 3.0d
+			dependencies: [
+				"05AEA4E563F6FBE3"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "65207FBC49F4836C"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "BD406F9A034EE4A4"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B84ADBE0E59E77AA"
+			x: 4.0d
+			y: 3.0d
+			dependencies: [
+				"1C2634AA17BF697C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "D5F03BD5EDD16DBC"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6B713655EF0732D4"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "31E0C6B1FF96960E"
+			x: 6.0d
+			y: 3.0d
+			dependencies: [
+				"B84ADBE0E59E77AA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "96370895088CDC01"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "ED1B209AC5A50575"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "32E1E281185DC0CC"
+			x: 8.0d
+			y: 2.5d
+			dependencies: [
+				"B84ADBE0E59E77AA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "5C14DB77A830413C"
+					type: "stage"
+					stage: "destins:specialisation_fouilleur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2F94F68CAF9E7804"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A7C8E6A6A5FA9CF5"
+			x: 8.0d
+			y: 3.0d
+			dependencies: [
+				"B84ADBE0E59E77AA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "770E9484105E8DA4"
+					type: "stage"
+					stage: "destins:specialisation_pilleur_de_tombes"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "EE2A5EB556E43971"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CCB109C9B79E6D2A"
+			x: 8.0d
+			y: 3.5d
+			dependencies: [
+				"B84ADBE0E59E77AA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "81E42006F14DEC6E"
+					type: "stage"
+					stage: "destins:specialisation_erudit_des_dieux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0A5CE8F2004B17AC"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F53918739462D03D"
+			x: 4.0d
+			y: 3.7d
+			dependencies: [
+				"1C2634AA17BF697C"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "C14D89BA2598E1F7"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "37A7829D44B68934"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "73429E82762F594F"
+			x: 4.6d
+			y: 3.7d
+			dependencies: [
+				"1C2634AA17BF697C"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5F7C3505C8D8E138"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7804F4372C493A52"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0BC866339FA1589F"
+			x: 5.2d
+			y: 3.7d
+			dependencies: [
+				"1C2634AA17BF697C"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "D993FA9CDAEEC5D9"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C66DAD817DA63B88"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F999EEE35A371BA7"
+			x: 0.0d
+			y: 4.5d
+			invisible: true
+			tasks: [
+				{
+					id: "5D71F199ECA90B4A"
+					type: "stage"
+					stage: "destins:classe_archer"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5337A97637E2DC6C"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "EA9C2D506105D6C7"
+			x: 2.0d
+			y: 4.5d
+			dependencies: [
+				"F999EEE35A371BA7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "013915656EBCE565"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "CB37DB0FAF1F5D23"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A0831FA42E8A96C2"
+			x: 4.0d
+			y: 4.5d
+			dependencies: [
+				"EA9C2D506105D6C7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "A327D4FF56C9C5B6"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "799056EB98FFD14A"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AADD7C7F38DEEC4F"
+			x: 6.0d
+			y: 4.5d
+			dependencies: [
+				"A0831FA42E8A96C2"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "BBDFC04C7DDD374E"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "93DCFD6AE0113F8E"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A088CBF8748A73C3"
+			x: 8.0d
+			y: 4.0d
+			dependencies: [
+				"A0831FA42E8A96C2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "92784699526AB767"
+					type: "stage"
+					stage: "destins:specialisation_ranger"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "991B758B568AA48F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F73931B155F25508"
+			x: 8.0d
+			y: 4.5d
+			dependencies: [
+				"A0831FA42E8A96C2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "175ACBA2A978FC95"
+					type: "stage"
+					stage: "destins:specialisation_sniper"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "73C9C5D7AD3CC4F7"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0CFB5405AD13AB20"
+			x: 8.0d
+			y: 5.0d
+			dependencies: [
+				"A0831FA42E8A96C2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "445EF6E69D261BBF"
+					type: "stage"
+					stage: "destins:specialisation_chasseur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FB57D8C3767997BC"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "68B9AA68A40314DE"
+			x: 4.0d
+			y: 5.2d
+			dependencies: [
+				"EA9C2D506105D6C7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3C2EBC6299EAD551"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "68862781F1D4CB6F"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D581DA1749BF4581"
+			x: 4.6d
+			y: 5.2d
+			dependencies: [
+				"EA9C2D506105D6C7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "93469A3F3C8A619B"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "108CCDC085E6DF46"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "249436F88A9A4B22"
+			x: 5.2d
+			y: 5.2d
+			dependencies: [
+				"EA9C2D506105D6C7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "02ED29D2C9AF8DE1"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "522FDF32AECE66E4"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D5AF413E6F986C06"
+			x: 0.0d
+			y: 6.0d
+			invisible: true
+			tasks: [
+				{
+					id: "25B2986FCED4B2AF"
+					type: "stage"
+					stage: "destins:classe_artificier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "AB0779EB04B2925C"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DD29EB891F74B3FA"
+			x: 2.0d
+			y: 6.0d
+			dependencies: [
+				"D5AF413E6F986C06"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "22043B2E2A883AFA"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D94A40AA92F5B9C4"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B4A3C9C7D63E287F"
+			x: 4.0d
+			y: 6.0d
+			dependencies: [
+				"DD29EB891F74B3FA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "DEF72337DD2EF80F"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "18F9FDFF754081FD"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BC2820A5FAB37897"
+			x: 6.0d
+			y: 6.0d
+			dependencies: [
+				"B4A3C9C7D63E287F"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "C91C30A90469CD5F"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6BCFEF375A8F09BB"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "64FFD34B5D5C7E99"
+			x: 8.0d
+			y: 5.5d
+			dependencies: [
+				"B4A3C9C7D63E287F"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "292A63E3C0D324DD"
+					type: "stage"
+					stage: "destins:specialisation_demolisseur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DBC71923A61AE80B"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "42DD4B8D286A16BF"
+			x: 8.0d
+			y: 6.0d
+			dependencies: [
+				"B4A3C9C7D63E287F"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "5FA8F8FB74D2AA80"
+					type: "stage"
+					stage: "destins:specialisation_pyrotechnicien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F04853BD7B1341A0"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AF81555470D7A223"
+			x: 8.0d
+			y: 6.5d
+			dependencies: [
+				"B4A3C9C7D63E287F"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "EC5BC0D0AE03D839"
+					type: "stage"
+					stage: "destins:specialisation_grenadier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A32607DA79FB5062"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5294E915AFE98D2A"
+			x: 4.0d
+			y: 6.7d
+			dependencies: [
+				"DD29EB891F74B3FA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "49A4DDFF9A6E0AAD"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "CE425E7D020A1FF7"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BB005B8CF9AC25DC"
+			x: 4.6d
+			y: 6.7d
+			dependencies: [
+				"DD29EB891F74B3FA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1C5BFBD63CCAAA3C"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "180533041BD0EC17"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E995E48FD2D6D61F"
+			x: 5.2d
+			y: 6.7d
+			dependencies: [
+				"DD29EB891F74B3FA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "892EED0958F4822E"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "92514D8457CEE7DC"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5FD7F216DCA5C139"
+			x: 0.0d
+			y: 7.5d
+			invisible: true
+			tasks: [
+				{
+					id: "90884F34E89826AB"
+					type: "stage"
+					stage: "destins:classe_barde"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0F2AA1C2445EF491"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2B1512386172CA45"
+			x: 2.0d
+			y: 7.5d
+			dependencies: [
+				"5FD7F216DCA5C139"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "55E2FD3A7AF62D1A"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D32DB55D26F63439"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8A8355B607002B94"
+			x: 4.0d
+			y: 7.5d
+			dependencies: [
+				"2B1512386172CA45"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "9A32F0C4F7275C56"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "99FA635D6A29871C"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AD727D19332ED1B5"
+			x: 6.0d
+			y: 7.5d
+			dependencies: [
+				"8A8355B607002B94"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "7BE06BBCAF4CBF7D"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "674A2CBCC63D15A4"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "91F32C96D5977402"
+			x: 8.0d
+			y: 7.0d
+			dependencies: [
+				"8A8355B607002B94"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "4F6738B1A623AC53"
+					type: "stage"
+					stage: "destins:specialisation_menestrel"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F0845EA272841B8D"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6DFF4D47B20655DA"
+			x: 8.0d
+			y: 7.5d
+			dependencies: [
+				"8A8355B607002B94"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "4DE23ECE509D9CE5"
+					type: "stage"
+					stage: "destins:specialisation_skalde"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "84F2A17FF5EBE57F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3F63ED4F57152169"
+			x: 8.0d
+			y: 8.0d
+			dependencies: [
+				"8A8355B607002B94"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "D36141F407AD6BA6"
+					type: "stage"
+					stage: "destins:specialisation_charmeur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "52703F32847386AA"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8A60B21F87C420FC"
+			x: 4.0d
+			y: 8.2d
+			dependencies: [
+				"2B1512386172CA45"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "16FA2FA1273DE917"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3B9B13EA0F531B6E"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4F8E8093BB40B6F4"
+			x: 4.6d
+			y: 8.2d
+			dependencies: [
+				"2B1512386172CA45"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "10DE93D14619DC8F"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "18B0262A4A10D4EE"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4F05B3CD46B55B6D"
+			x: 5.2d
+			y: 8.2d
+			dependencies: [
+				"2B1512386172CA45"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "470F75160D2FF6E5"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FF6BFF761DE7A48B"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "633BCB46E11AC55B"
+			x: 0.0d
+			y: 9.0d
+			invisible: true
+			tasks: [
+				{
+					id: "49E973CFBAE0000E"
+					type: "stage"
+					stage: "destins:classe_berserker"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A7CF580A0C5D0DAE"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BDFC2F34ACA4C921"
+			x: 2.0d
+			y: 9.0d
+			dependencies: [
+				"633BCB46E11AC55B"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "AFC6C4B5A2B207A9"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C9697D3C226EDAA0"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B892DBEE64DD27CC"
+			x: 4.0d
+			y: 9.0d
+			dependencies: [
+				"BDFC2F34ACA4C921"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3520D7A797F5BAC5"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B26329DC644FF0F1"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E673F69155E4AC43"
+			x: 6.0d
+			y: 9.0d
+			dependencies: [
+				"B892DBEE64DD27CC"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "629E8C238D5D43EC"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "075E1E2E02755267"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "86A588602CD38F1B"
+			x: 8.0d
+			y: 8.5d
+			dependencies: [
+				"B892DBEE64DD27CC"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "38AC91BF02C97022"
+					type: "stage"
+					stage: "destins:specialisation_viking"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "34A68E57B30E5D2C"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7E0EA1457FE5065A"
+			x: 8.0d
+			y: 9.0d
+			dependencies: [
+				"B892DBEE64DD27CC"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "3E133456CFE87255"
+					type: "stage"
+					stage: "destins:specialisation_fou_de_guerre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "96CB4CAF56AD17A2"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "48D6E123A5ED57F0"
+			x: 8.0d
+			y: 9.5d
+			dependencies: [
+				"B892DBEE64DD27CC"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "21D698D93334855E"
+					type: "stage"
+					stage: "destins:specialisation_bourreau"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "17AEF8763A683C3D"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E109788A373BDD13"
+			x: 4.0d
+			y: 9.7d
+			dependencies: [
+				"BDFC2F34ACA4C921"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "C38EC7B1F8EC610C"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F4C64149B7F3C322"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "96AD746FAD9342A2"
+			x: 4.6d
+			y: 9.7d
+			dependencies: [
+				"BDFC2F34ACA4C921"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "EB78997E19C8EF01"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D69A8049C97EF901"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E254A5952966E6E9"
+			x: 5.2d
+			y: 9.7d
+			dependencies: [
+				"BDFC2F34ACA4C921"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7F954EA2EF2DE692"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D291E276B16B5FE8"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CCFDC64C4C4F313B"
+			x: 0.0d
+			y: 10.5d
+			invisible: true
+			tasks: [
+				{
+					id: "4A19D878303C697B"
+					type: "stage"
+					stage: "destins:classe_briseur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E2FE2D4469CFD5A0"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5A55B5A7B95011EE"
+			x: 2.0d
+			y: 10.5d
+			dependencies: [
+				"CCFDC64C4C4F313B"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1FAA718105FFD3C8"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "65260D91F66E2364"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F065B9F047C32757"
+			x: 4.0d
+			y: 10.5d
+			dependencies: [
+				"5A55B5A7B95011EE"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "740A1F2861243D6B"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "310B01BC790EAD10"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1F3977909B88FD26"
+			x: 6.0d
+			y: 10.5d
+			dependencies: [
+				"F065B9F047C32757"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "8254FC0EE10B7D07"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C32F28BDC8350B8C"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4228E064753DB754"
+			x: 8.0d
+			y: 10.0d
+			dependencies: [
+				"F065B9F047C32757"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "34278F2E168DB7E2"
+					type: "stage"
+					stage: "destins:specialisation_marteau_tonnerre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9CCA8482D680C3B9"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9EED9C7DF91AD464"
+			x: 8.0d
+			y: 10.5d
+			dependencies: [
+				"F065B9F047C32757"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8A8748B5BC9160D9"
+					type: "stage"
+					stage: "destins:specialisation_tremblement"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1FBB57A801C54D8E"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D3E835FDABF0F4B6"
+			x: 8.0d
+			y: 11.0d
+			dependencies: [
+				"F065B9F047C32757"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "78B87D2A8BE89168"
+					type: "stage"
+					stage: "destins:specialisation_forgeron_de_guerre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B4E4E679A51A5DCE"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "09D9BF1C66848A25"
+			x: 4.0d
+			y: 11.2d
+			dependencies: [
+				"5A55B5A7B95011EE"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5AAE6C11103DB229"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3604CD0D169CC527"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2A2C72CD57D50F4F"
+			x: 4.6d
+			y: 11.2d
+			dependencies: [
+				"5A55B5A7B95011EE"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0B18EB53146765C5"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "29B37A508C684ED2"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "19D1FA58FC757087"
+			x: 5.2d
+			y: 11.2d
+			dependencies: [
+				"5A55B5A7B95011EE"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "9E4166B100D56F8D"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5858F397CB8E629B"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6A0D5C5B94409C78"
+			x: 0.0d
+			y: 12.0d
+			invisible: true
+			tasks: [
+				{
+					id: "14806FEFB0A1C134"
+					type: "stage"
+					stage: "destins:classe_cavalier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A26AFB8249C8CE91"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "51769121599259F7"
+			x: 2.0d
+			y: 12.0d
+			dependencies: [
+				"6A0D5C5B94409C78"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "B1869A5FF311BE37"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A34F72BBD9E9EE7B"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "40169721D8528621"
+			x: 4.0d
+			y: 12.0d
+			dependencies: [
+				"51769121599259F7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "ABBCEAFFA41EBAC2"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B082C4FE39BAC0F1"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "376FD428BD1D3A12"
+			x: 6.0d
+			y: 12.0d
+			dependencies: [
+				"40169721D8528621"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "F2363276969F8EB4"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1580971679106B53"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3A5B84FAAD9ABF9C"
+			x: 8.0d
+			y: 11.5d
+			dependencies: [
+				"40169721D8528621"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "4A8EF39D4CAC7E2F"
+					type: "stage"
+					stage: "destins:specialisation_chevalier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "95CB5761C4B9E5C5"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "87F2E6A9F9174AA0"
+			x: 8.0d
+			y: 12.0d
+			dependencies: [
+				"40169721D8528621"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "94194DC70D9E113B"
+					type: "stage"
+					stage: "destins:specialisation_nomade"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1754560520A7C287"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "51C95C48698C403B"
+			x: 8.0d
+			y: 12.5d
+			dependencies: [
+				"40169721D8528621"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "0DDFEAD01821BE3D"
+					type: "stage"
+					stage: "destins:specialisation_chevaucheur_de_ciel"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6F5ACF5E3509F8A8"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5081DF956A654382"
+			x: 4.0d
+			y: 12.7d
+			dependencies: [
+				"51769121599259F7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "9DE85B502100826E"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6591C7C074E56AE2"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F660660EC57C4F85"
+			x: 4.6d
+			y: 12.7d
+			dependencies: [
+				"51769121599259F7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "D8CBE9F302D11D27"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "554127789A2CBB6C"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3FBB53E345A4287D"
+			x: 5.2d
+			y: 12.7d
+			dependencies: [
+				"51769121599259F7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "50FD9E0A5B5F993F"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "56A10C041D9408E6"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B1EA70884DA505E0"
+			x: 0.0d
+			y: 13.5d
+			invisible: true
+			tasks: [
+				{
+					id: "F465EA07F6CFF552"
+					type: "stage"
+					stage: "destins:classe_chasseur_de_demons"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5FED95524AF0D5E5"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9223A3AA36C90EA7"
+			x: 2.0d
+			y: 13.5d
+			dependencies: [
+				"B1EA70884DA505E0"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "CC816523B3F95F72"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B7C74C1492D39EFB"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E00D85C48F9DFA89"
+			x: 4.0d
+			y: 13.5d
+			dependencies: [
+				"9223A3AA36C90EA7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "702EA8419B6CA231"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "68F20E9E1B2EE954"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E3B96340C0D8BD54"
+			x: 6.0d
+			y: 13.5d
+			dependencies: [
+				"E00D85C48F9DFA89"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "24CAE9CB197C6418"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "99521BA83BDA5912"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A7565BDD32401F22"
+			x: 8.0d
+			y: 13.0d
+			dependencies: [
+				"E00D85C48F9DFA89"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "BF77AC7EE57D0C94"
+					type: "stage"
+					stage: "destins:specialisation_devastation"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7141594D706872C4"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E963C8C5F381A513"
+			x: 8.0d
+			y: 13.5d
+			dependencies: [
+				"E00D85C48F9DFA89"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "7B3AE2B0B22796F3"
+					type: "stage"
+					stage: "destins:specialisation_vengeance"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "13FE50A9C094D7A5"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "53CB253FC196ADD2"
+			x: 8.0d
+			y: 14.0d
+			dependencies: [
+				"E00D85C48F9DFA89"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "AB408B53AA8F3F9A"
+					type: "stage"
+					stage: "destins:specialisation_souffle"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4F8CE06917D500F4"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C94F44F210356437"
+			x: 4.0d
+			y: 14.2d
+			dependencies: [
+				"9223A3AA36C90EA7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2A4B92CD74A157B7"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B1D5E279BE807F5E"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4962F503B38DD0CE"
+			x: 4.6d
+			y: 14.2d
+			dependencies: [
+				"9223A3AA36C90EA7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "C8223DEC86EF98DC"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "07EC40DBE4BCDB05"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A4B3D8040CEB7093"
+			x: 5.2d
+			y: 14.2d
+			dependencies: [
+				"9223A3AA36C90EA7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "41AD4450979F52BF"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DF41E7B55560944C"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AF788728D21F0C77"
+			x: 0.0d
+			y: 15.0d
+			invisible: true
+			tasks: [
+				{
+					id: "04C13CF9359654ED"
+					type: "stage"
+					stage: "destins:classe_chevalier_runique"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B8D1BBA6EC6D8D6D"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BE7307BB9E8E77CA"
+			x: 2.0d
+			y: 15.0d
+			dependencies: [
+				"AF788728D21F0C77"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "B8E73A7ADE32A82C"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D85D8FECE6AE3ABF"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "897DDF29AA41D605"
+			x: 4.0d
+			y: 15.0d
+			dependencies: [
+				"BE7307BB9E8E77CA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "E4CBDA851C98BA6A"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "83EF5A53FAB27214"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6BD40EA877285440"
+			x: 6.0d
+			y: 15.0d
+			dependencies: [
+				"897DDF29AA41D605"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "63175022B8C8F728"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B9C7C438CC7E9B13"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FE089949C8CA784D"
+			x: 8.0d
+			y: 14.5d
+			dependencies: [
+				"897DDF29AA41D605"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "1D14A3111A97F257"
+					type: "stage"
+					stage: "destins:specialisation_givre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0DCE40B1892483DD"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F353B73770ACEDD8"
+			x: 8.0d
+			y: 15.0d
+			dependencies: [
+				"897DDF29AA41D605"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "F2B745DD06C8D46F"
+					type: "stage"
+					stage: "destins:specialisation_sang"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "54E04E9926F6445C"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "14CCDA1844B91FB3"
+			x: 8.0d
+			y: 15.5d
+			dependencies: [
+				"897DDF29AA41D605"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "572E5B1D39D4163B"
+					type: "stage"
+					stage: "destins:specialisation_impie"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E2185F62B12B6755"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3ABE63BDFA3AC010"
+			x: 4.0d
+			y: 15.7d
+			dependencies: [
+				"BE7307BB9E8E77CA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "FF9017C2E8BBCA55"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A44A0035A9E2A0DE"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FB49ADD6DC482F2A"
+			x: 4.6d
+			y: 15.7d
+			dependencies: [
+				"BE7307BB9E8E77CA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3061C7C38BDF058B"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "608061FB5EAF12A4"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "92647FD4FCDE98C3"
+			x: 5.2d
+			y: 15.7d
+			dependencies: [
+				"BE7307BB9E8E77CA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "091080F7358456C8"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "06F85CB00E1CA769"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D8FC34C0278429D1"
+			x: 0.0d
+			y: 16.5d
+			invisible: true
+			tasks: [
+				{
+					id: "A729541D65754081"
+					type: "stage"
+					stage: "destins:classe_chronomancien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "112678D2EFB4F016"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "516F89096D5FC606"
+			x: 2.0d
+			y: 16.5d
+			dependencies: [
+				"D8FC34C0278429D1"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "4B670DFD5C2C11C7"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D866A949867584EB"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6876689D42674E0C"
+			x: 4.0d
+			y: 16.5d
+			dependencies: [
+				"516F89096D5FC606"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "958F986998D81EF5"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D25C1F182CC25D89"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5A91D0A54CEC9FDD"
+			x: 6.0d
+			y: 16.5d
+			dependencies: [
+				"6876689D42674E0C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "2C0312528F530D79"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DF92637153C0C441"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2AC08EF60A881EE3"
+			x: 8.0d
+			y: 16.0d
+			dependencies: [
+				"6876689D42674E0C"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "DA7C668EC48CDB27"
+					type: "stage"
+					stage: "destins:specialisation_gardien_du_temps"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6E42E3A283C9357E"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E0B7E97EFC623EA7"
+			x: 8.0d
+			y: 16.5d
+			dependencies: [
+				"6876689D42674E0C"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "6DB0AC2AF3A6F9A5"
+					type: "stage"
+					stage: "destins:specialisation_briseur_du_temps"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0275CD33A85489BE"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1E11BED2AF9A1E19"
+			x: 8.0d
+			y: 17.0d
+			dependencies: [
+				"6876689D42674E0C"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "C20C5501600EEA32"
+					type: "stage"
+					stage: "destins:specialisation_prophete"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F4F35E743FA91540"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9700C77BD96EC3F2"
+			x: 4.0d
+			y: 17.2d
+			dependencies: [
+				"516F89096D5FC606"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "032212F7BA37320A"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DBF7E6DF3C443D82"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "92426DE4958F683F"
+			x: 4.6d
+			y: 17.2d
+			dependencies: [
+				"516F89096D5FC606"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "E62DDB844129B97E"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E42D797F1E41BC74"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "88358B5D99CCEE35"
+			x: 5.2d
+			y: 17.2d
+			dependencies: [
+				"516F89096D5FC606"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "E290A23B87548FE2"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DE649E75B8DF82DF"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1BC70B929665EE45"
+			x: 0.0d
+			y: 18.0d
+			invisible: true
+			tasks: [
+				{
+					id: "D59DB6AAA7BC97F5"
+					type: "stage"
+					stage: "destins:classe_cuisinier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "53B6071A9E8FEC7A"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BAE92972667DF5BF"
+			x: 2.0d
+			y: 18.0d
+			dependencies: [
+				"1BC70B929665EE45"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "FE5EA7BDE7B0DCC4"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "992F02C328AC807C"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7333FDB72C4D92BA"
+			x: 4.0d
+			y: 18.0d
+			dependencies: [
+				"BAE92972667DF5BF"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "16DB244455A70190"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "22EB9A762D71AA54"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CCD2AA0768C08BC1"
+			x: 6.0d
+			y: 18.0d
+			dependencies: [
+				"7333FDB72C4D92BA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "11B417DD690C812A"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "BADA4E90664295DA"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BCB429E0EF084B7B"
+			x: 8.0d
+			y: 17.5d
+			dependencies: [
+				"7333FDB72C4D92BA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "60154574F1CE1B5F"
+					type: "stage"
+					stage: "destins:specialisation_chef_de_guerre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F12E477A6B02E2E2"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C77B063569782483"
+			x: 8.0d
+			y: 18.0d
+			dependencies: [
+				"7333FDB72C4D92BA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "0CA89FE1053AEEA7"
+					type: "stage"
+					stage: "destins:specialisation_patissier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8F2529C3EAF06E67"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C50C60328A3F0E12"
+			x: 8.0d
+			y: 18.5d
+			dependencies: [
+				"7333FDB72C4D92BA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "AAA617AA43FCF429"
+					type: "stage"
+					stage: "destins:specialisation_chef_des_betes"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FF9D3F10DD908FB6"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7AC247DD42FE5863"
+			x: 4.0d
+			y: 18.7d
+			dependencies: [
+				"BAE92972667DF5BF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0E67F53EE0893D7B"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "774B9027962F09A6"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E8B73972E3608A5D"
+			x: 4.6d
+			y: 18.7d
+			dependencies: [
+				"BAE92972667DF5BF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "9B87E17BFD1A48D0"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DE0E7579B9C9E1DD"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "EA6253D6D86B37FA"
+			x: 5.2d
+			y: 18.7d
+			dependencies: [
+				"BAE92972667DF5BF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7A1F43026153C74F"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DC50AE052EA397C9"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5BD0ECBAAF8D12E7"
+			x: 0.0d
+			y: 19.5d
+			invisible: true
+			tasks: [
+				{
+					id: "AA76EED4FFF4181B"
+					type: "stage"
+					stage: "destins:classe_dompteur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4490CF5E86A8A0A0"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3E943EEB944812BE"
+			x: 2.0d
+			y: 19.5d
+			dependencies: [
+				"5BD0ECBAAF8D12E7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1092FB4D2A027F3E"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DBAB5660931E8382"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2AC4A4C9CE3202A4"
+			x: 4.0d
+			y: 19.5d
+			dependencies: [
+				"3E943EEB944812BE"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "51F3D9A2A536FEDD"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2170AC8BA0F76FBA"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FF1107E223CBA1CD"
+			x: 6.0d
+			y: 19.5d
+			dependencies: [
+				"2AC4A4C9CE3202A4"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "2A0F8C82C332B0EB"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FBF4BA420EA90454"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BEF7F292F679E4F2"
+			x: 8.0d
+			y: 19.0d
+			dependencies: [
+				"2AC4A4C9CE3202A4"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "AF03B16CE1A770FD"
+					type: "stage"
+					stage: "destins:specialisation_maitre_chien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9044CEE866E521FA"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "14049C77C69E77F8"
+			x: 8.0d
+			y: 19.5d
+			dependencies: [
+				"2AC4A4C9CE3202A4"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "C8D4CFA98C10CE05"
+					type: "stage"
+					stage: "destins:specialisation_maitre_des_dragons"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "AB9A37173E51C915"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2430388E44C8EA49"
+			x: 8.0d
+			y: 20.0d
+			dependencies: [
+				"2AC4A4C9CE3202A4"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "56CDD4B48643543A"
+					type: "stage"
+					stage: "destins:specialisation_zoologue"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5AA3C19D3313D95D"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B98457E0074C0DDF"
+			x: 4.0d
+			y: 20.2d
+			dependencies: [
+				"3E943EEB944812BE"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8A9E59A9D9F890C2"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F0BA5A6ECCF3FE27"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8E24A60F3C126616"
+			x: 4.6d
+			y: 20.2d
+			dependencies: [
+				"3E943EEB944812BE"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "52EF327BB1E82E9F"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "AE886A691B0F78EE"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C000906C671033CD"
+			x: 5.2d
+			y: 20.2d
+			dependencies: [
+				"3E943EEB944812BE"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8CDF3F8299E0C6CE"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D9E77D883CA349AA"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5F0CE12E0CAD475C"
+			x: 0.0d
+			y: 21.0d
+			invisible: true
+			tasks: [
+				{
+					id: "6553CF7BF357EC7F"
+					type: "stage"
+					stage: "destins:classe_druide"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "CFF51D4CC0A3B646"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BC17333DBF64D6FA"
+			x: 2.0d
+			y: 21.0d
+			dependencies: [
+				"5F0CE12E0CAD475C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "B6BAA886258A9F82"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "72E739EC9F899BFE"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C9D109EDE198E3A2"
+			x: 4.0d
+			y: 21.0d
+			dependencies: [
+				"BC17333DBF64D6FA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "9D85ACA164200E37"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DBCD98514B02577C"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F6DF6756AD6D8E37"
+			x: 6.0d
+			y: 21.0d
+			dependencies: [
+				"C9D109EDE198E3A2"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "380D679682C2B141"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "402DCE9E377FCB49"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6C683894AB07C2CB"
+			x: 8.0d
+			y: 20.5d
+			dependencies: [
+				"C9D109EDE198E3A2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "CA66D60745BEABDE"
+					type: "stage"
+					stage: "destins:specialisation_gardien_des_betes"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "AD4CABE46033119F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E6D0CDF2C957FEF0"
+			x: 8.0d
+			y: 21.0d
+			dependencies: [
+				"C9D109EDE198E3A2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "7A95985BB6B1C963"
+					type: "stage"
+					stage: "destins:specialisation_equilibre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E2604F9201DDCCB1"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "507D81A4A02570DB"
+			x: 8.0d
+			y: 21.5d
+			dependencies: [
+				"C9D109EDE198E3A2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "B55F07AC6AD983C9"
+					type: "stage"
+					stage: "destins:specialisation_restauration"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C0719E5E0D878358"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "72607EDB0496ED94"
+			x: 4.0d
+			y: 21.7d
+			dependencies: [
+				"BC17333DBF64D6FA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4F82EF0C259C7F9B"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2B0D09D89DBF29A6"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2542FD6EFCCFDA4F"
+			x: 4.6d
+			y: 21.7d
+			dependencies: [
+				"BC17333DBF64D6FA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "50007FCC38FAD0BC"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "743CBA3328986DD7"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4AC6F16D8E191E92"
+			x: 5.2d
+			y: 21.7d
+			dependencies: [
+				"BC17333DBF64D6FA"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1A778E5E76E41CCE"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DB16D0CF029CF9BF"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C768AAF9D9DFFF47"
+			x: 0.0d
+			y: 22.5d
+			invisible: true
+			tasks: [
+				{
+					id: "D04FD94D198E74A8"
+					type: "stage"
+					stage: "destins:classe_ensorceleur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "50A978E5A4A8C56D"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F40B1AF64974B232"
+			x: 2.0d
+			y: 22.5d
+			dependencies: [
+				"C768AAF9D9DFFF47"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "9CBB2A2AEC3C121C"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1F0D15787D68CD8D"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CBB266226E732284"
+			x: 4.0d
+			y: 22.5d
+			dependencies: [
+				"F40B1AF64974B232"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "E4838192670E2591"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C51CB37BC7AA9BEA"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3DBEFC2507169D5D"
+			x: 6.0d
+			y: 22.5d
+			dependencies: [
+				"CBB266226E732284"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "73A0B2FAA32057BB"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DE5E8C786C358A7D"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FE2292FBD12B65B8"
+			x: 8.0d
+			y: 22.0d
+			dependencies: [
+				"CBB266226E732284"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "45EF335BC28EDF5C"
+					type: "stage"
+					stage: "destins:specialisation_lignee_draconique"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0A18F102D13D1048"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4BDA48624F64BB14"
+			x: 8.0d
+			y: 22.5d
+			dependencies: [
+				"CBB266226E732284"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "28645D91B65898E1"
+					type: "stage"
+					stage: "destins:specialisation_ame_divine"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C62C2EEB8A68ACED"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FE18191A24EF4961"
+			x: 8.0d
+			y: 23.0d
+			dependencies: [
+				"CBB266226E732284"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "5BBDAA3858A22119"
+					type: "stage"
+					stage: "destins:specialisation_magie_sauvage"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "269FB29F1AB32E7D"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8F12F8129CC14481"
+			x: 4.0d
+			y: 23.2d
+			dependencies: [
+				"F40B1AF64974B232"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "11092033CFF19F40"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "EA41656E41801C01"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E81595F21651FE3F"
+			x: 4.6d
+			y: 23.2d
+			dependencies: [
+				"F40B1AF64974B232"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "FFC642669B0CEF06"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "ADF52AF6EDED9512"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4353D86E0329C967"
+			x: 5.2d
+			y: 23.2d
+			dependencies: [
+				"F40B1AF64974B232"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8B445A3C0A1692D5"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A932794BA7ED0A5B"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8A6A12E107B5D826"
+			x: 0.0d
+			y: 24.0d
+			invisible: true
+			tasks: [
+				{
+					id: "92F54A7EC41CC087"
+					type: "stage"
+					stage: "destins:classe_epeiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C401865D375E9EE3"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C2986928F0DAD46F"
+			x: 2.0d
+			y: 24.0d
+			dependencies: [
+				"8A6A12E107B5D826"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "E7ACA271E1CC7E44"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D7F038A2E5842CB2"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0BEA18968EED977B"
+			x: 4.0d
+			y: 24.0d
+			dependencies: [
+				"C2986928F0DAD46F"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "6A9ACF6C8B7DF71C"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C16C89A1C92B7271"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4E10063E59A07B81"
+			x: 6.0d
+			y: 24.0d
+			dependencies: [
+				"0BEA18968EED977B"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "0FD01A2D5DE90838"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A87E7EBED65924CA"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1ACC6431E63F3227"
+			x: 8.0d
+			y: 23.5d
+			dependencies: [
+				"0BEA18968EED977B"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "B7D831319004BD70"
+					type: "stage"
+					stage: "destins:specialisation_duelliste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "482559C55885F8F1"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "10BD966529A01989"
+			x: 8.0d
+			y: 24.0d
+			dependencies: [
+				"0BEA18968EED977B"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "FA626E2F51669C6B"
+					type: "stage"
+					stage: "destins:specialisation_maitre_lame"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "21DBDA022C8B75A6"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A8AA84646C552A62"
+			x: 8.0d
+			y: 24.5d
+			dependencies: [
+				"0BEA18968EED977B"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "3306C977807180FF"
+					type: "stage"
+					stage: "destins:specialisation_samourai"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2E8AC8A0585C651A"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6B9CF406133080BC"
+			x: 4.0d
+			y: 24.7d
+			dependencies: [
+				"C2986928F0DAD46F"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "F08C912075F5479F"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "47260F1BF1E7C93F"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "820DB12A297D671B"
+			x: 4.6d
+			y: 24.7d
+			dependencies: [
+				"C2986928F0DAD46F"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "752BBE0DA4655E9F"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B340B01477DCBB53"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E4B336EE1B59FA8F"
+			x: 5.2d
+			y: 24.7d
+			dependencies: [
+				"C2986928F0DAD46F"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "E4718358F6D9A957"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2F906382CEC94C1A"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7C40557798C193C6"
+			x: 0.0d
+			y: 25.5d
+			invisible: true
+			tasks: [
+				{
+					id: "2DA9F4F2F4D0EA92"
+					type: "stage"
+					stage: "destins:classe_exorciste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "585C1D310DF07709"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "24BC7A1E0983FF1D"
+			x: 2.0d
+			y: 25.5d
+			dependencies: [
+				"7C40557798C193C6"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "0CAA6F37BE95D553"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2AEC88D7B107AEAD"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "91DD15D431E65765"
+			x: 4.0d
+			y: 25.5d
+			dependencies: [
+				"24BC7A1E0983FF1D"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "C0D873DE81A336F3"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DB8597DFD5B0F3A7"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A2E323066CC97F3D"
+			x: 6.0d
+			y: 25.5d
+			dependencies: [
+				"91DD15D431E65765"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "40BDC1338AF4A351"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "72E050C5F5746681"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "283A9D0594A6331D"
+			x: 8.0d
+			y: 25.0d
+			dependencies: [
+				"91DD15D431E65765"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "3D504F5568804533"
+					type: "stage"
+					stage: "destins:specialisation_chasseur_d_esprits"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FFE7A69B3A712D8F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5BEE8321C34769B2"
+			x: 8.0d
+			y: 25.5d
+			dependencies: [
+				"91DD15D431E65765"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8D74E7C87B765C2F"
+					type: "stage"
+					stage: "destins:specialisation_sorcier_maudit"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2B7BDC71C708E6B2"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8ABA382C3C81CC5A"
+			x: 8.0d
+			y: 26.0d
+			dependencies: [
+				"91DD15D431E65765"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "1E9C96E94C263CD8"
+					type: "stage"
+					stage: "destins:specialisation_gardien_des_sceaux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F290CEA808CE2FBA"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "93D951BC59CE4C37"
+			x: 4.0d
+			y: 26.2d
+			dependencies: [
+				"24BC7A1E0983FF1D"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "325EB4D6C49A172C"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "24485C64192BC7F5"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DBFB2AF64F339138"
+			x: 4.6d
+			y: 26.2d
+			dependencies: [
+				"24BC7A1E0983FF1D"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7E786BC75368EE3E"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F25E2C1E187F4F37"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "51CCA742E3571C61"
+			x: 5.2d
+			y: 26.2d
+			dependencies: [
+				"24BC7A1E0983FF1D"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2C67B201582BB54D"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "06458FE71E7992FA"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BD73CAAD61A83BD7"
+			x: 0.0d
+			y: 27.0d
+			invisible: true
+			tasks: [
+				{
+					id: "BCD7591D846EF1BF"
+					type: "stage"
+					stage: "destins:classe_gardien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7BFB2A9BFCFD3593"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B4AEB8F3D5F90EA1"
+			x: 2.0d
+			y: 27.0d
+			dependencies: [
+				"BD73CAAD61A83BD7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "E7B6D696E688AA17"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3236DDB2990551E8"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5F8DBD6FE20501BA"
+			x: 4.0d
+			y: 27.0d
+			dependencies: [
+				"B4AEB8F3D5F90EA1"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3A16A08E4B206643"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4D3AAE9B82DE901C"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E1880BC7520ABAB9"
+			x: 6.0d
+			y: 27.0d
+			dependencies: [
+				"5F8DBD6FE20501BA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "32D7B065864342F0"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1913E9A98031F3C9"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1210ED1A3C40A069"
+			x: 8.0d
+			y: 26.5d
+			dependencies: [
+				"5F8DBD6FE20501BA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "367D413262EA89CA"
+					type: "stage"
+					stage: "destins:specialisation_protecteur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FAE1528BB07D0618"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0878D880334DF793"
+			x: 8.0d
+			y: 27.0d
+			dependencies: [
+				"5F8DBD6FE20501BA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "C341C16DE56E8E4C"
+					type: "stage"
+					stage: "destins:specialisation_paladin"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F87814416C94262B"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "134601D5AD296C0F"
+			x: 8.0d
+			y: 27.5d
+			dependencies: [
+				"5F8DBD6FE20501BA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "88BD4183890ADC42"
+					type: "stage"
+					stage: "destins:specialisation_templier_noir"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "52775CD47DBE15AF"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A19E98DC3273C943"
+			x: 4.0d
+			y: 27.7d
+			dependencies: [
+				"B4AEB8F3D5F90EA1"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8B80431DD1E17D07"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "00521129D5B19268"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "EAECF0B9AAC821F0"
+			x: 4.6d
+			y: 27.7d
+			dependencies: [
+				"B4AEB8F3D5F90EA1"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6978E75018D41644"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "74B256C30F9C6ECC"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D9FC8F818C584424"
+			x: 5.2d
+			y: 27.7d
+			dependencies: [
+				"B4AEB8F3D5F90EA1"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "A7D8561024D52483"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "88C89A9F8D0E3F05"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9AA9669856EC2450"
+			x: 0.0d
+			y: 28.5d
+			invisible: true
+			tasks: [
+				{
+					id: "9B3525181E1137A9"
+					type: "stage"
+					stage: "destins:classe_lame_de_l_ombre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2C992124EF13928C"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8C9EB6BD8374A9CF"
+			x: 2.0d
+			y: 28.5d
+			dependencies: [
+				"9AA9669856EC2450"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "791683746C3273BE"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E6F03E8606DEB50F"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E27C7BB36A8F75AB"
+			x: 4.0d
+			y: 28.5d
+			dependencies: [
+				"8C9EB6BD8374A9CF"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "D0D9E6F9305ECBD5"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1B4E702563514D23"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "97D75AAD6F8ABE9B"
+			x: 6.0d
+			y: 28.5d
+			dependencies: [
+				"E27C7BB36A8F75AB"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "9BFB19CAA2E9599D"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "92DD3A8703B2F299"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "499F0579B41EBF2B"
+			x: 8.0d
+			y: 28.0d
+			dependencies: [
+				"E27C7BB36A8F75AB"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "41714FA610915CD9"
+					type: "stage"
+					stage: "destins:specialisation_assassin"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F2871A6B6E47585F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AB3ED79235427F0F"
+			x: 8.0d
+			y: 28.5d
+			dependencies: [
+				"E27C7BB36A8F75AB"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "9BC4A9772890604C"
+					type: "stage"
+					stage: "destins:specialisation_ninja"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5B3EE138E4E4B9DA"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "80D7324FAF6E3131"
+			x: 8.0d
+			y: 29.0d
+			dependencies: [
+				"E27C7BB36A8F75AB"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "556D0AEC5AB4557D"
+					type: "stage"
+					stage: "destins:specialisation_hors_la_loi"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "03F74DEC84CBB7A1"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BCE46493458CD6D5"
+			x: 4.0d
+			y: 29.2d
+			dependencies: [
+				"8C9EB6BD8374A9CF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "D57C27A62DA70259"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "365FDF3E711B3161"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2E1E14001A585B89"
+			x: 4.6d
+			y: 29.2d
+			dependencies: [
+				"8C9EB6BD8374A9CF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "BF04AA40813288D3"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5A171CDEA1C69F55"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E2922AC7E6B612E0"
+			x: 5.2d
+			y: 29.2d
+			dependencies: [
+				"8C9EB6BD8374A9CF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "39EA2ACF8912FBE9"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3FB28ECDAE4C0D69"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0744CE3A025CB6E1"
+			x: 0.0d
+			y: 30.0d
+			invisible: true
+			tasks: [
+				{
+					id: "ED4D886481482F32"
+					type: "stage"
+					stage: "destins:classe_lancier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "77198448C9CF4898"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E3CF3CC0E1E8C8A9"
+			x: 2.0d
+			y: 30.0d
+			dependencies: [
+				"0744CE3A025CB6E1"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "76804F387B74103E"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "51C2DB6FED0E7EE0"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8C1785229D1E88C5"
+			x: 4.0d
+			y: 30.0d
+			dependencies: [
+				"E3CF3CC0E1E8C8A9"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "4967E5E7F08FC23E"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "81FC4B617AD4A817"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E7CDD3FDDAD0A0CF"
+			x: 6.0d
+			y: 30.0d
+			dependencies: [
+				"8C1785229D1E88C5"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "D9BD5426AA325E67"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "29040FCFD8799FE7"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "630DAB4E9FDE300A"
+			x: 8.0d
+			y: 29.5d
+			dependencies: [
+				"8C1785229D1E88C5"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "AC57CB406FD0D14C"
+					type: "stage"
+					stage: "destins:specialisation_dragon"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C69A356B8A980FC9"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5C58034D7044982A"
+			x: 8.0d
+			y: 30.0d
+			dependencies: [
+				"8C1785229D1E88C5"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8AB39431512829EA"
+					type: "stage"
+					stage: "destins:specialisation_phalange"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "99EAE0FE19CCA649"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6B65D9C2FF6B8CE0"
+			x: 8.0d
+			y: 30.5d
+			dependencies: [
+				"8C1785229D1E88C5"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "B992FC31A5705867"
+					type: "stage"
+					stage: "destins:specialisation_chasseur_des_mers"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "93E3F34076329605"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CB5FF8D201B74015"
+			x: 4.0d
+			y: 30.7d
+			dependencies: [
+				"E3CF3CC0E1E8C8A9"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "31E9CC6EBF9B4BDE"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F6C8604411D960DB"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D6D13517BEC74D1B"
+			x: 4.6d
+			y: 30.7d
+			dependencies: [
+				"E3CF3CC0E1E8C8A9"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "529B2884FE3A3587"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9B865C58DE1565AB"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0B0E0BCBA274BA96"
+			x: 5.2d
+			y: 30.7d
+			dependencies: [
+				"E3CF3CC0E1E8C8A9"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "08424E77AA4602D6"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0F779DB11D6E205B"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6BE5037AEB7DEB73"
+			x: 0.0d
+			y: 31.5d
+			invisible: true
+			tasks: [
+				{
+					id: "70BA3C165A58DE4B"
+					type: "stage"
+					stage: "destins:classe_mage_elementaire"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1728D5081E20BDA9"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FCE2B618EB3E406C"
+			x: 2.0d
+			y: 31.5d
+			dependencies: [
+				"6BE5037AEB7DEB73"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "62BA68D2C748405B"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B0EC6EEC2FE859B0"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "154FE911442F3FB2"
+			x: 4.0d
+			y: 31.5d
+			dependencies: [
+				"FCE2B618EB3E406C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "976401B72BE88676"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0159D216B4EDC624"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FC9F7811BF9F828A"
+			x: 6.0d
+			y: 31.5d
+			dependencies: [
+				"154FE911442F3FB2"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "31257704CE99E18E"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3009058F7DC5D2AD"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0CCF25058FB32634"
+			x: 8.0d
+			y: 31.0d
+			dependencies: [
+				"154FE911442F3FB2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "2D43E119E29C8633"
+					type: "stage"
+					stage: "destins:specialisation_pyromancien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6F2EF9E0E81E3D27"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3EF53880E542F190"
+			x: 8.0d
+			y: 31.5d
+			dependencies: [
+				"154FE911442F3FB2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "2624C9D033ED4A81"
+					type: "stage"
+					stage: "destins:specialisation_cryomancien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "164F7B97E79556E9"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "07DFB2B11C509C49"
+			x: 8.0d
+			y: 32.0d
+			dependencies: [
+				"154FE911442F3FB2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "58932CBBE46C1383"
+					type: "stage"
+					stage: "destins:specialisation_tempestaire"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "EC9D58BB0E2E59DF"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "87441F8771E78FBB"
+			x: 8.0d
+			y: 32.5d
+			dependencies: [
+				"154FE911442F3FB2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8515AC5BFCE4AD22"
+					type: "stage"
+					stage: "destins:specialisation_hydromancien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4D10CC0F6257C870"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A7371886EB3AC5D9"
+			x: 8.0d
+			y: 33.0d
+			dependencies: [
+				"154FE911442F3FB2"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "B32AD90BFA2FD9F9"
+					type: "stage"
+					stage: "destins:specialisation_geomancien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "25F51333DB68D0F6"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "381E6CED3CA02EF1"
+			x: 4.0d
+			y: 32.2d
+			dependencies: [
+				"FCE2B618EB3E406C"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6FB53DBBAAFF71B3"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2D4FF8BEA41B4517"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2B76779DCA5AF0F4"
+			x: 4.6d
+			y: 32.2d
+			dependencies: [
+				"FCE2B618EB3E406C"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "051E378351BACD22"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2F140A8B54B3FA26"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E136864B21C05404"
+			x: 5.2d
+			y: 32.2d
+			dependencies: [
+				"FCE2B618EB3E406C"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "04E4CDE6DC0ADAB9"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9C5753F2319358DB"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "53CBD713F28F2FC0"
+			x: 0.0d
+			y: 33.0d
+			invisible: true
+			tasks: [
+				{
+					id: "337AE66BEE412742"
+					type: "stage"
+					stage: "destins:classe_marionnettiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "27199E0EF840E93C"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "77280F36BD7B4694"
+			x: 2.0d
+			y: 33.0d
+			dependencies: [
+				"53CBD713F28F2FC0"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "877FBC50653EC102"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "63F1269DB80D1A28"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AE9A5547F6848ADA"
+			x: 4.0d
+			y: 33.0d
+			dependencies: [
+				"77280F36BD7B4694"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "827FC6F75249D217"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E99BF1965017FFC6"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B92536A0A32978E2"
+			x: 6.0d
+			y: 33.0d
+			dependencies: [
+				"AE9A5547F6848ADA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "BF71DF4791BB196D"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "EA1F6D0FF3D77867"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A53EC61E46797CE1"
+			x: 8.0d
+			y: 32.5d
+			dependencies: [
+				"AE9A5547F6848ADA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "4C3D026BBCFE417B"
+					type: "stage"
+					stage: "destins:specialisation_maitre_des_golems"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "656D0F6782BF4101"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4009C2AE11DFB89E"
+			x: 8.0d
+			y: 33.0d
+			dependencies: [
+				"AE9A5547F6848ADA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "C4813D3333CDE8C8"
+					type: "stage"
+					stage: "destins:specialisation_ventriloque"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B705E08F633BE986"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "059A88D56EA1D0AB"
+			x: 8.0d
+			y: 33.5d
+			dependencies: [
+				"AE9A5547F6848ADA"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "892F08D7A7BBA915"
+					type: "stage"
+					stage: "destins:specialisation_chirurgien_des_ames"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "20EE66C55C4E6DEC"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8138E77569520B3C"
+			x: 4.0d
+			y: 33.7d
+			dependencies: [
+				"77280F36BD7B4694"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "009B570BE531A54C"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4C521E63AEDD465C"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2D9136D3F0A92F8F"
+			x: 4.6d
+			y: 33.7d
+			dependencies: [
+				"77280F36BD7B4694"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "FCDF9645C4F06F61"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "22F0AC60910D602C"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E5DFF9DA33C0C157"
+			x: 5.2d
+			y: 33.7d
+			dependencies: [
+				"77280F36BD7B4694"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7C941C7232357B2B"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F71275EA7A2FD44B"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2F5768E6B8E38864"
+			x: 0.0d
+			y: 34.5d
+			invisible: true
+			tasks: [
+				{
+					id: "40E71E49E14247F4"
+					type: "stage"
+					stage: "destins:classe_moine"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3CFD98C891EBD910"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "25BE0131D25911C4"
+			x: 2.0d
+			y: 34.5d
+			dependencies: [
+				"2F5768E6B8E38864"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "525A2E930C3DC884"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5058B2858706C8FE"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "25238B9B0E502EA6"
+			x: 4.0d
+			y: 34.5d
+			dependencies: [
+				"25BE0131D25911C4"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1BD7A4B71EA7FA18"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "06932F8D3C97FBCF"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "438CE5299789082E"
+			x: 6.0d
+			y: 34.5d
+			dependencies: [
+				"25238B9B0E502EA6"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "C72F53636A362C89"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5E76B652A0AC3652"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "07FDF5FB7B788627"
+			x: 8.0d
+			y: 34.0d
+			dependencies: [
+				"25238B9B0E502EA6"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "4C9F72290053A7E0"
+					type: "stage"
+					stage: "destins:specialisation_maitre_brasseur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A74E821112D437C8"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AC6148C0B5011702"
+			x: 8.0d
+			y: 34.5d
+			dependencies: [
+				"25238B9B0E502EA6"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "0C3A3D4A1CB070AC"
+					type: "stage"
+					stage: "destins:specialisation_tisse_brume"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3A07D08B406619EA"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7EE228AB37340690"
+			x: 8.0d
+			y: 35.0d
+			dependencies: [
+				"25238B9B0E502EA6"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "55DAD687981C993C"
+					type: "stage"
+					stage: "destins:specialisation_marche_vent"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "435667CEE399F235"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "91184ECAF9C72984"
+			x: 4.0d
+			y: 35.2d
+			dependencies: [
+				"25BE0131D25911C4"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5B2637A50D973BFC"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F620BA90A51A38AA"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C6D1D1BBC1BE097F"
+			x: 4.6d
+			y: 35.2d
+			dependencies: [
+				"25BE0131D25911C4"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0E2DC878B02F6862"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "343B348B10DE6EB0"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "EFDEC7B3F8AA45F6"
+			x: 5.2d
+			y: 35.2d
+			dependencies: [
+				"25BE0131D25911C4"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "B0A6624873B296AE"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2D03F7933253AC64"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4F6DD2EFC6BE639F"
+			x: 0.0d
+			y: 36.0d
+			invisible: true
+			tasks: [
+				{
+					id: "F3459C8667B0C5B8"
+					type: "stage"
+					stage: "destins:classe_necromancien"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F66E9EEB1552A80B"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "ABD41396D97882B7"
+			x: 2.0d
+			y: 36.0d
+			dependencies: [
+				"4F6DD2EFC6BE639F"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "8F99610769E3E0BC"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8BEC8E0493C38EAB"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9A162202F2B5C125"
+			x: 4.0d
+			y: 36.0d
+			dependencies: [
+				"ABD41396D97882B7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3C4580449DC5D8B3"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5F688AF9DCD09C9C"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9C7B0FDDB159F960"
+			x: 6.0d
+			y: 36.0d
+			dependencies: [
+				"9A162202F2B5C125"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "118AE991B8D74AE0"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F68115585382B489"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CFB44030EE9D8316"
+			x: 8.0d
+			y: 35.5d
+			dependencies: [
+				"9A162202F2B5C125"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "9D7E707E028D3CE3"
+					type: "stage"
+					stage: "destins:specialisation_liche"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "03F484FDAEB4E005"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2E9EE7E29D17BAEF"
+			x: 8.0d
+			y: 36.0d
+			dependencies: [
+				"9A162202F2B5C125"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "210CF3959270CC05"
+					type: "stage"
+					stage: "destins:specialisation_seigneur_des_os"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "902E7D3A056E44A3"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "AC417735296F2EFD"
+			x: 8.0d
+			y: 36.5d
+			dependencies: [
+				"9A162202F2B5C125"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "08493F339E274AFB"
+					type: "stage"
+					stage: "destins:specialisation_faucheur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "AD04A69AABF403FE"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9492CB89DB481E93"
+			x: 4.0d
+			y: 36.7d
+			dependencies: [
+				"ABD41396D97882B7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "D80A26E4A6493652"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "CCA36D7197328258"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E96345F6F2BD91A3"
+			x: 4.6d
+			y: 36.7d
+			dependencies: [
+				"ABD41396D97882B7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "815A7EAEDAB21A9B"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "63DEC1E9D39673A6"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "A0917AB21904DB9B"
+			x: 5.2d
+			y: 36.7d
+			dependencies: [
+				"ABD41396D97882B7"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "E813A420F4C945A3"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9E483C77202374F2"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9F068CAD1B946691"
+			x: 0.0d
+			y: 37.5d
+			invisible: true
+			tasks: [
+				{
+					id: "69C5CF18C980206A"
+					type: "stage"
+					stage: "destins:classe_occultiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "A88E6375153928EE"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3EC4CF3B03F5AD22"
+			x: 2.0d
+			y: 37.5d
+			dependencies: [
+				"9F068CAD1B946691"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "993CD1D0C93D6C20"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7431941EF95FE02E"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D3E9B98C052A2289"
+			x: 4.0d
+			y: 37.5d
+			dependencies: [
+				"3EC4CF3B03F5AD22"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1EEE3CF2005801CC"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9398355BAED340E7"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1EF92E570C751902"
+			x: 6.0d
+			y: 37.5d
+			dependencies: [
+				"D3E9B98C052A2289"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "ECFA53F48E3507E6"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0325DB195A2B06EA"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "49CC94F6F3F8E70C"
+			x: 8.0d
+			y: 37.0d
+			dependencies: [
+				"D3E9B98C052A2289"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8966C2CB632B5AEF"
+					type: "stage"
+					stage: "destins:specialisation_demoniste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FF3136E566FAC114"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F9E4FB7B96C64934"
+			x: 8.0d
+			y: 37.5d
+			dependencies: [
+				"D3E9B98C052A2289"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "DB0FC21D426F7692"
+					type: "stage"
+					stage: "destins:specialisation_affliction"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2E831D42BBA661D0"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "64CAF57D9DA7C67D"
+			x: 8.0d
+			y: 38.0d
+			dependencies: [
+				"D3E9B98C052A2289"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "D5E74E8F9AA08FE1"
+					type: "stage"
+					stage: "destins:specialisation_voyageur_du_vide"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7C670FADBB5307A2"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7291E56ABE496033"
+			x: 4.0d
+			y: 38.2d
+			dependencies: [
+				"3EC4CF3B03F5AD22"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3877DE0B937189C9"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "067574792B4C5982"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9D212469B02A7BE5"
+			x: 4.6d
+			y: 38.2d
+			dependencies: [
+				"3EC4CF3B03F5AD22"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2AA7399AE53D4907"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8C6AD334CC764DAF"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "35A329DB341A93EC"
+			x: 5.2d
+			y: 38.2d
+			dependencies: [
+				"3EC4CF3B03F5AD22"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1F5EE82D86CF0DE9"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4EE1D69C074F9E5A"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6368E4EC00C5AB95"
+			x: 0.0d
+			y: 39.0d
+			invisible: true
+			tasks: [
+				{
+					id: "B988F6F47DF519CD"
+					type: "stage"
+					stage: "destins:classe_pactisant"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "637D2D735A8A34CA"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4ACA863914DDB1BD"
+			x: 2.0d
+			y: 39.0d
+			dependencies: [
+				"6368E4EC00C5AB95"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "BE6EECBEDA2A6309"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "13B27C89A572E99D"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F535E74D5FECC2C7"
+			x: 4.0d
+			y: 39.0d
+			dependencies: [
+				"4ACA863914DDB1BD"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "35FBF54D53595C87"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "386D84DED89788A9"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6B1DEBDC19688833"
+			x: 6.0d
+			y: 39.0d
+			dependencies: [
+				"F535E74D5FECC2C7"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "F702C6D959171408"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "C7D1E379BBF49CB8"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "835D311DA0C52EC4"
+			x: 8.0d
+			y: 38.5d
+			dependencies: [
+				"F535E74D5FECC2C7"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8379CE824EC13339"
+					type: "stage"
+					stage: "destins:specialisation_pacte_de_la_lame"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "923FE470C52D574A"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DCFEFE3E9EEC5672"
+			x: 8.0d
+			y: 39.0d
+			dependencies: [
+				"F535E74D5FECC2C7"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "A80CB84CCFEDBBBE"
+					type: "stage"
+					stage: "destins:specialisation_pacte_du_tome"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "483B074F133702FB"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "29D56BE02958B440"
+			x: 8.0d
+			y: 39.5d
+			dependencies: [
+				"F535E74D5FECC2C7"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "B7B91EDBE81D63F5"
+					type: "stage"
+					stage: "destins:specialisation_pacte_de_la_chaine"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8D9C871D79A01A9A"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "427051C239B71BE3"
+			x: 4.0d
+			y: 39.7d
+			dependencies: [
+				"4ACA863914DDB1BD"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "758C052671431C8E"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0580405783C2BE82"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "FA523DE538EADD79"
+			x: 4.6d
+			y: 39.7d
+			dependencies: [
+				"4ACA863914DDB1BD"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "A4B95FF933B367F3"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9CEAFB6D44FBD256"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7B606CA1A9902E48"
+			x: 5.2d
+			y: 39.7d
+			dependencies: [
+				"4ACA863914DDB1BD"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8FE6B29ABD1FB750"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "EBE2A8DEEFD198A9"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "356FADC750AF41EA"
+			x: 0.0d
+			y: 40.5d
+			invisible: true
+			tasks: [
+				{
+					id: "4E40E06E008511B9"
+					type: "stage"
+					stage: "destins:classe_pretre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8EC23FA7032959FF"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "8127FAF12DC91176"
+			x: 2.0d
+			y: 40.5d
+			dependencies: [
+				"356FADC750AF41EA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "BA3BD05D8A3CAAE9"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2A447CBFF1FD8C50"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3A62B6126E90B38C"
+			x: 4.0d
+			y: 40.5d
+			dependencies: [
+				"8127FAF12DC91176"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "124186DE6C028AA6"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B90CDC8073554CC4"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6669F33FDA1174A0"
+			x: 6.0d
+			y: 40.5d
+			dependencies: [
+				"3A62B6126E90B38C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "EEB96F8920023536"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2DD2D8F152063CCF"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3A3FC74368B3A117"
+			x: 8.0d
+			y: 40.0d
+			dependencies: [
+				"3A62B6126E90B38C"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "F29452E9AB6DA20E"
+					type: "stage"
+					stage: "destins:specialisation_sacre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9CF1D5D2E49E09F3"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E4E037995001BFB6"
+			x: 8.0d
+			y: 40.5d
+			dependencies: [
+				"3A62B6126E90B38C"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "8BC66357FE0B3426"
+					type: "stage"
+					stage: "destins:specialisation_discipline"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0C3F19BE95D246CC"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BCDBCC63FE86C65A"
+			x: 8.0d
+			y: 41.0d
+			dependencies: [
+				"3A62B6126E90B38C"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "C6A5A731B523A213"
+					type: "stage"
+					stage: "destins:specialisation_ombre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "96E361EDFF6F3745"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5CE05D9C1AE90E35"
+			x: 4.0d
+			y: 41.2d
+			dependencies: [
+				"8127FAF12DC91176"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8B6273C52E6B5101"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "425D61351EA5F13F"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0FF7C95053652D29"
+			x: 4.6d
+			y: 41.2d
+			dependencies: [
+				"8127FAF12DC91176"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68F4C90BD83C117A"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "B9EB357D06358AB7"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "027BEC646E091FE9"
+			x: 5.2d
+			y: 41.2d
+			dependencies: [
+				"8127FAF12DC91176"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8F215FA30C11BB25"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4F314549CEAB6FA2"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "DBA22F7BCD139BA9"
+			x: 0.0d
+			y: 42.0d
+			invisible: true
+			tasks: [
+				{
+					id: "63E5E00926C86BA2"
+					type: "stage"
+					stage: "destins:classe_ritualiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "9F00586258D982B8"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D35983DD26A2A0A9"
+			x: 2.0d
+			y: 42.0d
+			dependencies: [
+				"DBA22F7BCD139BA9"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "42CCCEFA6045C8FF"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "82CB0DA3F70FFF09"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "211F1FDD7FB74FA5"
+			x: 4.0d
+			y: 42.0d
+			dependencies: [
+				"D35983DD26A2A0A9"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "88F15DA6CB6EC59B"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E92F3E7879048621"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "299A63024F2E0C0B"
+			x: 6.0d
+			y: 42.0d
+			dependencies: [
+				"211F1FDD7FB74FA5"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "E3682DD0556F57F6"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "31CFDE4C5AE81CD1"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E2B2039C8FAE01B1"
+			x: 8.0d
+			y: 41.5d
+			dependencies: [
+				"211F1FDD7FB74FA5"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "0DFCDF55B668DE8F"
+					type: "stage"
+					stage: "destins:specialisation_loup_garou"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "E646C7E9A6E7006C"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7D94574385C269E9"
+			x: 8.0d
+			y: 42.0d
+			dependencies: [
+				"211F1FDD7FB74FA5"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "673F27CA11FC9F85"
+					type: "stage"
+					stage: "destins:specialisation_maitre_des_totems"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "F7B3F72D77C2587A"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "65CEEF468852B7B4"
+			x: 8.0d
+			y: 42.5d
+			dependencies: [
+				"211F1FDD7FB74FA5"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "BD3553F375EAA660"
+					type: "stage"
+					stage: "destins:specialisation_vampire"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "337A12C16F197F36"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "08B0C675B69C6A42"
+			x: 4.0d
+			y: 42.7d
+			dependencies: [
+				"D35983DD26A2A0A9"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "C40F250045D90682"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3D9CF5925E1DADE0"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "51D42CDF794D2B4E"
+			x: 4.6d
+			y: 42.7d
+			dependencies: [
+				"D35983DD26A2A0A9"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "29A83A1DF69F54DC"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "887BAC69FB2FF5E9"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5D0DEBBF88820213"
+			x: 5.2d
+			y: 42.7d
+			dependencies: [
+				"D35983DD26A2A0A9"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3FFBD1DB282B9185"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "FF2584E82AB571B6"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C499BF7581309563"
+			x: 0.0d
+			y: 43.5d
+			invisible: true
+			tasks: [
+				{
+					id: "8BCE618C5E804369"
+					type: "stage"
+					stage: "destins:classe_tueur_de_titans"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "CA7A1B9061F0867E"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BBBB26A5475A4BDF"
+			x: 2.0d
+			y: 43.5d
+			dependencies: [
+				"C499BF7581309563"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "052C0E38B53760D7"
+					type: "stage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "8AEE7850D7FC1391"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CBBB7555A98579F3"
+			x: 4.0d
+			y: 43.5d
+			dependencies: [
+				"BBBB26A5475A4BDF"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "967DCB4C6355A6D6"
+					type: "stage"
+					stage: "destins:niveau_30"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5AA5B2347F91A9E4"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3ABDE8D9A0755FE0"
+			x: 6.0d
+			y: 43.5d
+			dependencies: [
+				"CBBB7555A98579F3"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "4E0291F2888BD720"
+					type: "stage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "32DAE2607301DB7E"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "EDC1D268BD48B827"
+			x: 8.0d
+			y: 43.0d
+			dependencies: [
+				"CBBB7555A98579F3"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "4DF04C3B58EC8E84"
+					type: "stage"
+					stage: "destins:specialisation_chasseur_de_dragons"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "DAE9A321353C8FB6"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E2D1CF4F0D9F7BE9"
+			x: 8.0d
+			y: 43.5d
+			dependencies: [
+				"CBBB7555A98579F3"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "B7159CA129A39BC4"
+					type: "stage"
+					stage: "destins:specialisation_briseur_de_colosses"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6E009294D014CE56"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C6273A81708C0F6F"
+			x: 8.0d
+			y: 44.0d
+			dependencies: [
+				"CBBB7555A98579F3"
+			]
+			invisible: true
+			tasks: [
+				{
+					id: "21B2D00E80A7AD1E"
+					type: "stage"
+					stage: "destins:specialisation_mercenaire"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4BE98CFCBB083F93"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "99084661C02BE301"
+			x: 4.0d
+			y: 44.2d
+			dependencies: [
+				"BBBB26A5475A4BDF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "493B9D49479F926A"
+					type: "stage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "D3445438EBBCE9D0"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9149E36F1988524F"
+			x: 4.6d
+			y: 44.2d
+			dependencies: [
+				"BBBB26A5475A4BDF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8A37EC2A84A72CA1"
+					type: "stage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "692485423197EAF9"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "E91391CA668151EC"
+			x: 5.2d
+			y: 44.2d
+			dependencies: [
+				"BBBB26A5475A4BDF"
+			]
+			invisible: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5B57A74B70D2EF28"
+					type: "stage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "67731E8429413520"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

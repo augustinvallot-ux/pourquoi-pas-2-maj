@@ -1,0 +1,10 @@
+{
+	version: 13
+	default_quest_shape: "circle"
+	default_reward_team: false
+	default_autoclaim_rewards: "disabled"
+	emergency_items_cooldown: 300
+	drop_loot_crates: false
+	pause_game: false
+	detection_delay: 20
+}

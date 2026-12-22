@@ -1,0 +1,13 @@
+name = "Afterswing"
+filename = "afterswing-1.4.1+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1c85968d3208d478a679f7b64cd47ca0a7497ffa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9301788
+project-id = 1746709

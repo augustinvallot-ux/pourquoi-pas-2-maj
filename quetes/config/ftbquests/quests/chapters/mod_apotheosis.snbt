@@ -1,0 +1,128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_apotheosis"
+	group: ""
+	id: "012C3B47ACF69841"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "B77AEBE9ED26788E"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "016BA0FA581B3370"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "67FDB0B1C57AD0B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+				}
+			]
+		}
+		{
+			id: "E89E3CBEA744476F"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"B77AEBE9ED26788E"
+			]
+			tasks: [
+				{
+					id: "64C5E7ACC5E81627"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:salvaging_table"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1E355E7732D6FC1E"
+					type: "command"
+					command: "/destins xp add {p} 400"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B13CA9203A448FC5"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"E89E3CBEA744476F"
+			]
+			tasks: [
+				{
+					id: "30F753C9919A78D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:reforging_table"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "40E7EE2842ABD46B"
+					type: "command"
+					command: "/destins xp add {p} 800"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "BD06739AD1364B41"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"B13CA9203A448FC5"
+			]
+			tasks: [
+				{
+					id: "E14DE8AB3C5DCDDE"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_cutting_table"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "FEC194F5C0A80514"
+					type: "command"
+					command: "/destins xp add {p} 1200"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "47F425D9FA649D95"
+					type: "command"
+					command: "/destins bonusperso {p} 2 30"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

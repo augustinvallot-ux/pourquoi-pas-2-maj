@@ -1,0 +1,13 @@
+name = "Shamanic Mounts"
+filename = "shamanicmounts-0.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bd69e0c5a26ccc409cb279811fa3ba1969b9a9d9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9884718
+project-id = 1711650

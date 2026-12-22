@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_cuisine"
+	group: ""
+	id: "E14E01DD2B0566E2"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "DB7BD7F14EF83460"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "5617C8C843D170AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1815E26A34BDB504"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C38ECBC8BACF433F"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"DB7BD7F14EF83460"
+			]
+			tasks: [
+				{
+					id: "151A4C417A24F635"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "01DAFCCEF84F032C"
+					type: "command"
+					command: "/destins xp add {p} 200"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "D7EA99A9C58EEE08"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"C38ECBC8BACF433F"
+			]
+			tasks: [
+				{
+					id: "6C1CB4F5CA0DB40C"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "058348995F229BFC"
+					type: "item"
+					item: {
+						count: 4
+						id: "farmersdelight:tomato"
+					}
+				}
+			]
+		}
+		{
+			id: "304CA6E68A9165A3"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"D7EA99A9C58EEE08"
+			]
+			tasks: [
+				{
+					id: "465AB57B4CA00510"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "16DD85D7EEE2F054"
+					type: "command"
+					command: "/destins xp add {p} 400"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

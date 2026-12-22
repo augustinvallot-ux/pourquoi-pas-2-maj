@@ -1,0 +1,152 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_cataclysm"
+	group: ""
+	id: "01B3AED06913BBAE"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "F9488A1986F1FC91"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "86AB2BE7C58DE889"
+					type: "kill"
+					entity: "cataclysm:the_harbinger"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "74C1459FAC3C39F3"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "C2537B72038A20A6"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"F9488A1986F1FC91"
+			]
+			tasks: [
+				{
+					id: "3B4D3336A359002D"
+					type: "kill"
+					entity: "cataclysm:ignis"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D7DA7A6617C3376C"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "6693374A9EAB7D20"
+					type: "command"
+					command: "/destins relique hasard {p}"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "53824221AA34E629"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"C2537B72038A20A6"
+			]
+			tasks: [
+				{
+					id: "355699FB77E5F2D6"
+					type: "kill"
+					entity: "cataclysm:netherite_monstrosity"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "CCC26297756C69A2"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "646131D0C1C800D7"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"53824221AA34E629"
+			]
+			tasks: [
+				{
+					id: "E284C9EC2F82326B"
+					type: "kill"
+					entity: "cataclysm:ender_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B2DE7BD8B16781D8"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "51431879E0453D70"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"646131D0C1C800D7"
+			]
+			tasks: [
+				{
+					id: "DCB098CF8F9559BF"
+					type: "item"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_ingot"
+					}
+					count: 1L
+				}
+				{
+					id: "56790828BD5E341E"
+					type: "item"
+					item: {
+						count: 1
+						id: "cataclysm:witherite_ingot"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8CA954D9FC916322"
+					type: "command"
+					command: "/destins bonusperso {p} 2 60"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

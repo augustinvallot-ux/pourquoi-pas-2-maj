@@ -1,0 +1,2148 @@
+{
+	"chapter.57C808ED2EDD12B2.title": "Le Système"
+	"quest.02EC97EF59FDB3C0.title": "Réveil"
+	"quest.02EC97EF59FDB3C0.quest_desc": [
+		"Le Système t'a choisi. Il te reste à choisir quoi devenir."
+		"Ouvre le menu de classe et prends-en une. Tu pourras en changer, mais ça coûte."
+	]
+	"quest.A6C97C0E1D7D892C.title": "Ce qui coule en toi"
+	"quest.A6C97C0E1D7D892C.quest_desc": [
+		"Ton origine décide de ton corps : vision, résistance, faiblesses."
+		"Elle s'éveille par étapes. Choisis-la."
+	]
+	"quest.C7CB88B885F68AC1.title": "De quoi tenir"
+	"quest.C7CB88B885F68AC1.quest_desc": [
+		"Personne ne survit au Système avec une pioche en bois."
+	]
+	"quest.04650A1EBDCB5E54.title": "Premiers niveaux"
+	"quest.04650A1EBDCB5E54.quest_desc": [
+		"L'XP de classe vient de ce que ta classe sait faire. Joue-la."
+	]
+	"quest.CE1417C70A30EF99.title": "L'arbre s'ouvre"
+	"quest.CE1417C70A30EF99.quest_desc": [
+		"Niveau 10. Ouvre ton arbre (K) et dépense tes points."
+		"Chaque branche change ta façon de te battre."
+	]
+	"quest.0057AFE0DBE3E215.title": "Plus profond"
+	"quest.0057AFE0DBE3E215.quest_desc": [
+		"Les vrais matériaux sont sous tes pieds."
+	]
+	"quest.407D5EE28E248D0B.title": "Lire le monde"
+	"quest.407D5EE28E248D0B.quest_desc": [
+		"Les structures cachent du butin, des tombeaux et des secrets."
+		"Explore-en cinq différentes."
+	]
+	"quest.97A6573AF8388839.title": "Ton premier boss"
+	"quest.97A6573AF8388839.quest_desc": [
+		"Un boss, n'importe lequel. Seul ou en groupe : le Système compte."
+	]
+	"quest.0913C59C148C11FD.title": "Sous le monde"
+	"quest.0913C59C148C11FD.quest_desc": [
+		"Le Nether n'est ouvert que si l'admin l'a décidé. Quand c'est fait, vas-y."
+	]
+	"quest.523377B2620B4DD6.title": "Rodé"
+	"quest.523377B2620B4DD6.quest_desc": [
+		"Niveau 20. Tu connais ta classe ; maintenant, apprends ses limites."
+	]
+	"quest.A9F7A130E2498D2F.title": "Le choix du niveau 30"
+	"quest.A9F7A130E2498D2F.quest_desc": [
+		"Garder deux classes, les fusionner, ou rester seul."
+		"Ce choix ne se défait pas facilement. Prends le temps."
+	]
+	"quest.20E35EE3FC10D409.title": "Chasseur de rois"
+	"quest.20E35EE3FC10D409.quest_desc": [
+		"Cinq boss différents. Les tableaux du hub te regardent."
+	]
+	"quest.8911C6BDA7C51B04.title": "La fin du monde"
+	"quest.8911C6BDA7C51B04.quest_desc": [
+		"L'End aussi s'ouvre quand l'admin le veut."
+	]
+	"quest.05E5DA4BA483115C.title": "Prestige"
+	"quest.05E5DA4BA483115C.quest_desc": [
+		"Repartir du niveau 1, plus fort. Une nouvelle case d'arbre, de nouveaux livres."
+		"C'est là que Destins commence vraiment."
+	]
+	"quest.2E79A943144A8235.title": "La forêt du crépuscule"
+	"quest.2E79A943144A8235.quest_desc": [
+		"Ses objets apparaissent dans JEI quand quelqu'un de ton équipe y entre."
+	]
+	"quest.342D9CCC19CF0D4B.title": "Au-dessus des nuages"
+	"quest.342D9CCC19CF0D4B.quest_desc": [
+		"Même règle : JEI s'ouvre à la première visite."
+	]
+	"quest.BDAABA7B6A6AFEED.title": "Deuxième prestige"
+	"quest.BDAABA7B6A6AFEED.quest_desc": [
+		"Formes rares, livres d'arbre, reliques liées : tout s'élargit."
+	]
+	"chapter.CA75B074FBF65C80.title": "Ta classe"
+	"quest.AA92CB0336CD2973.title": "Alchimiste"
+	"quest.AA92CB0336CD2973.quest_desc": [
+		"Tu as choisi : Alchimiste. Cette ligne ne suit que toi."
+	]
+	"quest.734E981B1B3CAD41.title": "Alchimiste — Les bases"
+	"quest.734E981B1B3CAD41.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.68BA2CC405A417E7.title": "Alchimiste — La voie"
+	"quest.68BA2CC405A417E7.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.EA4A3A2D499BB8CB.title": "Alchimiste — Au-delà"
+	"quest.EA4A3A2D499BB8CB.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.F2E30256E9803B90.title": "Alchimiste — Herboriste"
+	"quest.F2E30256E9803B90.quest_desc": [
+		"Les potions de soin soignent toute la zone"
+	]
+	"quest.783251CB3C851E10.title": "Alchimiste — Empoisonneur"
+	"quest.783251CB3C851E10.quest_desc": [
+		"Les poisons durent deux fois plus longtemps"
+	]
+	"quest.B272297B942151F1.title": "Alchimiste — Transmutateur"
+	"quest.B272297B942151F1.quest_desc": [
+		"8 fer en 1 or, ou 8 or en 1 diamant, une fois par jour"
+	]
+	"quest.0CA3BFC3988D0BE0.title": "Alchimiste — Fusion"
+	"quest.0CA3BFC3988D0BE0.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.B615FA6EB00829BF.title": "Alchimiste — Deux classes"
+	"quest.B615FA6EB00829BF.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.11F188F178CC34B7.title": "Alchimiste — Seul"
+	"quest.11F188F178CC34B7.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.0B616DA55ECD9D5A.title": "Arbalétrier"
+	"quest.0B616DA55ECD9D5A.quest_desc": [
+		"Tu as choisi : Arbalétrier. Cette ligne ne suit que toi."
+	]
+	"quest.DB52EC1B702301F1.title": "Arbalétrier — Les bases"
+	"quest.DB52EC1B702301F1.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.ED593187125469EA.title": "Arbalétrier — La voie"
+	"quest.ED593187125469EA.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.C683B349A712257B.title": "Arbalétrier — Au-delà"
+	"quest.C683B349A712257B.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.C7424A1A30430010.title": "Arbalétrier — Pistolero"
+	"quest.C7424A1A30430010.quest_desc": [
+		"Trois carreaux chargés d'avance"
+	]
+	"quest.1EF1A083913560C5.title": "Arbalétrier — Ingénieur"
+	"quest.1EF1A083913560C5.quest_desc": [
+		"Peut poser 2 tourelles-arbalètes"
+	]
+	"quest.36A47A3782D94BFB.title": "Arbalétrier — Chasseur de primes"
+	"quest.36A47A3782D94BFB.quest_desc": [
+		"Marque un mob : il brille et prend +20 % de dégâts"
+	]
+	"quest.DF53C2CEB435B6E7.title": "Arbalétrier — Fusion"
+	"quest.DF53C2CEB435B6E7.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.688D8B10CC410090.title": "Arbalétrier — Deux classes"
+	"quest.688D8B10CC410090.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.44E85D45905A7B7E.title": "Arbalétrier — Seul"
+	"quest.44E85D45905A7B7E.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.05AEA4E563F6FBE3.title": "Archéologue"
+	"quest.05AEA4E563F6FBE3.quest_desc": [
+		"Tu as choisi : Archéologue. Cette ligne ne suit que toi."
+	]
+	"quest.1C2634AA17BF697C.title": "Archéologue — Les bases"
+	"quest.1C2634AA17BF697C.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.B84ADBE0E59E77AA.title": "Archéologue — La voie"
+	"quest.B84ADBE0E59E77AA.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.31E0C6B1FF96960E.title": "Archéologue — Au-delà"
+	"quest.31E0C6B1FF96960E.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.32E1E281185DC0CC.title": "Archéologue — Fouilleur"
+	"quest.32E1E281185DC0CC.quest_desc": [
+		"Le pinceau révèle un objet de plus dans chaque bloc suspect"
+	]
+	"quest.A7C8E6A6A5FA9CF5.title": "Archéologue — Pilleur de tombes"
+	"quest.A7C8E6A6A5FA9CF5.quest_desc": [
+		"Les pièges des structures ne se déclenchent pas sous tes pieds"
+	]
+	"quest.CCB109C9B79E6D2A.title": "Archéologue — Érudit des dieux"
+	"quest.CCB109C9B79E6D2A.quest_desc": [
+		"Lit les inscriptions anciennes : un indice de plus sur ce qu'aime chaque dieu"
+	]
+	"quest.F53918739462D03D.title": "Archéologue — Fusion"
+	"quest.F53918739462D03D.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.73429E82762F594F.title": "Archéologue — Deux classes"
+	"quest.73429E82762F594F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.0BC866339FA1589F.title": "Archéologue — Seul"
+	"quest.0BC866339FA1589F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.F999EEE35A371BA7.title": "Archer"
+	"quest.F999EEE35A371BA7.quest_desc": [
+		"Tu as choisi : Archer. Cette ligne ne suit que toi."
+	]
+	"quest.EA9C2D506105D6C7.title": "Archer — Les bases"
+	"quest.EA9C2D506105D6C7.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.A0831FA42E8A96C2.title": "Archer — La voie"
+	"quest.A0831FA42E8A96C2.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.AADD7C7F38DEEC4F.title": "Archer — Au-delà"
+	"quest.AADD7C7F38DEEC4F.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.A088CBF8748A73C3.title": "Archer — Ranger"
+	"quest.A088CBF8748A73C3.quest_desc": [
+		"Flèches à effet : ronces, poison ou lumière"
+	]
+	"quest.F73931B155F25508.title": "Archer — Sniper"
+	"quest.F73931B155F25508.quest_desc": [
+		"Plus la cible est loin, plus la flèche fait mal, jusqu'à +50 %"
+	]
+	"quest.0CFB5405AD13AB20.title": "Archer — Chasseur"
+	"quest.0CFB5405AD13AB20.quest_desc": [
+		"Un faucon qui marque les cibles et attaque"
+	]
+	"quest.68B9AA68A40314DE.title": "Archer — Fusion"
+	"quest.68B9AA68A40314DE.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.D581DA1749BF4581.title": "Archer — Deux classes"
+	"quest.D581DA1749BF4581.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.249436F88A9A4B22.title": "Archer — Seul"
+	"quest.249436F88A9A4B22.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.D5AF413E6F986C06.title": "Artificier"
+	"quest.D5AF413E6F986C06.quest_desc": [
+		"Tu as choisi : Artificier. Cette ligne ne suit que toi."
+	]
+	"quest.DD29EB891F74B3FA.title": "Artificier — Les bases"
+	"quest.DD29EB891F74B3FA.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.B4A3C9C7D63E287F.title": "Artificier — La voie"
+	"quest.B4A3C9C7D63E287F.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.BC2820A5FAB37897.title": "Artificier — Au-delà"
+	"quest.BC2820A5FAB37897.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.64FFD34B5D5C7E99.title": "Artificier — Démolisseur"
+	"quest.64FFD34B5D5C7E99.quest_desc": [
+		"Explosions plus larges de 50 %"
+	]
+	"quest.42DD4B8D286A16BF.title": "Artificier — Pyrotechnicien"
+	"quest.42DD4B8D286A16BF.quest_desc": [
+		"Fusées à tête chercheuse"
+	]
+	"quest.AF81555470D7A223.title": "Artificier — Grenadier"
+	"quest.AF81555470D7A223.quest_desc": [
+		"Grenades de fumée, de glace et de flash"
+	]
+	"quest.5294E915AFE98D2A.title": "Artificier — Fusion"
+	"quest.5294E915AFE98D2A.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.BB005B8CF9AC25DC.title": "Artificier — Deux classes"
+	"quest.BB005B8CF9AC25DC.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E995E48FD2D6D61F.title": "Artificier — Seul"
+	"quest.E995E48FD2D6D61F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.5FD7F216DCA5C139.title": "Barde"
+	"quest.5FD7F216DCA5C139.quest_desc": [
+		"Tu as choisi : Barde. Cette ligne ne suit que toi."
+	]
+	"quest.2B1512386172CA45.title": "Barde — Les bases"
+	"quest.2B1512386172CA45.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.8A8355B607002B94.title": "Barde — La voie"
+	"quest.8A8355B607002B94.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.AD727D19332ED1B5.title": "Barde — Au-delà"
+	"quest.AD727D19332ED1B5.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.91F32C96D5977402.title": "Barde — Ménestrel"
+	"quest.91F32C96D5977402.quest_desc": [
+		"Deux mélodies actives en même temps"
+	]
+	"quest.6DFF4D47B20655DA.title": "Barde — Skalde"
+	"quest.6DFF4D47B20655DA.quest_desc": [
+		"Les mélodies s'appliquent aussi à soi, doublées"
+	]
+	"quest.3F63ED4F57152169.title": "Barde — Charmeur"
+	"quest.3F63ED4F57152169.quest_desc": [
+		"Peut rendre un mob neutre pendant 20 s"
+	]
+	"quest.8A60B21F87C420FC.title": "Barde — Fusion"
+	"quest.8A60B21F87C420FC.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.4F8E8093BB40B6F4.title": "Barde — Deux classes"
+	"quest.4F8E8093BB40B6F4.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.4F05B3CD46B55B6D.title": "Barde — Seul"
+	"quest.4F05B3CD46B55B6D.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.633BCB46E11AC55B.title": "Berserker"
+	"quest.633BCB46E11AC55B.quest_desc": [
+		"Tu as choisi : Berserker. Cette ligne ne suit que toi."
+	]
+	"quest.BDFC2F34ACA4C921.title": "Berserker — Les bases"
+	"quest.BDFC2F34ACA4C921.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.B892DBEE64DD27CC.title": "Berserker — La voie"
+	"quest.B892DBEE64DD27CC.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.E673F69155E4AC43.title": "Berserker — Au-delà"
+	"quest.E673F69155E4AC43.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.86A588602CD38F1B.title": "Berserker — Viking"
+	"quest.86A588602CD38F1B.quest_desc": [
+		"Deux haches lancées en même temps"
+	]
+	"quest.7E0EA1457FE5065A.title": "Berserker — Fou de guerre"
+	"quest.7E0EA1457FE5065A.quest_desc": [
+		"La Rage ne retombe plus en combat"
+	]
+	"quest.48D6E123A5ED57F0.title": "Berserker — Bourreau"
+	"quest.48D6E123A5ED57F0.quest_desc": [
+		"Les mobs sous 20 % de vie meurent en un coup, sauf les boss"
+	]
+	"quest.E109788A373BDD13.title": "Berserker — Fusion"
+	"quest.E109788A373BDD13.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.96AD746FAD9342A2.title": "Berserker — Deux classes"
+	"quest.96AD746FAD9342A2.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E254A5952966E6E9.title": "Berserker — Seul"
+	"quest.E254A5952966E6E9.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.CCFDC64C4C4F313B.title": "Briseur"
+	"quest.CCFDC64C4C4F313B.quest_desc": [
+		"Tu as choisi : Briseur. Cette ligne ne suit que toi."
+	]
+	"quest.5A55B5A7B95011EE.title": "Briseur — Les bases"
+	"quest.5A55B5A7B95011EE.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.F065B9F047C32757.title": "Briseur — La voie"
+	"quest.F065B9F047C32757.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.1F3977909B88FD26.title": "Briseur — Au-delà"
+	"quest.1F3977909B88FD26.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.4228E064753DB754.title": "Briseur — Marteau-tonnerre"
+	"quest.4228E064753DB754.quest_desc": [
+		"Chaque retombée appelle la foudre"
+	]
+	"quest.9EED9C7DF91AD464.title": "Briseur — Tremblement"
+	"quest.9EED9C7DF91AD464.quest_desc": [
+		"L'Onde de choc fait trembler le sol sur 8 blocs"
+	]
+	"quest.D3E835FDABF0F4B6.title": "Briseur — Forgeron de guerre"
+	"quest.D3E835FDABF0F4B6.quest_desc": [
+		"La masse se répare toute seule en frappant"
+	]
+	"quest.09D9BF1C66848A25.title": "Briseur — Fusion"
+	"quest.09D9BF1C66848A25.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.2A2C72CD57D50F4F.title": "Briseur — Deux classes"
+	"quest.2A2C72CD57D50F4F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.19D1FA58FC757087.title": "Briseur — Seul"
+	"quest.19D1FA58FC757087.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.6A0D5C5B94409C78.title": "Cavalier"
+	"quest.6A0D5C5B94409C78.quest_desc": [
+		"Tu as choisi : Cavalier. Cette ligne ne suit que toi."
+	]
+	"quest.51769121599259F7.title": "Cavalier — Les bases"
+	"quest.51769121599259F7.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.40169721D8528621.title": "Cavalier — La voie"
+	"quest.40169721D8528621.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.376FD428BD1D3A12.title": "Cavalier — Au-delà"
+	"quest.376FD428BD1D3A12.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.3A5B84FAAD9ABF9C.title": "Cavalier — Chevalier"
+	"quest.3A5B84FAAD9ABF9C.quest_desc": [
+		"Une lance de cavalerie, dégâts x3 au galop"
+	]
+	"quest.87F2E6A9F9174AA0.title": "Cavalier — Nomade"
+	"quest.87F2E6A9F9174AA0.quest_desc": [
+		"Les montures ne se fatiguent jamais, vitesse +20 %"
+	]
+	"quest.51C95C48698C403B.title": "Cavalier — Chevaucheur de ciel"
+	"quest.51C95C48698C403B.quest_desc": [
+		"Les montures volantes gagnent +40 % de vitesse"
+	]
+	"quest.5081DF956A654382.title": "Cavalier — Fusion"
+	"quest.5081DF956A654382.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.F660660EC57C4F85.title": "Cavalier — Deux classes"
+	"quest.F660660EC57C4F85.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.3FBB53E345A4287D.title": "Cavalier — Seul"
+	"quest.3FBB53E345A4287D.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.B1EA70884DA505E0.title": "Chasseur de démons"
+	"quest.B1EA70884DA505E0.quest_desc": [
+		"Tu as choisi : Chasseur de démons. Cette ligne ne suit que toi."
+	]
+	"quest.9223A3AA36C90EA7.title": "Chasseur de démons — Les bases"
+	"quest.9223A3AA36C90EA7.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.E00D85C48F9DFA89.title": "Chasseur de démons — La voie"
+	"quest.E00D85C48F9DFA89.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.E3B96340C0D8BD54.title": "Chasseur de démons — Au-delà"
+	"quest.E3B96340C0D8BD54.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.A7565BDD32401F22.title": "Chasseur de démons — Dévastation"
+	"quest.A7565BDD32401F22.quest_desc": [
+		"Glaives lancés qui rebondissent"
+	]
+	"quest.E963C8C5F381A513.title": "Chasseur de démons — Vengeance"
+	"quest.E963C8C5F381A513.quest_desc": [
+		"Pièges de feu infernal qui provoquent les mobs"
+	]
+	"quest.53CB253FC196ADD2.title": "Chasseur de démons — Souffle"
+	"quest.53CB253FC196ADD2.quest_desc": [
+		"Un souffle au choix : Eau, Flamme, Foudre ou Vent, avec des techniques numérotées"
+	]
+	"quest.C94F44F210356437.title": "Chasseur de démons — Fusion"
+	"quest.C94F44F210356437.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.4962F503B38DD0CE.title": "Chasseur de démons — Deux classes"
+	"quest.4962F503B38DD0CE.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.A4B3D8040CEB7093.title": "Chasseur de démons — Seul"
+	"quest.A4B3D8040CEB7093.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.AF788728D21F0C77.title": "Chevalier runique"
+	"quest.AF788728D21F0C77.quest_desc": [
+		"Tu as choisi : Chevalier runique. Cette ligne ne suit que toi."
+	]
+	"quest.BE7307BB9E8E77CA.title": "Chevalier runique — Les bases"
+	"quest.BE7307BB9E8E77CA.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.897DDF29AA41D605.title": "Chevalier runique — La voie"
+	"quest.897DDF29AA41D605.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.6BD40EA877285440.title": "Chevalier runique — Au-delà"
+	"quest.6BD40EA877285440.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.FE089949C8CA784D.title": "Chevalier runique — Givre"
+	"quest.FE089949C8CA784D.quest_desc": [
+		"Les coups ralentissent, les mobs gelés se brisent"
+	]
+	"quest.F353B73770ACEDD8.title": "Chevalier runique — Sang"
+	"quest.F353B73770ACEDD8.quest_desc": [
+		"Chaque coup soigne 5 % des dégâts faits"
+	]
+	"quest.14CCDA1844B91FB3.title": "Chevalier runique — Impie"
+	"quest.14CCDA1844B91FB3.quest_desc": [
+		"Les mobs tués explosent en peste"
+	]
+	"quest.3ABE63BDFA3AC010.title": "Chevalier runique — Fusion"
+	"quest.3ABE63BDFA3AC010.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.FB49ADD6DC482F2A.title": "Chevalier runique — Deux classes"
+	"quest.FB49ADD6DC482F2A.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.92647FD4FCDE98C3.title": "Chevalier runique — Seul"
+	"quest.92647FD4FCDE98C3.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.D8FC34C0278429D1.title": "Chronomancien"
+	"quest.D8FC34C0278429D1.quest_desc": [
+		"Tu as choisi : Chronomancien. Cette ligne ne suit que toi."
+	]
+	"quest.516F89096D5FC606.title": "Chronomancien — Les bases"
+	"quest.516F89096D5FC606.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.6876689D42674E0C.title": "Chronomancien — La voie"
+	"quest.6876689D42674E0C.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.5A91D0A54CEC9FDD.title": "Chronomancien — Au-delà"
+	"quest.5A91D0A54CEC9FDD.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.2AC08EF60A881EE3.title": "Chronomancien — Gardien du temps"
+	"quest.2AC08EF60A881EE3.quest_desc": [
+		"Annule la mort d'un allié en rembobinant ses 5 dernières secondes"
+	]
+	"quest.E0B7E97EFC623EA7.title": "Chronomancien — Briseur du temps"
+	"quest.E0B7E97EFC623EA7.quest_desc": [
+		"Les coups frappent deux fois : maintenant et 2 s plus tard"
+	]
+	"quest.1E11BED2AF9A1E19.title": "Chronomancien — Prophète"
+	"quest.1E11BED2AF9A1E19.quest_desc": [
+		"Voit la silhouette de l'attaque d'un boss 1 s avant"
+	]
+	"quest.9700C77BD96EC3F2.title": "Chronomancien — Fusion"
+	"quest.9700C77BD96EC3F2.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.92426DE4958F683F.title": "Chronomancien — Deux classes"
+	"quest.92426DE4958F683F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.88358B5D99CCEE35.title": "Chronomancien — Seul"
+	"quest.88358B5D99CCEE35.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.1BC70B929665EE45.title": "Cuisinier"
+	"quest.1BC70B929665EE45.quest_desc": [
+		"Tu as choisi : Cuisinier. Cette ligne ne suit que toi."
+	]
+	"quest.BAE92972667DF5BF.title": "Cuisinier — Les bases"
+	"quest.BAE92972667DF5BF.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.7333FDB72C4D92BA.title": "Cuisinier — La voie"
+	"quest.7333FDB72C4D92BA.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.CCD2AA0768C08BC1.title": "Cuisinier — Au-delà"
+	"quest.CCD2AA0768C08BC1.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.BCB429E0EF084B7B.title": "Cuisinier — Chef de guerre"
+	"quest.BCB429E0EF084B7B.quest_desc": [
+		"Les plats mangés en combat durent 20 % plus longtemps"
+	]
+	"quest.C77B063569782483.title": "Cuisinier — Pâtissier"
+	"quest.C77B063569782483.quest_desc": [
+		"Les desserts rendent du mana en plus de la faim"
+	]
+	"quest.C50C60328A3F0E12.title": "Cuisinier — Chef des bêtes"
+	"quest.C50C60328A3F0E12.quest_desc": [
+		"Cuisine les drops de boss : chaque plat de boss donne un de ses pouvoirs pendant 2 min"
+	]
+	"quest.7AC247DD42FE5863.title": "Cuisinier — Fusion"
+	"quest.7AC247DD42FE5863.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E8B73972E3608A5D.title": "Cuisinier — Deux classes"
+	"quest.E8B73972E3608A5D.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.EA6253D6D86B37FA.title": "Cuisinier — Seul"
+	"quest.EA6253D6D86B37FA.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.5BD0ECBAAF8D12E7.title": "Dompteur"
+	"quest.5BD0ECBAAF8D12E7.quest_desc": [
+		"Tu as choisi : Dompteur. Cette ligne ne suit que toi."
+	]
+	"quest.3E943EEB944812BE.title": "Dompteur — Les bases"
+	"quest.3E943EEB944812BE.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.2AC4A4C9CE3202A4.title": "Dompteur — La voie"
+	"quest.2AC4A4C9CE3202A4.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.FF1107E223CBA1CD.title": "Dompteur — Au-delà"
+	"quest.FF1107E223CBA1CD.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.BEF7F292F679E4F2.title": "Dompteur — Maître-chien"
+	"quest.BEF7F292F679E4F2.quest_desc": [
+		"Jusqu'à 6 loups"
+	]
+	"quest.14049C77C69E77F8.title": "Dompteur — Maître des dragons"
+	"quest.14049C77C69E77F8.quest_desc": [
+		"Les dragons gagnent +30 % de vie et de dégâts"
+	]
+	"quest.2430388E44C8EA49.title": "Dompteur — Zoologue"
+	"quest.2430388E44C8EA49.quest_desc": [
+		"Apprivoise des mobs sauvages, comme les ours ou les renards"
+	]
+	"quest.B98457E0074C0DDF.title": "Dompteur — Fusion"
+	"quest.B98457E0074C0DDF.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.8E24A60F3C126616.title": "Dompteur — Deux classes"
+	"quest.8E24A60F3C126616.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.C000906C671033CD.title": "Dompteur — Seul"
+	"quest.C000906C671033CD.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.5F0CE12E0CAD475C.title": "Druide"
+	"quest.5F0CE12E0CAD475C.quest_desc": [
+		"Tu as choisi : Druide. Cette ligne ne suit que toi."
+	]
+	"quest.BC17333DBF64D6FA.title": "Druide — Les bases"
+	"quest.BC17333DBF64D6FA.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.C9D109EDE198E3A2.title": "Druide — La voie"
+	"quest.C9D109EDE198E3A2.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.F6DF6756AD6D8E37.title": "Druide — Au-delà"
+	"quest.F6DF6756AD6D8E37.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.6C683894AB07C2CB.title": "Druide — Gardien des bêtes"
+	"quest.6C683894AB07C2CB.quest_desc": [
+		"La forme d'ours dure indéfiniment"
+	]
+	"quest.E6D0CDF2C957FEF0.title": "Druide — Équilibre"
+	"quest.E6D0CDF2C957FEF0.quest_desc": [
+		"Sorts de Nature et de Géo +20 %"
+	]
+	"quest.507D81A4A02570DB.title": "Druide — Restauration"
+	"quest.507D81A4A02570DB.quest_desc": [
+		"Les plantes posées soignent les alliés proches"
+	]
+	"quest.72607EDB0496ED94.title": "Druide — Fusion"
+	"quest.72607EDB0496ED94.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.2542FD6EFCCFDA4F.title": "Druide — Deux classes"
+	"quest.2542FD6EFCCFDA4F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.4AC6F16D8E191E92.title": "Druide — Seul"
+	"quest.4AC6F16D8E191E92.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.C768AAF9D9DFFF47.title": "Ensorceleur"
+	"quest.C768AAF9D9DFFF47.quest_desc": [
+		"Tu as choisi : Ensorceleur. Cette ligne ne suit que toi."
+	]
+	"quest.F40B1AF64974B232.title": "Ensorceleur — Les bases"
+	"quest.F40B1AF64974B232.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.CBB266226E732284.title": "Ensorceleur — La voie"
+	"quest.CBB266226E732284.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.3DBEFC2507169D5D.title": "Ensorceleur — Au-delà"
+	"quest.3DBEFC2507169D5D.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.FE2292FBD12B65B8.title": "Ensorceleur — Lignée draconique"
+	"quest.FE2292FBD12B65B8.quest_desc": [
+		"Ailes spectrales et sorts de Feu +20 %"
+	]
+	"quest.4BDA48624F64BB14.title": "Ensorceleur — Âme divine"
+	"quest.4BDA48624F64BB14.quest_desc": [
+		"Les soins sont aussi des attaques contre les morts-vivants"
+	]
+	"quest.FE18191A24EF4961.title": "Ensorceleur — Magie sauvage"
+	"quest.FE18191A24EF4961.quest_desc": [
+		"Marée sauvage à 20 %, avec des effets plus puissants"
+	]
+	"quest.8F12F8129CC14481.title": "Ensorceleur — Fusion"
+	"quest.8F12F8129CC14481.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E81595F21651FE3F.title": "Ensorceleur — Deux classes"
+	"quest.E81595F21651FE3F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.4353D86E0329C967.title": "Ensorceleur — Seul"
+	"quest.4353D86E0329C967.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.8A6A12E107B5D826.title": "Épéiste"
+	"quest.8A6A12E107B5D826.quest_desc": [
+		"Tu as choisi : Épéiste. Cette ligne ne suit que toi."
+	]
+	"quest.C2986928F0DAD46F.title": "Épéiste — Les bases"
+	"quest.C2986928F0DAD46F.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.0BEA18968EED977B.title": "Épéiste — La voie"
+	"quest.0BEA18968EED977B.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.4E10063E59A07B81.title": "Épéiste — Au-delà"
+	"quest.4E10063E59A07B81.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.1ACC6431E63F3227.title": "Épéiste — Duelliste"
+	"quest.1ACC6431E63F3227.quest_desc": [
+		"Chaque parade réussie donne +10 % de dégâts, cumulable 3 fois"
+	]
+	"quest.10BD966529A01989.title": "Épéiste — Maître-lame"
+	"quest.10BD966529A01989.quest_desc": [
+		"Une épée dans chaque main"
+	]
+	"quest.A8AA84646C552A62.title": "Épéiste — Samouraï"
+	"quest.A8AA84646C552A62.quest_desc": [
+		"Dégainer après 3 s sans frapper : critique garanti"
+	]
+	"quest.6B9CF406133080BC.title": "Épéiste — Fusion"
+	"quest.6B9CF406133080BC.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.820DB12A297D671B.title": "Épéiste — Deux classes"
+	"quest.820DB12A297D671B.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E4B336EE1B59FA8F.title": "Épéiste — Seul"
+	"quest.E4B336EE1B59FA8F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.7C40557798C193C6.title": "Exorciste"
+	"quest.7C40557798C193C6.quest_desc": [
+		"Tu as choisi : Exorciste. Cette ligne ne suit que toi."
+	]
+	"quest.24BC7A1E0983FF1D.title": "Exorciste — Les bases"
+	"quest.24BC7A1E0983FF1D.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.91DD15D431E65765.title": "Exorciste — La voie"
+	"quest.91DD15D431E65765.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.A2E323066CC97F3D.title": "Exorciste — Au-delà"
+	"quest.A2E323066CC97F3D.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.283A9D0594A6331D.title": "Exorciste — Chasseur d'esprits"
+	"quest.283A9D0594A6331D.quest_desc": [
+		"Dégâts x2 contre les fantômes, phantoms et vex"
+	]
+	"quest.5BEE8321C34769B2.title": "Exorciste — Sorcier maudit"
+	"quest.5BEE8321C34769B2.quest_desc": [
+		"Plus tu prends de coups, plus tes sceaux sont forts"
+	]
+	"quest.8ABA382C3C81CC5A.title": "Exorciste — Gardien des sceaux"
+	"quest.8ABA382C3C81CC5A.quest_desc": [
+		"Scelle un mob vaincu, puis le libère comme allié 30 s"
+	]
+	"quest.93D951BC59CE4C37.title": "Exorciste — Fusion"
+	"quest.93D951BC59CE4C37.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.DBFB2AF64F339138.title": "Exorciste — Deux classes"
+	"quest.DBFB2AF64F339138.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.51CCA742E3571C61.title": "Exorciste — Seul"
+	"quest.51CCA742E3571C61.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.BD73CAAD61A83BD7.title": "Gardien"
+	"quest.BD73CAAD61A83BD7.quest_desc": [
+		"Tu as choisi : Gardien. Cette ligne ne suit que toi."
+	]
+	"quest.B4AEB8F3D5F90EA1.title": "Gardien — Les bases"
+	"quest.B4AEB8F3D5F90EA1.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.5F8DBD6FE20501BA.title": "Gardien — La voie"
+	"quest.5F8DBD6FE20501BA.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.E1880BC7520ABAB9.title": "Gardien — Au-delà"
+	"quest.E1880BC7520ABAB9.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.1210ED1A3C40A069.title": "Gardien — Protecteur"
+	"quest.1210ED1A3C40A069.quest_desc": [
+		"+4 cœurs"
+	]
+	"quest.0878D880334DF793.title": "Gardien — Paladin"
+	"quest.0878D880334DF793.quest_desc": [
+		"Bloquer un coup soigne les alliés proches"
+	]
+	"quest.134601D5AD296C0F.title": "Gardien — Templier noir"
+	"quest.134601D5AD296C0F.quest_desc": [
+		"30 % des dégâts bloqués sont renvoyés"
+	]
+	"quest.A19E98DC3273C943.title": "Gardien — Fusion"
+	"quest.A19E98DC3273C943.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.EAECF0B9AAC821F0.title": "Gardien — Deux classes"
+	"quest.EAECF0B9AAC821F0.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.D9FC8F818C584424.title": "Gardien — Seul"
+	"quest.D9FC8F818C584424.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.9AA9669856EC2450.title": "Lame de l'ombre"
+	"quest.9AA9669856EC2450.quest_desc": [
+		"Tu as choisi : Lame de l'ombre. Cette ligne ne suit que toi."
+	]
+	"quest.8C9EB6BD8374A9CF.title": "Lame de l'ombre — Les bases"
+	"quest.8C9EB6BD8374A9CF.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.E27C7BB36A8F75AB.title": "Lame de l'ombre — La voie"
+	"quest.E27C7BB36A8F75AB.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.97D75AAD6F8ABE9B.title": "Lame de l'ombre — Au-delà"
+	"quest.97D75AAD6F8ABE9B.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.499F0579B41EBF2B.title": "Lame de l'ombre — Assassin"
+	"quest.499F0579B41EBF2B.quest_desc": [
+		"Coup dans le dos d'un mob qui ne t'a pas vu : dégâts x3"
+	]
+	"quest.AB3ED79235427F0F.title": "Lame de l'ombre — Ninja"
+	"quest.AB3ED79235427F0F.quest_desc": [
+		"Double saut et course sur les murs pendant 2 s"
+	]
+	"quest.80D7324FAF6E3131.title": "Lame de l'ombre — Hors-la-loi"
+	"quest.80D7324FAF6E3131.quest_desc": [
+		"Frapper un mob peut lui voler un objet"
+	]
+	"quest.BCE46493458CD6D5.title": "Lame de l'ombre — Fusion"
+	"quest.BCE46493458CD6D5.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.2E1E14001A585B89.title": "Lame de l'ombre — Deux classes"
+	"quest.2E1E14001A585B89.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E2922AC7E6B612E0.title": "Lame de l'ombre — Seul"
+	"quest.E2922AC7E6B612E0.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.0744CE3A025CB6E1.title": "Lancier"
+	"quest.0744CE3A025CB6E1.quest_desc": [
+		"Tu as choisi : Lancier. Cette ligne ne suit que toi."
+	]
+	"quest.E3CF3CC0E1E8C8A9.title": "Lancier — Les bases"
+	"quest.E3CF3CC0E1E8C8A9.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.8C1785229D1E88C5.title": "Lancier — La voie"
+	"quest.8C1785229D1E88C5.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.E7CDD3FDDAD0A0CF.title": "Lancier — Au-delà"
+	"quest.E7CDD3FDDAD0A0CF.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.630DAB4E9FDE300A.title": "Lancier — Dragon"
+	"quest.630DAB4E9FDE300A.quest_desc": [
+		"Le Saut du dragon monte deux fois plus haut"
+	]
+	"quest.5C58034D7044982A.title": "Lancier — Phalange"
+	"quest.5C58034D7044982A.quest_desc": [
+		"Lance et bouclier en même temps, portée conservée"
+	]
+	"quest.6B65D9C2FF6B8CE0.title": "Lancier — Chasseur des mers"
+	"quest.6B65D9C2FF6B8CE0.quest_desc": [
+		"Sous l'eau et sous la pluie : dégâts +25 %, vitesse +30 %"
+	]
+	"quest.CB5FF8D201B74015.title": "Lancier — Fusion"
+	"quest.CB5FF8D201B74015.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.D6D13517BEC74D1B.title": "Lancier — Deux classes"
+	"quest.D6D13517BEC74D1B.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.0B0E0BCBA274BA96.title": "Lancier — Seul"
+	"quest.0B0E0BCBA274BA96.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.6BE5037AEB7DEB73.title": "Mage élémentaire"
+	"quest.6BE5037AEB7DEB73.quest_desc": [
+		"Tu as choisi : Mage élémentaire. Cette ligne ne suit que toi."
+	]
+	"quest.FCE2B618EB3E406C.title": "Mage élémentaire — Les bases"
+	"quest.FCE2B618EB3E406C.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.154FE911442F3FB2.title": "Mage élémentaire — La voie"
+	"quest.154FE911442F3FB2.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.FC9F7811BF9F828A.title": "Mage élémentaire — Au-delà"
+	"quest.FC9F7811BF9F828A.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.0CCF25058FB32634.title": "Mage élémentaire — Pyromancien"
+	"quest.0CCF25058FB32634.quest_desc": [
+		"Les mobs en feu explosent à leur mort"
+	]
+	"quest.3EF53880E542F190.title": "Mage élémentaire — Cryomancien"
+	"quest.3EF53880E542F190.quest_desc": [
+		"Les mobs gelés prennent double dégâts"
+	]
+	"quest.07DFB2B11C509C49.title": "Mage élémentaire — Tempestaire"
+	"quest.07DFB2B11C509C49.quest_desc": [
+		"La foudre rebondit sur 3 mobs"
+	]
+	"quest.87441F8771E78FBB.title": "Mage élémentaire — Hydromancien"
+	"quest.87441F8771E78FBB.quest_desc": [
+		"Les sorts Aqua mouillent les mobs : +20 % de dégâts de foudre et de glace"
+	]
+	"quest.A7371886EB3AC5D9.title": "Mage élémentaire — Géomancien"
+	"quest.A7371886EB3AC5D9.quest_desc": [
+		"Les sorts de terre donnent +4 armure pendant 10 s"
+	]
+	"quest.381E6CED3CA02EF1.title": "Mage élémentaire — Fusion"
+	"quest.381E6CED3CA02EF1.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.2B76779DCA5AF0F4.title": "Mage élémentaire — Deux classes"
+	"quest.2B76779DCA5AF0F4.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E136864B21C05404.title": "Mage élémentaire — Seul"
+	"quest.E136864B21C05404.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.53CBD713F28F2FC0.title": "Marionnettiste"
+	"quest.53CBD713F28F2FC0.quest_desc": [
+		"Tu as choisi : Marionnettiste. Cette ligne ne suit que toi."
+	]
+	"quest.77280F36BD7B4694.title": "Marionnettiste — Les bases"
+	"quest.77280F36BD7B4694.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.AE9A5547F6848ADA.title": "Marionnettiste — La voie"
+	"quest.AE9A5547F6848ADA.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.B92536A0A32978E2.title": "Marionnettiste — Au-delà"
+	"quest.B92536A0A32978E2.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.A53EC61E46797CE1.title": "Marionnettiste — Maître des golems"
+	"quest.A53EC61E46797CE1.quest_desc": [
+		"Les marionnettes deviennent des golems de fer"
+	]
+	"quest.4009C2AE11DFB89E.title": "Marionnettiste — Ventriloque"
+	"quest.4009C2AE11DFB89E.quest_desc": [
+		"Les marionnettes provoquent les mobs"
+	]
+	"quest.059A88D56EA1D0AB.title": "Marionnettiste — Chirurgien des âmes"
+	"quest.059A88D56EA1D0AB.quest_desc": [
+		"Les mobs vaincus peuvent devenir des marionnettes"
+	]
+	"quest.8138E77569520B3C.title": "Marionnettiste — Fusion"
+	"quest.8138E77569520B3C.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.2D9136D3F0A92F8F.title": "Marionnettiste — Deux classes"
+	"quest.2D9136D3F0A92F8F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E5DFF9DA33C0C157.title": "Marionnettiste — Seul"
+	"quest.E5DFF9DA33C0C157.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.2F5768E6B8E38864.title": "Moine"
+	"quest.2F5768E6B8E38864.quest_desc": [
+		"Tu as choisi : Moine. Cette ligne ne suit que toi."
+	]
+	"quest.25BE0131D25911C4.title": "Moine — Les bases"
+	"quest.25BE0131D25911C4.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.25238B9B0E502EA6.title": "Moine — La voie"
+	"quest.25238B9B0E502EA6.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.438CE5299789082E.title": "Moine — Au-delà"
+	"quest.438CE5299789082E.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.07FDF5FB7B788627.title": "Moine — Maître brasseur"
+	"quest.07FDF5FB7B788627.quest_desc": [
+		"Boire une potion ou du lait : -30 % de dégâts reçus pendant 10 s"
+	]
+	"quest.AC6148C0B5011702.title": "Moine — Tisse-brume"
+	"quest.AC6148C0B5011702.quest_desc": [
+		"Les coups de poing soignent l'allié le plus blessé"
+	]
+	"quest.7EE228AB37340690.title": "Moine — Marche-vent"
+	"quest.7EE228AB37340690.quest_desc": [
+		"Chaque combo de 5 coups libère une tornade"
+	]
+	"quest.91184ECAF9C72984.title": "Moine — Fusion"
+	"quest.91184ECAF9C72984.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.C6D1D1BBC1BE097F.title": "Moine — Deux classes"
+	"quest.C6D1D1BBC1BE097F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.EFDEC7B3F8AA45F6.title": "Moine — Seul"
+	"quest.EFDEC7B3F8AA45F6.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.4F6DD2EFC6BE639F.title": "Nécromancien"
+	"quest.4F6DD2EFC6BE639F.quest_desc": [
+		"Tu as choisi : Nécromancien. Cette ligne ne suit que toi."
+	]
+	"quest.ABD41396D97882B7.title": "Nécromancien — Les bases"
+	"quest.ABD41396D97882B7.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.9A162202F2B5C125.title": "Nécromancien — La voie"
+	"quest.9A162202F2B5C125.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.9C7B0FDDB159F960.title": "Nécromancien — Au-delà"
+	"quest.9C7B0FDDB159F960.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.CFB44030EE9D8316.title": "Nécromancien — Liche"
+	"quest.CFB44030EE9D8316.quest_desc": [
+		"Puissance des sorts de Sang +25 %"
+	]
+	"quest.2E9EE7E29D17BAEF.title": "Nécromancien — Seigneur des os"
+	"quest.2E9EE7E29D17BAEF.quest_desc": [
+		"+2 invocations"
+	]
+	"quest.AC417735296F2EFD.title": "Nécromancien — Faucheur"
+	"quest.AC417735296F2EFD.quest_desc": [
+		"Chaque mob tué laisse une âme qui rend de la vie"
+	]
+	"quest.9492CB89DB481E93.title": "Nécromancien — Fusion"
+	"quest.9492CB89DB481E93.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E96345F6F2BD91A3.title": "Nécromancien — Deux classes"
+	"quest.E96345F6F2BD91A3.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.A0917AB21904DB9B.title": "Nécromancien — Seul"
+	"quest.A0917AB21904DB9B.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.9F068CAD1B946691.title": "Occultiste"
+	"quest.9F068CAD1B946691.quest_desc": [
+		"Tu as choisi : Occultiste. Cette ligne ne suit que toi."
+	]
+	"quest.3EC4CF3B03F5AD22.title": "Occultiste — Les bases"
+	"quest.3EC4CF3B03F5AD22.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.D3E9B98C052A2289.title": "Occultiste — La voie"
+	"quest.D3E9B98C052A2289.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.1EF92E570C751902.title": "Occultiste — Au-delà"
+	"quest.1EF92E570C751902.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.49CC94F6F3F8E70C.title": "Occultiste — Démoniste"
+	"quest.49CC94F6F3F8E70C.quest_desc": [
+		"Invoque un démon du Nether, un blaze ou un ghast miniature"
+	]
+	"quest.F9E4FB7B96C64934.title": "Occultiste — Affliction"
+	"quest.F9E4FB7B96C64934.quest_desc": [
+		"Trois malédictions à la fois sur le même mob"
+	]
+	"quest.64CAF57D9DA7C67D.title": "Occultiste — Voyageur du Vide"
+	"quest.64CAF57D9DA7C67D.quest_desc": [
+		"Téléportation courte sans recharge, mais coûteuse en mana"
+	]
+	"quest.7291E56ABE496033.title": "Occultiste — Fusion"
+	"quest.7291E56ABE496033.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.9D212469B02A7BE5.title": "Occultiste — Deux classes"
+	"quest.9D212469B02A7BE5.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.35A329DB341A93EC.title": "Occultiste — Seul"
+	"quest.35A329DB341A93EC.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.6368E4EC00C5AB95.title": "Pactisant"
+	"quest.6368E4EC00C5AB95.quest_desc": [
+		"Tu as choisi : Pactisant. Cette ligne ne suit que toi."
+	]
+	"quest.4ACA863914DDB1BD.title": "Pactisant — Les bases"
+	"quest.4ACA863914DDB1BD.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.F535E74D5FECC2C7.title": "Pactisant — La voie"
+	"quest.F535E74D5FECC2C7.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.6B1DEBDC19688833.title": "Pactisant — Au-delà"
+	"quest.6B1DEBDC19688833.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.835D311DA0C52EC4.title": "Pactisant — Pacte de la lame"
+	"quest.835D311DA0C52EC4.quest_desc": [
+		"Une arme invoquée qui grandit avec tes niveaux"
+	]
+	"quest.DCFEFE3E9EEC5672.title": "Pactisant — Pacte du tome"
+	"quest.DCFEFE3E9EEC5672.quest_desc": [
+		"Un sort de chaque école"
+	]
+	"quest.29D56BE02958B440.title": "Pactisant — Pacte de la chaîne"
+	"quest.29D56BE02958B440.quest_desc": [
+		"Un familier qui évolue comme un compagnon de Tensura"
+	]
+	"quest.427051C239B71BE3.title": "Pactisant — Fusion"
+	"quest.427051C239B71BE3.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.FA523DE538EADD79.title": "Pactisant — Deux classes"
+	"quest.FA523DE538EADD79.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.7B606CA1A9902E48.title": "Pactisant — Seul"
+	"quest.7B606CA1A9902E48.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.356FADC750AF41EA.title": "Prêtre"
+	"quest.356FADC750AF41EA.quest_desc": [
+		"Tu as choisi : Prêtre. Cette ligne ne suit que toi."
+	]
+	"quest.8127FAF12DC91176.title": "Prêtre — Les bases"
+	"quest.8127FAF12DC91176.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.3A62B6126E90B38C.title": "Prêtre — La voie"
+	"quest.3A62B6126E90B38C.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.6669F33FDA1174A0.title": "Prêtre — Au-delà"
+	"quest.6669F33FDA1174A0.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.3A3FC74368B3A117.title": "Prêtre — Sacré"
+	"quest.3A3FC74368B3A117.quest_desc": [
+		"Les soins en trop deviennent de l'absorption"
+	]
+	"quest.E4E037995001BFB6.title": "Prêtre — Discipline"
+	"quest.E4E037995001BFB6.quest_desc": [
+		"Pose des boucliers sur les alliés au lieu de les soigner"
+	]
+	"quest.BCDBCC63FE86C65A.title": "Prêtre — Ombre"
+	"quest.BCDBCC63FE86C65A.quest_desc": [
+		"Sorts Eldritch débloqués, ses dégâts le soignent"
+	]
+	"quest.5CE05D9C1AE90E35.title": "Prêtre — Fusion"
+	"quest.5CE05D9C1AE90E35.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.0FF7C95053652D29.title": "Prêtre — Deux classes"
+	"quest.0FF7C95053652D29.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.027BEC646E091FE9.title": "Prêtre — Seul"
+	"quest.027BEC646E091FE9.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.DBA22F7BCD139BA9.title": "Ritualiste"
+	"quest.DBA22F7BCD139BA9.quest_desc": [
+		"Tu as choisi : Ritualiste. Cette ligne ne suit que toi."
+	]
+	"quest.D35983DD26A2A0A9.title": "Ritualiste — Les bases"
+	"quest.D35983DD26A2A0A9.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.211F1FDD7FB74FA5.title": "Ritualiste — La voie"
+	"quest.211F1FDD7FB74FA5.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.299A63024F2E0C0B.title": "Ritualiste — Au-delà"
+	"quest.299A63024F2E0C0B.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.E2B2039C8FAE01B1.title": "Ritualiste — Loup-garou"
+	"quest.E2B2039C8FAE01B1.quest_desc": [
+		"La forme bestiale devient un loup-garou, +6 cœurs"
+	]
+	"quest.7D94574385C269E9.title": "Ritualiste — Maître des totems"
+	"quest.7D94574385C269E9.quest_desc": [
+		"Trois totems en même temps"
+	]
+	"quest.65CEEF468852B7B4.title": "Ritualiste — Vampire"
+	"quest.65CEEF468852B7B4.quest_desc": [
+		"Vol de vie +10 %, plus faible au soleil"
+	]
+	"quest.08B0C675B69C6A42.title": "Ritualiste — Fusion"
+	"quest.08B0C675B69C6A42.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.51D42CDF794D2B4E.title": "Ritualiste — Deux classes"
+	"quest.51D42CDF794D2B4E.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.5D0DEBBF88820213.title": "Ritualiste — Seul"
+	"quest.5D0DEBBF88820213.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.C499BF7581309563.title": "Tueur de titans"
+	"quest.C499BF7581309563.quest_desc": [
+		"Tu as choisi : Tueur de titans. Cette ligne ne suit que toi."
+	]
+	"quest.BBBB26A5475A4BDF.title": "Tueur de titans — Les bases"
+	"quest.BBBB26A5475A4BDF.quest_desc": [
+		"Niveau 10. Ta classe commence à avoir une forme."
+	]
+	"quest.CBBB7555A98579F3.title": "Tueur de titans — La voie"
+	"quest.CBBB7555A98579F3.quest_desc": [
+		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	]
+	"quest.3ABDE8D9A0755FE0.title": "Tueur de titans — Au-delà"
+	"quest.3ABDE8D9A0755FE0.quest_desc": [
+		"Premier prestige."
+	]
+	"quest.EDC1D268BD48B827.title": "Tueur de titans — Chasseur de dragons"
+	"quest.EDC1D268BD48B827.quest_desc": [
+		"+30 % de dégâts contre les créatures volantes"
+	]
+	"quest.E2D1CF4F0D9F7BE9.title": "Tueur de titans — Briseur de colosses"
+	"quest.E2D1CF4F0D9F7BE9.quest_desc": [
+		"Grimper sur les boss géants pour frapper leur point faible"
+	]
+	"quest.C6273A81708C0F6F.title": "Tueur de titans — Mercenaire"
+	"quest.C6273A81708C0F6F.quest_desc": [
+		"Les boss donnent 50 % de butin en plus"
+	]
+	"quest.99084661C02BE301.title": "Tueur de titans — Fusion"
+	"quest.99084661C02BE301.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.9149E36F1988524F.title": "Tueur de titans — Deux classes"
+	"quest.9149E36F1988524F.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"quest.E91391CA668151EC.title": "Tueur de titans — Seul"
+	"quest.E91391CA668151EC.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"chapter.A820E5C36224198D.title": "Ton origine"
+	"quest.4C734E7A2C7F647C.title": "Ange"
+	"quest.4C734E7A2C7F647C.quest_desc": [
+		"Tu as choisi : Ange. Cette ligne ne suit que toi."
+	]
+	"quest.CB3FD28B84E97AFB.title": "Ange — Archange"
+	"quest.CB3FD28B84E97AFB.quest_desc": [
+		"vrai vol de 10 s"
+	]
+	"quest.9F718E83B1F5EE99.title": "Ange — Séraphin"
+	"quest.9F718E83B1F5EE99.quest_desc": [
+		"aura de lumière, morts-vivants -20 % de dégâts"
+	]
+	"quest.680456DEA2E09D83.title": "Ange — Trône"
+	"quest.680456DEA2E09D83.quest_desc": [
+		"vol libre, faiblesse réduite. Branche secrète : Ange déchu"
+	]
+	"quest.040A6BC5212C19ED.title": "Arachnide"
+	"quest.040A6BC5212C19ED.quest_desc": [
+		"Tu as choisi : Arachnide. Cette ligne ne suit que toi."
+	]
+	"quest.27E96270EA60B739.title": "Arachnide — Tisseuse"
+	"quest.27E96270EA60B739.quest_desc": [
+		"toiles plus solides"
+	]
+	"quest.8CFE096B5E545023.title": "Arachnide — Drider"
+	"quest.8CFE096B5E545023.quest_desc": [
+		"+4 cœurs, toiles empoisonnées"
+	]
+	"quest.4B1B5BC9308E1625.title": "Arachnide — Reine araignée"
+	"quest.4B1B5BC9308E1625.quest_desc": [
+		"invoque des araignées alliées"
+	]
+	"quest.20F3DFD81769C6C8.title": "Avien"
+	"quest.20F3DFD81769C6C8.quest_desc": [
+		"Tu as choisi : Avien. Cette ligne ne suit que toi."
+	]
+	"quest.373A11675045E9CD.title": "Avien — Harpie"
+	"quest.373A11675045E9CD.quest_desc": [
+		"serres, attaque en piqué"
+	]
+	"quest.EA1D0EAE8963493C.title": "Avien — Roc"
+	"quest.EA1D0EAE8963493C.quest_desc": [
+		"peut porter un allié en planant"
+	]
+	"quest.9FD0D7FCCC3E6DD6.title": "Avien — Garuda"
+	"quest.9FD0D7FCCC3E6DD6.quest_desc": [
+		"vol libre, peut manger de la viande"
+	]
+	"quest.EAC7D413F9E204AF.title": "Centaure"
+	"quest.EAC7D413F9E204AF.quest_desc": [
+		"Tu as choisi : Centaure. Cette ligne ne suit que toi."
+	]
+	"quest.D52DFAD8C397C1F6.title": "Centaure — Centaure archer"
+	"quest.D52DFAD8C397C1F6.quest_desc": [
+		"arc +15 % au galop"
+	]
+	"quest.6818474BCFD9EB95.title": "Centaure — Sage centaure"
+	"quest.6818474BCFD9EB95.quest_desc": [
+		"mana max +60"
+	]
+	"quest.27253D18201B0532.title": "Centaure — Seigneur des plaines"
+	"quest.27253D18201B0532.quest_desc": [
+		"vitesse +40 %"
+	]
+	"quest.74ED5E1E603DAF84.title": "Changelin"
+	"quest.74ED5E1E603DAF84.quest_desc": [
+		"Tu as choisi : Changelin. Cette ligne ne suit que toi."
+	]
+	"quest.B494CCBCE2C7FBC8.title": "Changelin — Changelin rusé"
+	"quest.B494CCBCE2C7FBC8.quest_desc": [
+		"apparence de piglin ou d'illageois"
+	]
+	"quest.FD752D4077F4254B.title": "Changelin — Visage-mille"
+	"quest.FD752D4077F4254B.quest_desc": [
+		"apparence de n'importe quel mob vaincu"
+	]
+	"quest.A232E16BAF969D6F.title": "Changelin — Sans-visage"
+	"quest.A232E16BAF969D6F.quest_desc": [
+		"copie aussi une capacité du mob imité"
+	]
+	"quest.E3DDFA662CC032DC.title": "Démon"
+	"quest.E3DDFA662CC032DC.quest_desc": [
+		"Tu as choisi : Démon. Cette ligne ne suit que toi."
+	]
+	"quest.6106B07D956AA122.title": "Démon — Diablotin"
+	"quest.6106B07D956AA122.quest_desc": [
+		"boules de feu"
+	]
+	"quest.7FBB386ED9983D6C.title": "Démon — Queue de démon"
+	"quest.7FBB386ED9983D6C.quest_desc": [
+		"la queue pousse, +5 % dégâts"
+	]
+	"quest.2743D9CC6B868F0B.title": "Démon — Démon majeur"
+	"quest.2743D9CC6B868F0B.quest_desc": [
+		"ailes, +4 cœurs"
+	]
+	"quest.686BDA02DF6C356F.title": "Démon — Archidémon"
+	"quest.686BDA02DF6C356F.quest_desc": [
+		"invoque des démons du Nether. Branche secrète : Démon racheté"
+	]
+	"quest.3D9E3E372694858D.title": "Elfe"
+	"quest.3D9E3E372694858D.quest_desc": [
+		"Tu as choisi : Elfe. Cette ligne ne suit que toi."
+	]
+	"quest.24D8F96D7763D6CF.title": "Elfe — Haut-elfe"
+	"quest.24D8F96D7763D6CF.quest_desc": [
+		"mana max +50"
+	]
+	"quest.FE441C5761AA94E2.title": "Elfe — Elfe ancien"
+	"quest.FE441C5761AA94E2.quest_desc": [
+		"voit à travers les feuillages, arc +20 %"
+	]
+	"quest.735FE0498CBEF9CA.title": "Elfe — Esprit sylvestre"
+	"quest.735FE0498CBEF9CA.quest_desc": [
+		"invisible dans les arbres, faiblesse supprimée"
+	]
+	"quest.14C50180AA6F2BA7.title": "Elfe noir"
+	"quest.14C50180AA6F2BA7.quest_desc": [
+		"Tu as choisi : Elfe noir. Cette ligne ne suit que toi."
+	]
+	"quest.5536925A262727C9.title": "Elfe noir — Elfe de l'ombre"
+	"quest.5536925A262727C9.quest_desc": [
+		"invisible même debout dans le noir"
+	]
+	"quest.FEF3FE7B5478E407.title": "Elfe noir — Drow"
+	"quest.FEF3FE7B5478E407.quest_desc": [
+		"téléportation d'ombre en ombre"
+	]
+	"quest.F42B372EF55A34A9.title": "Elfe noir — Avatar de la nuit"
+	"quest.F42B372EF55A34A9.quest_desc": [
+		"+30 % à tout la nuit, plus aveuglé par le soleil"
+	]
+	"quest.F21114E2BF53B671.title": "Élytrin"
+	"quest.F21114E2BF53B671.quest_desc": [
+		"Tu as choisi : Élytrin. Cette ligne ne suit que toi."
+	]
+	"quest.C7ABB57B97076A28.title": "Élytrin — Ailé"
+	"quest.C7ABB57B97076A28.quest_desc": [
+		"plane plus longtemps"
+	]
+	"quest.795285D5E372527C.title": "Élytrin — Séraphin du vent"
+	"quest.795285D5E372527C.quest_desc": [
+		"un battement d'ailes donne un bond"
+	]
+	"quest.2E5EFFB2205F0375.title": "Élytrin — Seigneur des cieux"
+	"quest.2E5EFFB2205F0375.quest_desc": [
+		"vol libre, armure lourde permise"
+	]
+	"quest.1B70A8026259FFA3.title": "Enderien"
+	"quest.1B70A8026259FFA3.quest_desc": [
+		"Tu as choisi : Enderien. Cette ligne ne suit que toi."
+	]
+	"quest.5F392814D48A87C9.title": "Enderien — Marcheur du Vide"
+	"quest.5F392814D48A87C9.quest_desc": [
+		"téléportation de 12 blocs"
+	]
+	"quest.20F9E1FB53C19F80.title": "Enderien — Enderman ancien"
+	"quest.20F9E1FB53C19F80.quest_desc": [
+		"la pluie ne fait plus que ralentir"
+	]
+	"quest.DBB94C06F07B1D17.title": "Enderien — Avatar de l'End"
+	"quest.DBB94C06F07B1D17.quest_desc": [
+		"téléporte aussi les alliés proches"
+	]
+	"quest.5FC87CE1222996F4.title": "Fantôme"
+	"quest.5FC87CE1222996F4.quest_desc": [
+		"Tu as choisi : Fantôme. Cette ligne ne suit que toi."
+	]
+	"quest.0D7363477E2E533A.title": "Fantôme — Spectre"
+	"quest.0D7363477E2E533A.quest_desc": [
+		"traverse aussi portes et vitres"
+	]
+	"quest.76D34E7B44D38845.title": "Fantôme — Banshee"
+	"quest.76D34E7B44D38845.quest_desc": [
+		"un cri qui étourdit les mobs"
+	]
+	"quest.740D8C0F97D4E69A.title": "Fantôme — Faucheuse"
+	"quest.740D8C0F97D4E69A.quest_desc": [
+		"chaque mob tué rend 1 cœur, le soleil ne fait que ralentir"
+	]
+	"quest.016CE3E489D1DEDD.title": "Fée"
+	"quest.016CE3E489D1DEDD.quest_desc": [
+		"Tu as choisi : Fée. Cette ligne ne suit que toi."
+	]
+	"quest.57EE868B01983AA3.title": "Fée — Ailes transparentes"
+	"quest.57EE868B01983AA3.quest_desc": [
+		"chute lente en s'accroupissant dans le vide"
+	]
+	"quest.6E6637C1107FBAEE.title": "Fée — Pixie"
+	"quest.6E6637C1107FBAEE.quest_desc": [
+		"poussière de fée qui soigne les alliés"
+	]
+	"quest.31D1A45768D15FA5.title": "Fée — Sylphe"
+	"quest.31D1A45768D15FA5.quest_desc": [
+		"vrai vol de 10 s, recharge 30 s"
+	]
+	"quest.A428E7E4D80EAC0F.title": "Fée — Reine ou Roi des fées"
+	"quest.A428E7E4D80EAC0F.quest_desc": [
+		"vol libre, faiblesse réduite à -2 cœurs"
+	]
+	"quest.EC00EE6197FC0E63.title": "Félin"
+	"quest.EC00EE6197FC0E63.quest_desc": [
+		"Tu as choisi : Félin. Cette ligne ne suit que toi."
+	]
+	"quest.A311920AF177EA99.title": "Félin — Chat-garou"
+	"quest.A311920AF177EA99.quest_desc": [
+		"forme de chat à volonté"
+	]
+	"quest.2EDE09924FE55D43.title": "Félin — Panthère"
+	"quest.2EDE09924FE55D43.quest_desc": [
+		"dégâts +15 % dans le noir"
+	]
+	"quest.5F4B7E6D9EA9DA40.title": "Félin — Bakeneko"
+	"quest.5F4B7E6D9EA9DA40.quest_desc": [
+		"chat à deux queues, 9 vies"
+	]
+	"quest.FF1169423724674F.title": "Firbolg"
+	"quest.FF1169423724674F.quest_desc": [
+		"Tu as choisi : Firbolg. Cette ligne ne suit que toi."
+	]
+	"quest.3A5F70E0BE1244A7.title": "Firbolg — Firbolg sage"
+	"quest.3A5F70E0BE1244A7.quest_desc": [
+		"les plantes poussent autour"
+	]
+	"quest.E4442ACA5B42BB9F.title": "Firbolg — Gardien des bois"
+	"quest.E4442ACA5B42BB9F.quest_desc": [
+		"les arbres le soignent"
+	]
+	"quest.8D71B7627D020A4B.title": "Firbolg — Esprit géant de la forêt"
+	"quest.8D71B7627D020A4B.quest_desc": [
+		"taille +30 %, +8 cœurs"
+	]
+	"quest.B8DA2EF2B1BBB07C.title": "Forgelier"
+	"quest.B8DA2EF2B1BBB07C.quest_desc": [
+		"Tu as choisi : Forgelier. Cette ligne ne suit que toi."
+	]
+	"quest.B355EEADE306BE73.title": "Forgelier — Forgelier blindé"
+	"quest.B355EEADE306BE73.quest_desc": [
+		"+4 armure"
+	]
+	"quest.2EEB2020310139B6.title": "Forgelier — Forgelier de guerre"
+	"quest.2EEB2020310139B6.quest_desc": [
+		"arme intégrée au bras"
+	]
+	"quest.06DA508402DDCA42.title": "Forgelier — Titan d'acier"
+	"quest.06DA508402DDCA42.quest_desc": [
+		"se répare tout seul"
+	]
+	"quest.4E9349C597307241.title": "Genasi"
+	"quest.4E9349C597307241.quest_desc": [
+		"Tu as choisi : Genasi. Cette ligne ne suit que toi."
+	]
+	"quest.97C86AE29778B503.title": "Genasi — Élémentaire mineur"
+	"quest.97C86AE29778B503.quest_desc": [
+		"petit sort gratuit"
+	]
+	"quest.74CBC203D56D384F.title": "Genasi — Élémentaire majeur"
+	"quest.74CBC203D56D384F.quest_desc": [
+		"immunisé à son élément"
+	]
+	"quest.68E780F20E9C3D58.title": "Genasi — Seigneur élémentaire"
+	"quest.68E780F20E9C3D58.quest_desc": [
+		"forme élémentaire 20 s"
+	]
+	"quest.ABD3E6536EBF02D0.title": "Géolithe"
+	"quest.ABD3E6536EBF02D0.quest_desc": [
+		"Tu as choisi : Géolithe. Cette ligne ne suit que toi."
+	]
+	"quest.EEB628DEF0D19E9F.title": "Géolithe — Golem de pierre"
+	"quest.EEB628DEF0D19E9F.quest_desc": [
+		"+3 armure"
+	]
+	"quest.84A5C3B5E5677FF8.title": "Géolithe — Golem de fer"
+	"quest.84A5C3B5E5677FF8.quest_desc": [
+		"casse le fer à mains nues, +4 cœurs"
+	]
+	"quest.91BE6655EE259EC1.title": "Géolithe — Colosse ancien"
+	"quest.91BE6655EE259EC1.quest_desc": [
+		"plus grand, la lenteur disparaît"
+	]
+	"quest.3B6AD746D984C5E1.title": "Gnome"
+	"quest.3B6AD746D984C5E1.quest_desc": [
+		"Tu as choisi : Gnome. Cette ligne ne suit que toi."
+	]
+	"quest.4041518C79FF75FB.title": "Gnome — Gnome inventeur"
+	"quest.4041518C79FF75FB.quest_desc": [
+		"un petit robot compagnon"
+	]
+	"quest.7904A0E36BB6FC2A.title": "Gnome — Gnome savant"
+	"quest.7904A0E36BB6FC2A.quest_desc": [
+		"mana max +80"
+	]
+	"quest.32A0E897FDE7877A.title": "Gnome — Grand inventeur"
+	"quest.32A0E897FDE7877A.quest_desc": [
+		"le robot devient un golem de combat"
+	]
+	"quest.7878A1A5871785B2.title": "Gobelin"
+	"quest.7878A1A5871785B2.quest_desc": [
+		"Tu as choisi : Gobelin. Cette ligne ne suit que toi."
+	]
+	"quest.83EBA22453241021.title": "Gobelin — Gobelin aguerri"
+	"quest.83EBA22453241021.quest_desc": [
+		"+2 cœurs, vision de nuit dans les grottes"
+	]
+	"quest.041B688DADCD8D52.title": "Gobelin — Hobgobelin"
+	"quest.041B688DADCD8D52.quest_desc": [
+		"taille normale, +4 cœurs, faiblesse supprimée"
+	]
+	"quest.9CBD5248DFF15B81.title": "Gobelin — Au choix"
+	"quest.9CBD5248DFF15B81.quest_desc": [
+		"Ogre (+6 cœurs, dégâts +20 %) ou Orque (rejoint la chaîne Orque)"
+	]
+	"quest.2A584B2055CC8CB1.title": "Gobelin — Kijin, depuis Ogre"
+	"quest.2A584B2055CC8CB1.quest_desc": [
+		"vitesse +20 %, dégâts +20 %, cri d'intimidation"
+	]
+	"quest.B80955F161A60243.title": "Goliath"
+	"quest.B80955F161A60243.quest_desc": [
+		"Tu as choisi : Goliath. Cette ligne ne suit que toi."
+	]
+	"quest.4221AC5B8EBC76EE.title": "Goliath — Goliath des pics"
+	"quest.4221AC5B8EBC76EE.quest_desc": [
+		"immunisé au froid"
+	]
+	"quest.EF38A0D34ED98FE3.title": "Goliath — Enfant des géants"
+	"quest.EF38A0D34ED98FE3.quest_desc": [
+		"taille +20 %"
+	]
+	"quest.06CED769BEBE05E4.title": "Goliath — Géant des tempêtes"
+	"quest.06CED769BEBE05E4.quest_desc": [
+		"appelle la foudre"
+	]
+	"quest.11856BEA8ECD6AE1.title": "Halfelin"
+	"quest.11856BEA8ECD6AE1.quest_desc": [
+		"Tu as choisi : Halfelin. Cette ligne ne suit que toi."
+	]
+	"quest.DCF796D40DC5A078.title": "Halfelin — Halfelin agile"
+	"quest.DCF796D40DC5A078.quest_desc": [
+		"esquive 15 %"
+	]
+	"quest.49B91B1356BB9CE2.title": "Halfelin — Halfelin héroïque"
+	"quest.49B91B1356BB9CE2.quest_desc": [
+		"butin +20 %"
+	]
+	"quest.164952E26D5F8BEF.title": "Halfelin — Porteur de l'anneau"
+	"quest.164952E26D5F8BEF.quest_desc": [
+		"invisible 10 s, recharge 60 s"
+	]
+	"quest.C7D0421E5E921AF5.title": "Homme-lézard"
+	"quest.C7D0421E5E921AF5.quest_desc": [
+		"Tu as choisi : Homme-lézard. Cette ligne ne suit que toi."
+	]
+	"quest.6B3901F4E85DF74D.title": "Homme-lézard — Guerrier écaille"
+	"quest.6B3901F4E85DF74D.quest_desc": [
+		"+2 armure"
+	]
+	"quest.BF0C054DD0234195.title": "Homme-lézard — Naga"
+	"quest.BF0C054DD0234195.quest_desc": [
+		"corps de serpent, nage très rapide"
+	]
+	"quest.E503468E41C1EC47.title": "Homme-lézard — Basilic"
+	"quest.E503468E41C1EC47.quest_desc": [
+		"un regard pétrifie un mob 3 s, le froid ne gêne plus"
+	]
+	"quest.0DF16CFFEEF189D9.title": "Humain"
+	"quest.0DF16CFFEEF189D9.quest_desc": [
+		"Tu as choisi : Humain. Cette ligne ne suit que toi."
+	]
+	"quest.76198FAD20108F22.title": "Humain — Aventurier"
+	"quest.76198FAD20108F22.quest_desc": [
+		"+15 % d'XP"
+	]
+	"quest.9F7ECC19106AC2C8.title": "Humain — Héros"
+	"quest.9F7ECC19106AC2C8.quest_desc": [
+		"+2 cœurs, +10 % à tout"
+	]
+	"quest.962FA07DC24A60EA.title": "Humain — Au choix"
+	"quest.962FA07DC24A60EA.quest_desc": [
+		"Demi-dieu (résistance +20 %), Saint (soins reçus x2), ou branche secrète Seigneur démon"
+	]
+	"quest.7818F4E633FDDE4E.title": "Kitsune"
+	"quest.7818F4E633FDDE4E.quest_desc": [
+		"Tu as choisi : Kitsune. Cette ligne ne suit que toi."
+	]
+	"quest.9AFB7C3FA4994150.title": "Kitsune — Une queue"
+	"quest.9AFB7C3FA4994150.quest_desc": [
+		"pelage au choix, +3 % vitesse"
+	]
+	"quest.774171436FB64812.title": "Kitsune — Deux queues"
+	"quest.774171436FB64812.quest_desc": [
+		"feu follet qui éclaire la nuit"
+	]
+	"quest.C93DAB4CD1DBF877.title": "Kitsune — Trois queues"
+	"quest.C93DAB4CD1DBF877.quest_desc": [
+		"2 illusions, feu de renard bleu"
+	]
+	"quest.62B790A6FE43AF02.title": "Kitsune — Quatre queues"
+	"quest.62B790A6FE43AF02.quest_desc": [
+		"les illusions durent 2 s de plus"
+	]
+	"quest.A6FFC48EB66A744C.title": "Kitsune — Cinq queues"
+	"quest.A6FFC48EB66A744C.quest_desc": [
+		"pas de renard, chute réduite de moitié"
+	]
+	"quest.CB17AF064FC4ED58.title": "Kitsune — Six queues"
+	"quest.CB17AF064FC4ED58.quest_desc": [
+		"téléportation par illusion"
+	]
+	"quest.F8DFC15CA00B3977.title": "Kitsune — Sept queues"
+	"quest.F8DFC15CA00B3977.quest_desc": [
+		"feu de renard plus chaud (+20 % dégâts de feu)"
+	]
+	"quest.DC93AD89DDEEA398.title": "Kitsune — Huit queues"
+	"quest.DC93AD89DDEEA398.quest_desc": [
+		"une illusion de plus"
+	]
+	"quest.231D426EDAA41418.title": "Kitsune — Neuf queues"
+	"quest.231D426EDAA41418.quest_desc": [
+		"3 illusions qui frappent, renard géant 20 s"
+	]
+	"quest.E3FE3B9A24E39DA1.title": "Kobold"
+	"quest.E3FE3B9A24E39DA1.quest_desc": [
+		"Tu as choisi : Kobold. Cette ligne ne suit que toi."
+	]
+	"quest.7BC5DDA064166D4A.title": "Kobold — Kobold royal"
+	"quest.7BC5DDA064166D4A.quest_desc": [
+		"trouve des minerais à travers 8 blocs"
+	]
+	"quest.ED03CB97E87E4A81.title": "Kobold — Au choix"
+	"quest.ED03CB97E87E4A81.quest_desc": [
+		"Kobold-dragon (rejoint Sang de dragon) ou Maître des mines (minage +30 %)"
+	]
+	"quest.96987571ABCFC466.title": "Kobold — Wyverne"
+	"quest.96987571ABCFC466.quest_desc": [
+		"vol plané et queue empoisonnée"
+	]
+	"quest.36D4D4772527DCB9.title": "Merling"
+	"quest.36D4D4772527DCB9.quest_desc": [
+		"Tu as choisi : Merling. Cette ligne ne suit que toi."
+	]
+	"quest.99C1703BD984AC83.title": "Merling — Triton"
+	"quest.99C1703BD984AC83.quest_desc": [
+		"trident +15 %"
+	]
+	"quest.6D25009B7E7B6124.title": "Merling — Léviathan juvénile"
+	"quest.6D25009B7E7B6124.quest_desc": [
+		"5 min hors de l'eau"
+	]
+	"quest.71E32A0289282873.title": "Merling — Seigneur des abysses"
+	"quest.71E32A0289282873.quest_desc": [
+		"contrôle les courants, mobs marins alliés"
+	]
+	"quest.4CFA2154E10513DB.title": "Minotaure"
+	"quest.4CFA2154E10513DB.quest_desc": [
+		"Tu as choisi : Minotaure. Cette ligne ne suit que toi."
+	]
+	"quest.C301D51D7B47693B.title": "Minotaure — Minotaure furieux"
+	"quest.C301D51D7B47693B.quest_desc": [
+		"charge plus forte"
+	]
+	"quest.8C8A1E708B23263B.title": "Minotaure — Gardien du labyrinthe"
+	"quest.8C8A1E708B23263B.quest_desc": [
+		"immunisé au recul"
+	]
+	"quest.072465D298730A31.title": "Minotaure — Roi minotaure"
+	"quest.072465D298730A31.quest_desc": [
+		"la charge traverse tous les mobs"
+	]
+	"quest.2975D6610F51E72F.title": "Nain"
+	"quest.2975D6610F51E72F.quest_desc": [
+		"Tu as choisi : Nain. Cette ligne ne suit que toi."
+	]
+	"quest.CEAB00FC485E6615.title": "Nain — Nain de fer"
+	"quest.CEAB00FC485E6615.quest_desc": [
+		"+2 armure"
+	]
+	"quest.4601F5511DA54F81.title": "Nain — Seigneur des runes"
+	"quest.4601F5511DA54F81.quest_desc": [
+		"une rune de feu, de glace ou de solidité sur l'équipement"
+	]
+	"quest.E7D76D75A590AF62.title": "Nain — Forgeron éternel"
+	"quest.E7D76D75A590AF62.quest_desc": [
+		"l'équipement ne s'use plus"
+	]
+	"quest.9FAC7BB758FBB84A.title": "Né du ciel"
+	"quest.9FAC7BB758FBB84A.quest_desc": [
+		"Tu as choisi : Né du ciel. Cette ligne ne suit que toi."
+	]
+	"quest.248077051CEFD712.title": "Né du ciel — Voyageur céleste"
+	"quest.248077051CEFD712.quest_desc": [
+		"vitesse +15 % dans l'Aether"
+	]
+	"quest.7F305836DB218C0E.title": "Né du ciel — Valkyrie céleste"
+	"quest.7F305836DB218C0E.quest_desc": [
+		"chute lente permanente, +20 % depuis les airs"
+	]
+	"quest.577C862CE42C0746.title": "Né du ciel — Ange de l'Aether"
+	"quest.577C862CE42C0746.quest_desc": [
+		"vol libre dans l'Aether, faiblesse supprimée"
+	]
+	"quest.8660E0E1E698C8C4.title": "Né du feu"
+	"quest.8660E0E1E698C8C4.quest_desc": [
+		"Tu as choisi : Né du feu. Cette ligne ne suit que toi."
+	]
+	"quest.6C0526AAB826B4AB.title": "Né du feu — Ifrit"
+	"quest.6C0526AAB826B4AB.quest_desc": [
+		"laisse une traînée de feu"
+	]
+	"quest.FF1525E0D7EAA32A.title": "Né du feu — Seigneur des braises"
+	"quest.FF1525E0D7EAA32A.quest_desc": [
+		"l'eau ne fait plus que ralentir"
+	]
+	"quest.B6FFCA916485CB32.title": "Né du feu — Phénix"
+	"quest.B6FFCA916485CB32.quest_desc": [
+		"renaît de ses cendres une fois toutes les 20 min"
+	]
+	"quest.62F197174B70542F.title": "Orque"
+	"quest.62F197174B70542F.quest_desc": [
+		"Tu as choisi : Orque. Cette ligne ne suit que toi."
+	]
+	"quest.7C26E5226EC3253A.title": "Orque — Orque de guerre"
+	"quest.7C26E5226EC3253A.quest_desc": [
+		"dégâts +10 %"
+	]
+	"quest.5DE613FB5B92EE64.title": "Orque — Chef de clan"
+	"quest.5DE613FB5B92EE64.quest_desc": [
+		"les alliés proches gagnent +10 % de dégâts"
+	]
+	"quest.FB54DD64AD1E7CF0.title": "Orque — Haut-orque"
+	"quest.FB54DD64AD1E7CF0.quest_desc": [
+		"+6 cœurs, immunisé au recul"
+	]
+	"quest.892AE8157EA44AD7.title": "Revenant"
+	"quest.892AE8157EA44AD7.quest_desc": [
+		"Tu as choisi : Revenant. Cette ligne ne suit que toi."
+	]
+	"quest.73EB443B0FBD4651.title": "Revenant — Goule"
+	"quest.73EB443B0FBD4651.quest_desc": [
+		"la chair putréfiée soigne"
+	]
+	"quest.71BDCE9DF1E405B4.title": "Revenant — Wight"
+	"quest.71BDCE9DF1E405B4.quest_desc": [
+		"touche glacée qui ralentit"
+	]
+	"quest.586DC5B5F31A1A3D.title": "Revenant — Au choix"
+	"quest.586DC5B5F31A1A3D.quest_desc": [
+		"Liche (sorts +20 %, immortel une fois par jour) ou Chevalier de la mort (+6 cœurs, vol de vie +10 %)"
+	]
+	"quest.9E8C178E24AD5938.title": "Sang de dragon"
+	"quest.9E8C178E24AD5938.quest_desc": [
+		"Tu as choisi : Sang de dragon. Cette ligne ne suit que toi."
+	]
+	"quest.89A448EE38E4F75F.title": "Sang de dragon — Draconide"
+	"quest.89A448EE38E4F75F.quest_desc": [
+		"écailles, +3 armure"
+	]
+	"quest.DDCE942617D2704A.title": "Sang de dragon — Griffes"
+	"quest.DDCE942617D2704A.quest_desc": [
+		"dégâts à mains nues +50 %"
+	]
+	"quest.6F9D73B9C6A19FBA.title": "Sang de dragon — Cornes"
+	"quest.6F9D73B9C6A19FBA.quest_desc": [
+		"les cornes poussent, +1 armure"
+	]
+	"quest.C0C4F42436B7E399.title": "Sang de dragon — Demi-dragon"
+	"quest.C0C4F42436B7E399.quest_desc": [
+		"ailes pour planer, souffle plus long"
+	]
+	"quest.E8CFF8A1BF54E360.title": "Sang de dragon — Dragon"
+	"quest.E8CFF8A1BF54E360.quest_desc": [
+		"vol libre, immunisé au feu, faiblesse supprimée"
+	]
+	"quest.6D7939142190D6A1.title": "Satyre"
+	"quest.6D7939142190D6A1.quest_desc": [
+		"Tu as choisi : Satyre. Cette ligne ne suit que toi."
+	]
+	"quest.05A1BC247B3CB6E8.title": "Satyre — Satyre musicien"
+	"quest.05A1BC247B3CB6E8.quest_desc": [
+		"mélodies sans instrument"
+	]
+	"quest.CD5E7C98C3415F64.title": "Satyre — Faune"
+	"quest.CD5E7C98C3415F64.quest_desc": [
+		"les animaux le suivent"
+	]
+	"quest.A936917BE472CD75.title": "Satyre — Pan"
+	"quest.A936917BE472CD75.quest_desc": [
+		"sa flûte fait fuir tous les mobs"
+	]
+	"quest.FFCDCDD3D15F8C98.title": "Shulk"
+	"quest.FFCDCDD3D15F8C98.quest_desc": [
+		"Tu as choisi : Shulk. Cette ligne ne suit que toi."
+	]
+	"quest.895082EF20D27255.title": "Shulk — Gardien de l'End"
+	"quest.895082EF20D27255.quest_desc": [
+		"18 cases en plus"
+	]
+	"quest.59CBA2AF9E83FBD5.title": "Shulk — Shulker ancien"
+	"quest.59CBA2AF9E83FBD5.quest_desc": [
+		"tire des projectiles de lévitation"
+	]
+	"quest.AC1B0A2A8E37466E.title": "Shulk — Forteresse vivante"
+	"quest.AC1B0A2A8E37466E.quest_desc": [
+		"armure +8, mange moins"
+	]
+	"quest.494879041B583000.title": "Sirène"
+	"quest.494879041B583000.quest_desc": [
+		"Tu as choisi : Sirène. Cette ligne ne suit que toi."
+	]
+	"quest.40AED9BCFBC3BC00.title": "Sirène — Sirène envoûtante"
+	"quest.40AED9BCFBC3BC00.quest_desc": [
+		"le chant immobilise"
+	]
+	"quest.6AB5FEDF8FD2A875.title": "Sirène — Reine des sirènes"
+	"quest.6AB5FEDF8FD2A875.quest_desc": [
+		"les gardiens sont neutres"
+	]
+	"quest.FA4B6DFCE6065A37.title": "Sirène — Voix des océans"
+	"quest.FA4B6DFCE6065A37.quest_desc": [
+		"le chant soigne les alliés"
+	]
+	"quest.169FFEFA14E160D7.title": "Slime"
+	"quest.169FFEFA14E160D7.quest_desc": [
+		"Tu as choisi : Slime. Cette ligne ne suit que toi."
+	]
+	"quest.564A4214AF6D812D.title": "Slime — Goutte"
+	"quest.564A4214AF6D812D.quest_desc": [
+		"petite forme gélatineuse, rebondit sur les chutes"
+	]
+	"quest.1DB2DC92D17592F2.title": "Slime — Slime majeur"
+	"quest.1DB2DC92D17592F2.quest_desc": [
+		"+4 cœurs, absorbe 2 effets"
+	]
+	"quest.71C5F2415EACBDE3.title": "Slime — Slime magique"
+	"quest.71C5F2415EACBDE3.quest_desc": [
+		"copie un passif d'un mob vaincu"
+	]
+	"quest.F8F8051F22E22FDD.title": "Slime — Gelée vivante"
+	"quest.F8F8051F22E22FDD.quest_desc": [
+		"la gelée se dresse en silhouette, +2 cœurs"
+	]
+	"quest.B485A3AE609A63A2.title": "Slime — Slime primordial"
+	"quest.B485A3AE609A63A2.quest_desc": [
+		"garde 3 capacités copiées, forme humaine, faiblesses supprimées"
+	]
+	"quest.4AC44C8E00C9F73B.title": "Squelette"
+	"quest.4AC44C8E00C9F73B.quest_desc": [
+		"Tu as choisi : Squelette. Cette ligne ne suit que toi."
+	]
+	"quest.697D4D88D43D0D95.title": "Squelette — Squelette guerrier"
+	"quest.697D4D88D43D0D95.quest_desc": [
+		"+4 cœurs"
+	]
+	"quest.4279AFEE9BF5815E.title": "Squelette — Chevalier squelette"
+	"quest.4279AFEE9BF5815E.quest_desc": [
+		"armure noire, +4 armure"
+	]
+	"quest.84AACB541F7F82C3.title": "Squelette — Roi squelette"
+	"quest.84AACB541F7F82C3.quest_desc": [
+		"les morts-vivants proches deviennent alliés"
+	]
+	"quest.BE0C60279AD78063.title": "Tortle"
+	"quest.BE0C60279AD78063.quest_desc": [
+		"Tu as choisi : Tortle. Cette ligne ne suit que toi."
+	]
+	"quest.5510C5E9D310DE09.title": "Tortle — Tortle robuste"
+	"quest.5510C5E9D310DE09.quest_desc": [
+		"se cache dans sa carapace"
+	]
+	"quest.161918B4BCD78F6D.title": "Tortle — Tortle ancien"
+	"quest.161918B4BCD78F6D.quest_desc": [
+		"vitesse normale"
+	]
+	"quest.947796A57FB39DE8.title": "Tortle — Tortue-monde"
+	"quest.947796A57FB39DE8.quest_desc": [
+		"la carapace protège les alliés derrière"
+	]
+	"chapter.9D1495B5A70E9A30.title": "Iron's Spellbooks"
+	"quest.F291422B01FF887F.title": "La table d'inscription"
+	"quest.F291422B01FF887F.quest_desc": [
+		"Là où les parchemins deviennent des sorts dans ton livre."
+	]
+	"quest.6B6F036728C29151.title": "Essence arcanique"
+	"quest.6B6F036728C29151.quest_desc": [
+		"La matière première de toute magie d'Iron's."
+	]
+	"quest.009E0BD0CF793E39.title": "Un vrai grimoire"
+	"quest.009E0BD0CF793E39.quest_desc": [
+		"Le livre de fer : plus de cases, plus de sorts."
+	]
+	"quest.C79350BE38B00487.title": "L'enclume arcanique"
+	"quest.C79350BE38B00487.quest_desc": [
+		"Améliore tes sorts et tes équipements."
+	]
+	"quest.AFDEDD8133CFFDAF.title": "Livre d'or"
+	"quest.AFDEDD8133CFFDAF.quest_desc": [
+		"Pour ceux qui vivent de la magie."
+	]
+	"chapter.1EB88CFBEC6F777D.title": "Ars Nouveau"
+	"quest.DEBE57B88A472356.title": "Livre du novice"
+	"quest.DEBE57B88A472356.quest_desc": [
+		"Ars se joue en composant tes propres sorts."
+	]
+	"quest.87826FF0F1A58438.title": "La Source"
+	"quest.87826FF0F1A58438.quest_desc": [
+		"Gemmes de source : l'énergie de tout le mod."
+	]
+	"quest.286EDB9387713CAB.title": "Table du scribe"
+	"quest.286EDB9387713CAB.quest_desc": [
+		"Pour écrire tes glyphes."
+	]
+	"quest.688008ED89BCAA81.title": "Chambre d'imprégnation"
+	"quest.688008ED89BCAA81.quest_desc": [
+		"Transforme les objets avec la source."
+	]
+	"quest.CDE1FA93BC85A0E0.title": "Livre d'apprenti"
+	"quest.CDE1FA93BC85A0E0.quest_desc": [
+		"Plus de glyphes, sorts plus longs."
+	]
+	"quest.B50C5A7018C7B703.title": "Archimage"
+	"quest.B50C5A7018C7B703.quest_desc": [
+		"Le dernier livre."
+	]
+	"chapter.01B3AED06913BBAE.title": "L'Ender's Cataclysm"
+	"quest.F9488A1986F1FC91.title": "Le Harbinger"
+	"quest.F9488A1986F1FC91.quest_desc": [
+		"Une machine de guerre wither. Elle attend sous terre."
+	]
+	"quest.C2537B72038A20A6.title": "Ignis"
+	"quest.C2537B72038A20A6.quest_desc": [
+		"Le chevalier de feu de la citadelle du Nether."
+	]
+	"quest.53824221AA34E629.title": "La Monstruosité"
+	"quest.53824221AA34E629.quest_desc": [
+		"Netherite vivante."
+	]
+	"quest.646131D0C1C800D7.title": "Le Gardien de l'End"
+	"quest.646131D0C1C800D7.quest_desc": [
+		"Dans sa forteresse, au bout de l'End."
+	]
+	"quest.51431879E0453D70.title": "Métaux maudits"
+	"quest.51431879E0453D70.quest_desc": [
+		"Forge-toi quelque chose avec leurs restes."
+	]
+	"chapter.E654FD52F0D52365.title": "Twilight Forest"
+	"quest.431FCC33F88E6799.title": "La Naga"
+	"quest.431FCC33F88E6799.quest_desc": [
+		"Le premier gardien de la forêt. Son écaille ouvre la suite."
+	]
+	"quest.DEC6A09C989003C0.title": "La Liche"
+	"quest.DEC6A09C989003C0.quest_desc": [
+		"Dans sa tour. Elle se cache derrière des clones."
+	]
+	"quest.0C3DEFC45F7CC076.title": "Le Minoshroom"
+	"quest.0C3DEFC45F7CC076.quest_desc": [
+		"Au fond du labyrinthe des champignons."
+	]
+	"quest.FA0A577E0C056A09.title": "L'Hydre"
+	"quest.FA0A577E0C056A09.quest_desc": [
+		"Trois têtes, un marais de feu."
+	]
+	"quest.0C015150BE93835C.title": "Les chevaliers fantômes"
+	"quest.0C015150BE93835C.quest_desc": [
+		"Dans la forteresse noire."
+	]
+	"quest.D6F538F5C72DE9EF.title": "Le Yéti alpha"
+	"quest.D6F538F5C72DE9EF.quest_desc": [
+		"Dans sa grotte de glace."
+	]
+	"quest.449C0DDFB1A6C2AD.title": "La Reine des neiges"
+	"quest.449C0DDFB1A6C2AD.quest_desc": [
+		"Au sommet du palais de glace."
+	]
+	"chapter.AB92377EE70CA723.title": "The Aether"
+	"quest.F63D8DD553A66DB2.title": "Bois du ciel"
+	"quest.F63D8DD553A66DB2.quest_desc": [
+		"Tout commence avec le skyroot."
+	]
+	"quest.24E73EF5E024CF32.title": "Zanite"
+	"quest.24E73EF5E024CF32.quest_desc": [
+		"Le fer du ciel : plus il s'use, plus il frappe."
+	]
+	"quest.F3649CCE280991C8.title": "Clé de bronze"
+	"quest.F3649CCE280991C8.quest_desc": [
+		"Le donjon de bronze et son Slider."
+	]
+	"quest.1CCC9435251F46B8.title": "Clé d'argent"
+	"quest.1CCC9435251F46B8.quest_desc": [
+		"Le donjon d'argent et la Valkyrie reine."
+	]
+	"quest.9682477D6E833830.title": "Clé d'or"
+	"quest.9682477D6E833830.quest_desc": [
+		"Le Roi du Soleil."
+	]
+	"chapter.CFDB4EF5EA2623DE.title": "Profondeurs (Deeper and Darker, Undergarden)"
+	"quest.330CC5CF4D446FCB.title": "Le catalyseur"
+	"quest.330CC5CF4D446FCB.quest_desc": [
+		"La porte vers l'Undergarden."
+	]
+	"quest.4C7C065B80240E20.title": "Cloggrum"
+	"quest.4C7C065B80240E20.quest_desc": [
+		"Le métal de base là-dessous."
+	]
+	"quest.082DD859DA0362C1.title": "Métal oublié"
+	"quest.082DD859DA0362C1.quest_desc": [
+		"Le gardien oublié le garde pour lui."
+	]
+	"quest.616CB636291B95DD.title": "Écho renforcé"
+	"quest.616CB636291B95DD.quest_desc": [
+		"Au fond des cités anciennes, il y a pire que le Warden."
+	]
+	"quest.CA65C94E8EFF9846.title": "Cœur des profondeurs"
+	"quest.CA65C94E8EFF9846.quest_desc": [
+		"Ce qui ouvre l'Otherside."
+	]
+	"chapter.E14E01DD2B0566E2.title": "Farmer's Delight"
+	"quest.DB7BD7F14EF83460.title": "Planche à découper"
+	"quest.DB7BD7F14EF83460.quest_desc": [
+		"Découper donne plus que casser."
+	]
+	"quest.C38ECBC8BACF433F.title": "La marmite"
+	"quest.C38ECBC8BACF433F.quest_desc": [
+		"Les vrais plats. Avec Destins, ils rendent vie et mana."
+	]
+	"quest.D7EA99A9C58EEE08.title": "Terre riche"
+	"quest.D7EA99A9C58EEE08.quest_desc": [
+		"Tout y pousse mieux."
+	]
+	"quest.304CA6E68A9165A3.title": "Un vrai repas"
+	"quest.304CA6E68A9165A3.quest_desc": [
+		"Ragoût de bœuf : la base."
+	]
+	"chapter.012C3B47ACF69841.title": "Apotheosis"
+	"quest.B77AEBE9ED26788E.title": "Première gemme"
+	"quest.B77AEBE9ED26788E.quest_desc": [
+		"Les gemmes se sertissent dans l'équipement."
+	]
+	"quest.E89E3CBEA744476F.title": "Table de recyclage"
+	"quest.E89E3CBEA744476F.quest_desc": [
+		"Démonte l'équipement inutile en matériaux."
+	]
+	"quest.B13CA9203A448FC5.title": "Table de reforge"
+	"quest.B13CA9203A448FC5.quest_desc": [
+		"Retire au sort les affixes d'une arme."
+	]
+	"quest.BD06739AD1364B41.title": "Tailler les gemmes"
+	"quest.BD06739AD1364B41.quest_desc": [
+		"Monte tes gemmes en rareté."
+	]
+	"chapter.0DDABD0C266B30A8.title": "Artifacts"
+	"quest.E23B92D77A4EA232.title": "Premier artefact"
+	"quest.E23B92D77A4EA232.quest_desc": [
+		"Ils dorment dans les coffres des grottes et des donjons. Certains coffres mordent."
+	]
+	"quest.CC0992E122B62058.title": "Gant de puissance"
+	"quest.CC0992E122B62058.quest_desc": [
+		"Un coup de poing qui compte."
+	]
+	"quest.46B2C0A4C0FE9559.title": "Cœur de cristal"
+	"quest.46B2C0A4C0FE9559.quest_desc": [
+		"Plus de vie, tout simplement."
+	]
+}

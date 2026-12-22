@@ -1,0 +1,13 @@
+name = "Fantasy Mounts"
+filename = "fantasy-2.6.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1dc7b61a77d0caa96c2e9e04d149ba80ce314f82"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10221088
+project-id = 443101

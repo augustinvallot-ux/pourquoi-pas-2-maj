@@ -1,0 +1,184 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_ars"
+	group: ""
+	id: "1EB88CFBEC6F777D"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "DEBE57B88A472356"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "D9EFA46B1EDCEADF"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:novice_spell_book"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "62AFF2407BF0B357"
+					type: "command"
+					command: "/destins xp add {p} 200"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "87826FF0F1A58438"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"DEBE57B88A472356"
+			]
+			tasks: [
+				{
+					id: "0202481C765E28E8"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5EF06E19E1C5FB25"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_jar"
+					}
+				}
+			]
+		}
+		{
+			id: "286EDB9387713CAB"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"87826FF0F1A58438"
+			]
+			tasks: [
+				{
+					id: "16B4C34D693D879F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:scribes_table"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "BCB74B31622F0388"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "688008ED89BCAA81"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"286EDB9387713CAB"
+			]
+			tasks: [
+				{
+					id: "806B296A303FCBB7"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:imbuement_chamber"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "E4B5718E25BA8E2D"
+					type: "command"
+					command: "/destins xp add {p} 400"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CDE1FA93BC85A0E0"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"688008ED89BCAA81"
+			]
+			tasks: [
+				{
+					id: "0861C424D63918DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:apprentice_spell_book"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8001278503FAA736"
+					type: "command"
+					command: "/destins xp add {p} 800"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "B50C5A7018C7B703"
+			x: 10.0d
+			y: 0.8d
+			dependencies: [
+				"CDE1FA93BC85A0E0"
+			]
+			tasks: [
+				{
+					id: "5C1A651C3B852AE5"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:archmage_spell_book"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "BD52CEF55C44B3EC"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "390C33A417754206"
+					type: "command"
+					command: "/destins bonusperso {p} 2 30"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

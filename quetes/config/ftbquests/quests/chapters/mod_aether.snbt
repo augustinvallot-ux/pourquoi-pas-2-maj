@@ -1,0 +1,155 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_aether"
+	group: ""
+	id: "AB92377EE70CA723"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "F63D8DD553A66DB2"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "640AD29820C31762"
+					type: "item"
+					item: {
+						count: 1
+						id: "aether:skyroot_planks"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "EA6C872C9E056C5F"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "24E73EF5E024CF32"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"F63D8DD553A66DB2"
+			]
+			tasks: [
+				{
+					id: "45FE88DA1017077F"
+					type: "item"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "7ACB56D9E476965B"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "F3649CCE280991C8"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"24E73EF5E024CF32"
+			]
+			tasks: [
+				{
+					id: "D26219FBB00C252F"
+					type: "item"
+					item: {
+						count: 1
+						id: "aether:bronze_dungeon_key"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "37610BB21544CC06"
+					type: "command"
+					command: "/destins xp add {p} 1000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1CCC9435251F46B8"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"F3649CCE280991C8"
+			]
+			tasks: [
+				{
+					id: "3A9434434038C641"
+					type: "item"
+					item: {
+						count: 1
+						id: "aether:silver_dungeon_key"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "57EE266E250BE06D"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "9682477D6E833830"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"1CCC9435251F46B8"
+			]
+			tasks: [
+				{
+					id: "186CD3D8C7A8F8F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "aether:gold_dungeon_key"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D80D3D69D8AD587D"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "0B7A9C9212F38805"
+					type: "command"
+					command: "/destins relique hasard {p}"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

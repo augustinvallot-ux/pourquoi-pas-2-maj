@@ -1,0 +1,13 @@
+name = "SF: Shops"
+filename = "sf_shops-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "77349de1052fe2001169ae33e8dc7693fea650b9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10021032
+project-id = 1778527

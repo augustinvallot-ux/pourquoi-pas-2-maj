@@ -1,0 +1,13 @@
+name = "Yazz's Dungeons and Legends "
+filename = "Yazz's Redstone Golem - NeoForge - 1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "628e6388ed3749464d2a5f74dce8037490a029ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7206797
+project-id = 1354741

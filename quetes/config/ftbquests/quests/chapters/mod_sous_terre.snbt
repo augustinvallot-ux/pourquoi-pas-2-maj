@@ -1,0 +1,155 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_sous_terre"
+	group: ""
+	id: "CFDB4EF5EA2623DE"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "330CC5CF4D446FCB"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "46C1B9FCB357FCA4"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:catalyst"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0B5A2CC8C6C52C1D"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4C7C065B80240E20"
+			x: 2.0d
+			y: 0.8d
+			dependencies: [
+				"330CC5CF4D446FCB"
+			]
+			tasks: [
+				{
+					id: "2B4D3DEF42A644C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4394C0E8D65CE162"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "082DD859DA0362C1"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"4C7C065B80240E20"
+			]
+			tasks: [
+				{
+					id: "B3FEA176EE634C66"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_ingot"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "E20BD236A60F798E"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "616CB636291B95DD"
+			x: 6.0d
+			y: 0.8d
+			dependencies: [
+				"082DD859DA0362C1"
+			]
+			tasks: [
+				{
+					id: "8CEC48229BAD5126"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:reinforced_echo_shard"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1ACDDC910C6B6EFB"
+					type: "command"
+					command: "/destins xp add {p} 800"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "CA65C94E8EFF9846"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"616CB636291B95DD"
+			]
+			tasks: [
+				{
+					id: "6B434F86D2E38B17"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:heart_of_the_deep"
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "319639614C62DAF8"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "F9D0AB8B5BEF5B6D"
+					type: "command"
+					command: "/destins bonusperso {p} 2 30"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

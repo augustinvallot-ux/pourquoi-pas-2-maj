@@ -1,0 +1,13 @@
+name = "Photon Editor"
+filename = "photon-neoforge-1.21.1-2.2.12-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gzevkJbM/versions/Q51tA6I7/photon-neoforge-1.21.1-2.2.12-all.jar"
+hash-format = "sha512"
+hash = "db88570ff427e403612b22bb64decc7b4756d0875eabbcf183d4f9be4a5e5c06ac59bec2a831f670beb0cc6e3e7da5a4ca1a71f76fef5bb16cac09bb85077e88"
+
+[update]
+[update.modrinth]
+mod-id = "gzevkJbM"
+version = "Q51tA6I7"

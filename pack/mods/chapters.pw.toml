@@ -1,0 +1,13 @@
+name = "Chapters"
+filename = "chapters-1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kBw6VkrT/versions/R3HioA4Z/chapters-1.6.jar"
+hash-format = "sha512"
+hash = "7cb92ec10b4049adf9bdf9f51b9e1c8f2b09a539be79f0caafdc67c7da8f54a5efbe64b10ae019a1d65480fe4afb25caa5448fa13794b4f5de9fe767536fa6b5"
+
+[update]
+[update.modrinth]
+mod-id = "kBw6VkrT"
+version = "R3HioA4Z"

@@ -1,0 +1,13 @@
+name = "Much More Dungeons"
+filename = "muchmoredungeons-neoforge-1.21.1-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d0437bf07c5be7d2f069be9a16b59076c4b35987"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10006777
+project-id = 1499714

@@ -1,0 +1,13 @@
+name = "AAA Particles Command"
+filename = "aaaparticlescommand-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PBjbrfUN/versions/JlkorugY/aaaparticlescommand-1.1.0.jar"
+hash-format = "sha512"
+hash = "d46bb5b1d193ba2b9df96e2cca87b83e9707ed96c57ced96099eacdc0ac14f1ac6720c7812a05244b7c3bb848a9f7a14a751504b492b3d3704ab3522de8a7ba7"
+
+[update]
+[update.modrinth]
+mod-id = "PBjbrfUN"
+version = "JlkorugY"

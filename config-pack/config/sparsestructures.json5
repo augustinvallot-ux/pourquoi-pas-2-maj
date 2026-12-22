@@ -1,0 +1,98 @@
+// Pourquoi pas 2 : réglage posé par le launcher à chaque lancement (ne pas modifier ici, passer par Claude Code).
+// Demande d'Augustin : beaucoup moins de structures, de toutes sortes, et chacune plus rare.
+//  - toutes les structures restantes sont 3,5 fois plus espacées ;
+//  - les petites structures et les doublons (tombes, puits, ruines, variantes de Repurposed Structures…) sont coupés (0) ;
+//  - on garde les grosses structures à boss, celles des quêtes et les villages (×1,5) ;
+//  - les donjons de l'Aether gardent leur fréquence (la progression de l'Aether en dépend).
+// ### Il faut relancer le jeu / le serveur. Les chunks déjà générés ne changent pas. ###
+{
+  "spreadFactor": 3.5,
+  "idBasedSalt": true,
+  "customSpreadFactors": [
+    // Villages et manoirs : un peu plus fréquents que le reste
+    { "structure": "minecraft:villages", "factor": 1.5 },
+    { "structure": "minecraft:woodland_mansions", "factor": 1.5 },
+    // Aether : fréquence normale
+    { "structure": "aether:bronze_dungeon", "factor": 1 },
+    { "structure": "aether:silver_and_gold_dungeons", "factor": 1 },
+    { "structure": "aether:large_aercloud", "factor": 1 },
+    // Petites tombes et cimetières (The Graveyard) : coupés
+    { "structure": "graveyard:small_grave_structure", "factor": 0 },
+    { "structure": "graveyard:small_graveyard_structure", "factor": 0 },
+    { "structure": "graveyard:small_mountain_grave_structure", "factor": 0 },
+    { "structure": "graveyard:small_savanna_grave_structure", "factor": 0 },
+    { "structure": "graveyard:small_desert_grave_structure", "factor": 0 },
+    { "structure": "graveyard:small_desert_graveyard_structure", "factor": 0 },
+    { "structure": "graveyard:medium_graveyard_structure", "factor": 0 },
+    { "structure": "graveyard:memorial_tree_structure", "factor": 0 },
+    { "structure": "graveyard:dead_tree_structure", "factor": 0 },
+    { "structure": "graveyard:giant_mushroom_structure", "factor": 0 },
+    { "structure": "graveyard:mushroom_grave_structure", "factor": 0 },
+    { "structure": "graveyard:ruins_structure", "factor": 0 },
+    { "structure": "graveyard:overrun_villages", "factor": 0 },
+    // Tombes et petites constructions (Born in Chaos) : coupés
+    { "structure": "born_in_chaos_v1:gravecarrionexe", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_2003wise", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_2_dling", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_darktitan", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_derivas", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_d_4rk_devil_x", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_euthymia", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_feral", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_fubuki_banzai", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_memesus", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_mike_and_rory", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_nino_4416", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_orion", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_petasi", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_plug", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_rotborne", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_somfunambulist", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_tem_187", "factor": 0 },
+    { "structure": "born_in_chaos_v1:grave_the_gentleman_frog", "factor": 0 },
+    { "structure": "born_in_chaos_v1:farm", "factor": 0 },
+    { "structure": "born_in_chaos_v1:firewell", "factor": 0 },
+    { "structure": "born_in_chaos_v1:mound_of_hounds", "factor": 0 },
+    { "structure": "born_in_chaos_v1:observation_tower_forest", "factor": 0 },
+    { "structure": "born_in_chaos_v1:observation_tower_plains", "factor": 0 },
+    // Doublons des structures de Minecraft (Repurposed Structures) : coupés
+    { "structure": "repurposed_structures:mineshafts_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:mineshafts_ocean", "factor": 0 },
+    { "structure": "repurposed_structures:mineshafts_nether", "factor": 0 },
+    { "structure": "repurposed_structures:mineshafts_end", "factor": 0 },
+    { "structure": "repurposed_structures:igloos_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:ruins_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:ruins_nether", "factor": 0 },
+    { "structure": "repurposed_structures:shipwrecks_nether", "factor": 0 },
+    { "structure": "repurposed_structures:shipwrecks_end", "factor": 0 },
+    { "structure": "repurposed_structures:witch_huts_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:outposts_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:outposts_ocean", "factor": 0 },
+    { "structure": "repurposed_structures:pyramids_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:pyramids_mushroom", "factor": 0 },
+    { "structure": "repurposed_structures:temples_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:villages_overworld", "factor": 0 },
+    { "structure": "repurposed_structures:villages_mushroom", "factor": 0 },
+    { "structure": "repurposed_structures:ruined_portals_end", "factor": 0 },
+    // Petites ruines et décors (Dungeons and Taverns) : coupés
+    { "structure": "nova_structures:wells", "factor": 0 },
+    { "structure": "nova_structures:remnants", "factor": 0 },
+    { "structure": "nova_structures:wild_ruin", "factor": 0 },
+    { "structure": "nova_structures:underground_house", "factor": 0 },
+    { "structure": "nova_structures:deepslate_camp", "factor": 0 },
+    { "structure": "nova_structures:firewatch_towers", "factor": 0 },
+    { "structure": "nova_structures:nether_camps", "factor": 0 },
+    { "structure": "nova_structures:shrines", "factor": 0 },
+    { "structure": "nova_structures:conduit_ruin", "factor": 0 },
+    { "structure": "nova_structures:badlands_miner_outpost_mineshafts", "factor": 0 },
+    // Petites ruines (Dimensions and Dungeons) : coupés
+    { "structure": "dimensionsanddungeons:campfire", "factor": 0 },
+    { "structure": "dimensionsanddungeons:lonely_house", "factor": 0 },
+    { "structure": "dimensionsanddungeons:ruin", "factor": 0 },
+    { "structure": "dimensionsanddungeons:abyssal_ruin", "factor": 0 },
+    { "structure": "dimensionsanddungeons:torrid_abyssal_ruin", "factor": 0 },
+    // Divers : coupés
+    { "structure": "supplementaries:road_signs", "factor": 0 },
+    { "structure": "illagerinvasion:sorcerer_hut", "factor": 0 }
+  ]
+}
