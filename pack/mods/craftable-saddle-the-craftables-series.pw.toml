@@ -1,0 +1,13 @@
+name = "Craftable Saddle - The Craftables Series"
+filename = "Craftable Saddle (1.21.1).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dab5600638517334de831ef50b263254843fff46"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5991220
+project-id = 787929

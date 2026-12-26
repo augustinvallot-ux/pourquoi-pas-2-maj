@@ -1,0 +1,28 @@
+## 1.5 · 26 décembre 2026
+- Chaque classe a une courte présentation dans l'écran de choix et le Grimoire
+- « Nouvelle classe » devient la famille « Hybride »
+- Les capacités de branche et les pouvoirs passifs disent exactement ce qu'ils font en jeu
+
+## 1.4 · 26 décembre 2026
+- Le Dompteur gagne la confiance des dragons 5 fois plus vite
+- Près d'un Dompteur (30 blocs), ses alliés la gagnent 2,5 fois plus vite
+
+## 1.3 · 26 décembre 2026
+- Mods retirés : Ars Nouveau, EvilCraft, Dragon Mounts et Traveler's Backpack
+- Les œufs de dragon ne sortent plus des coffres de mine ; les dragons sont ceux de Book of Dragons
+- Le launcher affiche le numéro de version et les nouveautés
+
+## 1.2 · 26 décembre 2026
+- La touche O règle tout l'écran : afficher, cacher, déplacer, agrandir, mettre à la verticale
+- Tom's Storage voit les coffres de BetterEnd et de beaucoup d'autres mods
+- Le launcher règle le jeu selon ton PC
+- L'admin du serveur peut voir la configuration de ton PC (à décocher dans Réglages si tu ne veux pas)
+
+## 1.1 · 26 décembre 2026
+- 89 mods ajoutés, dont Jade, AppleSkin, Mouse Tweaks et Dynamic Lights
+- À la mort, l'équipement porté ou utilisé reste sur toi, le reste attend dans ton corps
+- Les sorts de ton origine sont expliqués
+- Le jeu charge plus vite et prend moins de mémoire
+
+## 1.0 · 25 décembre 2026
+- Première version envoyée aux amis

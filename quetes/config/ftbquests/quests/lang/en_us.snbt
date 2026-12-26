@@ -1,66 +1,105 @@
 {
 	"chapter.57C808ED2EDD12B2.title": "Le Système"
-	"quest.02EC97EF59FDB3C0.title": "Réveil"
+	"task.722A0B7DD2882D47.title": "Écran perdu : /destins choix"
+	"quest.02EC97EF59FDB3C0.title": "Choisis ta classe"
 	"quest.02EC97EF59FDB3C0.quest_desc": [
-		"Le Système t'a choisi. Il te reste à choisir quoi devenir."
-		"Ouvre le menu de classe et prends-en une. Tu pourras en changer, mais ça coûte."
+		"Un écran s'ouvre tout seul à ta première connexion : clique sur une classe."
+		"Écran fermé par erreur ? Tape &e/destins choix&r dans le chat."
 	]
-	"quest.A6C97C0E1D7D892C.title": "Ce qui coule en toi"
-	"quest.A6C97C0E1D7D892C.quest_desc": [
-		"Ton origine décide de ton corps : vision, résistance, faiblesses."
-		"Elle s'éveille par étapes. Choisis-la."
+	"task.67335765E8EB6A01.title": "Écran perdu : /destins choix"
+	"quest.26C97C0E1D7D892C.title": "Choisis ton origine"
+	"quest.26C97C0E1D7D892C.quest_desc": [
+		"Même écran, juste après la classe. Ton origine change ton corps : vision, résistances, faiblesses."
 	]
-	"quest.C7CB88B885F68AC1.title": "De quoi tenir"
-	"quest.C7CB88B885F68AC1.quest_desc": [
-		"Personne ne survit au Système avec une pioche en bois."
+	"task.44F700B3DB0AA31C.title": "Appuie sur R"
+	"quest.0A9991FCC0E06AE1.title": "Première compétence"
+	"quest.0A9991FCC0E06AE1.quest_desc": [
+		"Appuie sur &eR&r. La case à droite de ta barre d'objets montre la compétence et sa recharge."
+		"Certaines ont besoin d'un ennemi devant toi : vise-le d'abord. Si ta classe n'en a pas au départ, cette quête se valide seule."
 	]
-	"quest.04650A1EBDCB5E54.title": "Premiers niveaux"
+	"task.58C54343FCB1D477.title": "Tue des monstres"
+	"quest.6B1BF305EEE6B5A0.title": "Atteins le niveau 3"
+	"quest.6B1BF305EEE6B5A0.quest_desc": [
+		"Tue des monstres avec ta classe : c'est ce qui donne le plus d'XP."
+		"La barre au-dessus de tes cœurs montre ton niveau."
+	]
+	"task.3005D585ABE23809.title": "7 du pavé numérique, puis clique la case"
+	"quest.202B370D320F9A5A.title": "Ouvre ton arbre"
+	"quest.202B370D320F9A5A.quest_desc": [
+		"Appuie sur &eK&r : ton arbre s'ouvre. La case qui brille est la prochaine : clique dessus."
+		"Le nombre dessous, c'est ton nouveau total."
+	]
+	"quest.47CB88B885F68AC1.title": "Équipe-toi en fer"
+	"quest.47CB88B885F68AC1.quest_desc": [
+		"Une pioche et une épée en fer. Creuse entre les hauteurs 0 et 40 pour trouver du fer."
+	]
+	"task.49F70D0725A0DA2F.title": "La nuit ou en grotte"
+	"quest.6D9FC43AB384335A.title": "Tue 25 monstres"
+	"quest.6D9FC43AB384335A.quest_desc": [
+		"La nuit, ou dans une grotte. Sers-toi de ta compétence dès qu'elle est rechargée."
+	]
+	"task.55591CD5577DAEE0.title": "Tue des monstres"
+	"quest.04650A1EBDCB5E54.title": "Atteins le niveau 5"
 	"quest.04650A1EBDCB5E54.quest_desc": [
-		"L'XP de classe vient de ce que ta classe sait faire. Joue-la."
+		"Continue : chaque niveau donne 1 point pour l'arbre (&eK&r)."
 	]
-	"quest.CE1417C70A30EF99.title": "L'arbre s'ouvre"
-	"quest.CE1417C70A30EF99.quest_desc": [
-		"Niveau 10. Ouvre ton arbre (K) et dépense tes points."
-		"Chaque branche change ta façon de te battre."
+	"task.03E1B2B1204DA9CF.title": "Tue des monstres"
+	"quest.4E1417C70A30EF99.title": "Atteins le niveau 10"
+	"quest.4E1417C70A30EF99.quest_desc": [
+		"Le sac à dos est ta récompense. Pose-le ou porte-le."
 	]
-	"quest.0057AFE0DBE3E215.title": "Plus profond"
+	"quest.0057AFE0DBE3E215.title": "Trouve 5 diamants"
 	"quest.0057AFE0DBE3E215.quest_desc": [
-		"Les vrais matériaux sont sous tes pieds."
+		"Descends vers la hauteur -58. Emporte de l'eau contre la lave."
 	]
-	"quest.407D5EE28E248D0B.title": "Lire le monde"
+	"task.6CDB04404EAFD7D4.title": "Appuie sur 7 du pavé numérique"
+	"quest.156F703293DF385C.title": "5 cases de l'arbre"
+	"quest.156F703293DF385C.quest_desc": [
+		"Ouvre l'arbre (&eK&r) à chaque niveau. Une compétence achetée s'équipe : passe la souris dessus et appuie sur R, F ou V."
+	]
+	"task.3BEA666507FE2583.title": "Villages, temples, donjons"
+	"quest.407D5EE28E248D0B.title": "Explore 5 structures"
 	"quest.407D5EE28E248D0B.quest_desc": [
-		"Les structures cachent du butin, des tombeaux et des secrets."
-		"Explore-en cinq différentes."
+		"Villages, temples, tours, donjons : entre dans cinq structures différentes."
 	]
-	"quest.97A6573AF8388839.title": "Ton premier boss"
-	"quest.97A6573AF8388839.quest_desc": [
-		"Un boss, n'importe lequel. Seul ou en groupe : le Système compte."
+	"task.784A27A45633C7C8.title": "Donjon annoncé dans le chat"
+	"quest.17A6573AF8388839.title": "Ton premier boss"
+	"quest.17A6573AF8388839.quest_desc": [
+		"N'importe lequel, seul ou en groupe. Les donjons de boss se forment sous terre près de toi : le chat donne leur position."
 	]
-	"quest.0913C59C148C11FD.title": "Sous le monde"
-	"quest.0913C59C148C11FD.quest_desc": [
-		"Le Nether n'est ouvert que si l'admin l'a décidé. Quand c'est fait, vas-y."
-	]
-	"quest.523377B2620B4DD6.title": "Rodé"
+	"task.1D700C158F5F243C.title": "Donjons et boss"
+	"quest.523377B2620B4DD6.title": "Atteins le niveau 20"
 	"quest.523377B2620B4DD6.quest_desc": [
-		"Niveau 20. Tu connais ta classe ; maintenant, apprends ses limites."
+		"Les boss et les donjons donnent beaucoup plus d'XP que les zombies."
 	]
-	"quest.A9F7A130E2498D2F.title": "Le choix du niveau 30"
-	"quest.A9F7A130E2498D2F.quest_desc": [
-		"Garder deux classes, les fusionner, ou rester seul."
-		"Ce choix ne se défait pas facilement. Prends le temps."
-	]
-	"quest.20E35EE3FC10D409.title": "Chasseur de rois"
-	"quest.20E35EE3FC10D409.quest_desc": [
-		"Cinq boss différents. Les tableaux du hub te regardent."
-	]
-	"quest.8911C6BDA7C51B04.title": "La fin du monde"
-	"quest.8911C6BDA7C51B04.quest_desc": [
-		"L'End aussi s'ouvre quand l'admin le veut."
-	]
-	"quest.05E5DA4BA483115C.title": "Prestige"
+	"task.2EF7C4FDDAD9EA58.title": "Donjons et boss"
+	"quest.05E5DA4BA483115C.title": "Atteins le niveau 30"
 	"quest.05E5DA4BA483115C.quest_desc": [
-		"Repartir du niveau 1, plus fort. Une nouvelle case d'arbre, de nouveaux livres."
-		"C'est là que Destins commence vraiment."
+		"Le prestige se fait tout seul au niveau 30 : un emplacement de compétence en plus, et la suite de l'arbre se dévoile."
+	]
+	"task.36AB184A9360BD13.title": "/destins voie"
+	"quest.29F7A130E2498D2F.title": "Choisis ta voie"
+	"quest.29F7A130E2498D2F.quest_desc": [
+		"Garder deux classes, les fusionner, ou rester seul avec une branche tirée au sort."
+		"L'écran s'ouvre au niveau 30. Ce choix ne se défait pas facilement : prends le temps."
+	]
+	"task.77A299518993E2FA.title": "Donjons de boss"
+	"quest.20E35EE3FC10D409.title": "5 boss différents"
+	"quest.20E35EE3FC10D409.quest_desc": [
+		"Les tableaux du hub te regardent."
+	]
+	"task.3929A9D8B6E9F57F.title": "Donjons et boss"
+	"quest.3DAABA7B6A6AFEED.title": "Atteins le niveau 60"
+	"quest.3DAABA7B6A6AFEED.quest_desc": [
+		"Formes rares, livres d'arbre, reliques liées : tout s'élargit."
+	]
+	"quest.0913C59C148C11FD.title": "Entre dans le Nether"
+	"quest.0913C59C148C11FD.quest_desc": [
+		"Il n'est ouvert que si l'admin l'a décidé."
+	]
+	"quest.0911C6BDA7C51B04.title": "Entre dans l'End"
+	"quest.0911C6BDA7C51B04.quest_desc": [
+		"Même chose : c'est l'admin qui l'ouvre."
 	]
 	"quest.2E79A943144A8235.title": "La forêt du crépuscule"
 	"quest.2E79A943144A8235.quest_desc": [
@@ -70,1899 +109,2736 @@
 	"quest.342D9CCC19CF0D4B.quest_desc": [
 		"Même règle : JEI s'ouvre à la première visite."
 	]
-	"quest.BDAABA7B6A6AFEED.title": "Deuxième prestige"
-	"quest.BDAABA7B6A6AFEED.quest_desc": [
-		"Formes rares, livres d'arbre, reliques liées : tout s'élargit."
+	"chapter_group.2216134EFF8D9151.title": "Ta classe"
+	"chapter.43B1C117873AD4F9.title": "Alchimiste"
+	"task.6DCDF8F92E6D1C74.title": "Alchimiste"
+	"quest.1892BEB08BEA77EB.title": "Alchimiste"
+	"quest.1892BEB08BEA77EB.quest_desc": [
+		"Tu as choisi : Alchimiste. Ce chapitre ne suit que toi."
 	]
-	"chapter.CA75B074FBF65C80.title": "Ta classe"
-	"quest.AA92CB0336CD2973.title": "Alchimiste"
-	"quest.AA92CB0336CD2973.quest_desc": [
-		"Tu as choisi : Alchimiste. Cette ligne ne suit que toi."
+	"task.2AB3FA6EF85204E7.title": "Les bases"
+	"quest.5F0B779EF3A17ECF.title": "Les bases"
+	"quest.5F0B779EF3A17ECF.quest_desc": [
+		"Atteins le niveau 10."
 	]
-	"quest.734E981B1B3CAD41.title": "Alchimiste — Les bases"
-	"quest.734E981B1B3CAD41.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
+	"task.62031B6EE11FEBA8.title": "La voie"
+	"quest.1534F5D69DDEFD6F.title": "La voie"
+	"quest.1534F5D69DDEFD6F.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
 	]
-	"quest.68BA2CC405A417E7.title": "Alchimiste — La voie"
-	"quest.68BA2CC405A417E7.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
+	"task.63F9B0B8AE2FF6CB.title": "Forme rare"
+	"quest.7CD228450B1321B1.title": "Forme rare"
+	"quest.7CD228450B1321B1.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
 	]
-	"quest.EA4A3A2D499BB8CB.title": "Alchimiste — Au-delà"
-	"quest.EA4A3A2D499BB8CB.quest_desc": [
-		"Premier prestige."
+	"task.67A6C267C7E21967.title": "Forme légendaire"
+	"quest.3CF1608415A06F5F.title": "Forme légendaire"
+	"quest.3CF1608415A06F5F.quest_desc": [
+		"Atteins le niveau 90."
 	]
-	"quest.F2E30256E9803B90.title": "Alchimiste — Herboriste"
-	"quest.F2E30256E9803B90.quest_desc": [
+	"task.7EA1B2744C1FEF9C.title": "Forme mythique"
+	"quest.161FB9F7F949A514.title": "Forme mythique"
+	"quest.161FB9F7F949A514.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.193E77C0A1363DC0.title": "Fusion"
+	"quest.2DE296FF76F8E748.title": "Fusion"
+	"quest.2DE296FF76F8E748.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"task.2F3867FB9C2F1FDF.title": "Deux classes"
+	"quest.53F24BE8F7678E44.title": "Deux classes"
+	"quest.53F24BE8F7678E44.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"task.5CF7A803278C3CB9.title": "Seul"
+	"quest.132CD7F98508968D.title": "Seul"
+	"quest.132CD7F98508968D.quest_desc": [
+		"Ta voie au niveau 30."
+	]
+	"task.665F749617D5546C.title": "Herboriste"
+	"quest.5B73C7D1931916A2.title": "Herboriste"
+	"quest.5B73C7D1931916A2.quest_desc": [
 		"Les potions de soin soignent toute la zone"
 	]
-	"quest.783251CB3C851E10.title": "Alchimiste — Empoisonneur"
-	"quest.783251CB3C851E10.quest_desc": [
+	"task.0DA6733112383B8C.title": "Empoisonneur"
+	"quest.1C49196C858DD38B.title": "Empoisonneur"
+	"quest.1C49196C858DD38B.quest_desc": [
 		"Les poisons durent deux fois plus longtemps"
 	]
-	"quest.B272297B942151F1.title": "Alchimiste — Transmutateur"
-	"quest.B272297B942151F1.quest_desc": [
+	"task.7FC291150E40FBA3.title": "Transmutateur"
+	"quest.11C6E8D2B2468CCE.title": "Transmutateur"
+	"quest.11C6E8D2B2468CCE.quest_desc": [
 		"8 fer en 1 or, ou 8 or en 1 diamant, une fois par jour"
 	]
-	"quest.0CA3BFC3988D0BE0.title": "Alchimiste — Fusion"
-	"quest.0CA3BFC3988D0BE0.quest_desc": [
+	"chapter.7F8736F6C173F773.title": "Arbalétrier"
+	"task.0F7AF4071CE46623.title": "Arbalétrier"
+	"quest.3FC9DF864D8BBF65.title": "Arbalétrier"
+	"quest.3FC9DF864D8BBF65.quest_desc": [
+		"Tu as choisi : Arbalétrier. Ce chapitre ne suit que toi."
+	]
+	"task.5ED9543FB4EB86A4.title": "Les bases"
+	"quest.511E699A0B235046.title": "Les bases"
+	"quest.511E699A0B235046.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.5727512B9231D0E3.title": "La voie"
+	"quest.1403531D9DD09E97.title": "La voie"
+	"quest.1403531D9DD09E97.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.1ADB27EDFCDA4F47.title": "Forme rare"
+	"quest.7048A453D9D75293.title": "Forme rare"
+	"quest.7048A453D9D75293.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.4303C406FF43D871.title": "Forme légendaire"
+	"quest.2E3726B17258FCEA.title": "Forme légendaire"
+	"quest.2E3726B17258FCEA.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.3F503B210EABFE46.title": "Forme mythique"
+	"quest.18AADCC6E827C425.title": "Forme mythique"
+	"quest.18AADCC6E827C425.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.7BDC7D0594836D50.title": "Fusion"
+	"quest.10104AE4B5A2DD22.title": "Fusion"
+	"quest.10104AE4B5A2DD22.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.B615FA6EB00829BF.title": "Alchimiste — Deux classes"
-	"quest.B615FA6EB00829BF.quest_desc": [
+	"task.5CC03032C36A8855.title": "Deux classes"
+	"quest.1BD235F59BD34E8A.title": "Deux classes"
+	"quest.1BD235F59BD34E8A.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.11F188F178CC34B7.title": "Alchimiste — Seul"
-	"quest.11F188F178CC34B7.quest_desc": [
+	"task.185B2F8396ECE26E.title": "Seul"
+	"quest.352DCD4978CE3ACB.title": "Seul"
+	"quest.352DCD4978CE3ACB.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.0B616DA55ECD9D5A.title": "Arbalétrier"
-	"quest.0B616DA55ECD9D5A.quest_desc": [
-		"Tu as choisi : Arbalétrier. Cette ligne ne suit que toi."
-	]
-	"quest.DB52EC1B702301F1.title": "Arbalétrier — Les bases"
-	"quest.DB52EC1B702301F1.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.ED593187125469EA.title": "Arbalétrier — La voie"
-	"quest.ED593187125469EA.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.C683B349A712257B.title": "Arbalétrier — Au-delà"
-	"quest.C683B349A712257B.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.C7424A1A30430010.title": "Arbalétrier — Pistolero"
-	"quest.C7424A1A30430010.quest_desc": [
+	"task.02F08F234853D673.title": "Pistolero"
+	"quest.11D4119413EDF103.title": "Pistolero"
+	"quest.11D4119413EDF103.quest_desc": [
 		"Trois carreaux chargés d'avance"
 	]
-	"quest.1EF1A083913560C5.title": "Arbalétrier — Ingénieur"
-	"quest.1EF1A083913560C5.quest_desc": [
+	"task.73FEBA43B1C80D19.title": "Ingénieur"
+	"quest.7AC0D06B36938669.title": "Ingénieur"
+	"quest.7AC0D06B36938669.quest_desc": [
 		"Peut poser 2 tourelles-arbalètes"
 	]
-	"quest.36A47A3782D94BFB.title": "Arbalétrier — Chasseur de primes"
-	"quest.36A47A3782D94BFB.quest_desc": [
+	"task.3B54FFFC2F372F06.title": "Chasseur de primes"
+	"quest.1DA5C4998CD58A9A.title": "Chasseur de primes"
+	"quest.1DA5C4998CD58A9A.quest_desc": [
 		"Marque un mob : il brille et prend +20 % de dégâts"
 	]
-	"quest.DF53C2CEB435B6E7.title": "Arbalétrier — Fusion"
-	"quest.DF53C2CEB435B6E7.quest_desc": [
+	"chapter.57B47665E37B85CB.title": "Archéologue"
+	"task.786C6D2987702B07.title": "Archéologue"
+	"quest.4A4A42881F686B9E.title": "Archéologue"
+	"quest.4A4A42881F686B9E.quest_desc": [
+		"Tu as choisi : Archéologue. Ce chapitre ne suit que toi."
+	]
+	"task.2F9991F76B6F175E.title": "Les bases"
+	"quest.44B5714A80597023.title": "Les bases"
+	"quest.44B5714A80597023.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.5DFA455B5C960B12.title": "La voie"
+	"quest.233356BF94E61744.title": "La voie"
+	"quest.233356BF94E61744.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.7AD4CB9DCCAB2872.title": "Forme rare"
+	"quest.4941C29C0C5FE475.title": "Forme rare"
+	"quest.4941C29C0C5FE475.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.5FDECBF6184F2FE5.title": "Forme légendaire"
+	"quest.4B79E03220E49165.title": "Forme légendaire"
+	"quest.4B79E03220E49165.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.0CC3D85D5040496D.title": "Forme mythique"
+	"quest.3FB957A70CC8030E.title": "Forme mythique"
+	"quest.3FB957A70CC8030E.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.624CE7D63E0BC78D.title": "Fusion"
+	"quest.669B9DB5D4B7045E.title": "Fusion"
+	"quest.669B9DB5D4B7045E.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.688D8B10CC410090.title": "Arbalétrier — Deux classes"
-	"quest.688D8B10CC410090.quest_desc": [
+	"task.64ACC754DC87EEBF.title": "Deux classes"
+	"quest.66713BD93716632E.title": "Deux classes"
+	"quest.66713BD93716632E.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.44E85D45905A7B7E.title": "Arbalétrier — Seul"
-	"quest.44E85D45905A7B7E.quest_desc": [
+	"task.0F49023D1AC0E3AF.title": "Seul"
+	"quest.292EAA22EC552245.title": "Seul"
+	"quest.292EAA22EC552245.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.05AEA4E563F6FBE3.title": "Archéologue"
-	"quest.05AEA4E563F6FBE3.quest_desc": [
-		"Tu as choisi : Archéologue. Cette ligne ne suit que toi."
-	]
-	"quest.1C2634AA17BF697C.title": "Archéologue — Les bases"
-	"quest.1C2634AA17BF697C.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.B84ADBE0E59E77AA.title": "Archéologue — La voie"
-	"quest.B84ADBE0E59E77AA.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.31E0C6B1FF96960E.title": "Archéologue — Au-delà"
-	"quest.31E0C6B1FF96960E.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.32E1E281185DC0CC.title": "Archéologue — Fouilleur"
-	"quest.32E1E281185DC0CC.quest_desc": [
+	"task.4BF996EC6FE5E86A.title": "Fouilleur"
+	"quest.5D0ECB74DC087C38.title": "Fouilleur"
+	"quest.5D0ECB74DC087C38.quest_desc": [
 		"Le pinceau révèle un objet de plus dans chaque bloc suspect"
 	]
-	"quest.A7C8E6A6A5FA9CF5.title": "Archéologue — Pilleur de tombes"
-	"quest.A7C8E6A6A5FA9CF5.quest_desc": [
+	"task.52FDBADBFBC04338.title": "Pilleur de tombes"
+	"quest.014215D839BE7037.title": "Pilleur de tombes"
+	"quest.014215D839BE7037.quest_desc": [
 		"Les pièges des structures ne se déclenchent pas sous tes pieds"
 	]
-	"quest.CCB109C9B79E6D2A.title": "Archéologue — Érudit des dieux"
-	"quest.CCB109C9B79E6D2A.quest_desc": [
+	"task.176DCC2A5C786D5C.title": "Érudit des dieux"
+	"quest.07F772B4B54CEDE8.title": "Érudit des dieux"
+	"quest.07F772B4B54CEDE8.quest_desc": [
 		"Lit les inscriptions anciennes : un indice de plus sur ce qu'aime chaque dieu"
 	]
-	"quest.F53918739462D03D.title": "Archéologue — Fusion"
-	"quest.F53918739462D03D.quest_desc": [
+	"chapter.22896398F94E5F5C.title": "Archer"
+	"task.0D4E1F99AAE38B64.title": "Archer"
+	"quest.43E3E0E678D91D59.title": "Archer"
+	"quest.43E3E0E678D91D59.quest_desc": [
+		"Tu as choisi : Archer. Ce chapitre ne suit que toi."
+	]
+	"task.740021296EDABAEA.title": "Les bases"
+	"quest.5FA86D04AE8F91F3.title": "Les bases"
+	"quest.5FA86D04AE8F91F3.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.04BD524B101BEFA6.title": "La voie"
+	"quest.05039E62B23D4AC1.title": "La voie"
+	"quest.05039E62B23D4AC1.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.5858100409C1DB37.title": "Forme rare"
+	"quest.3E52558CC0189088.title": "Forme rare"
+	"quest.3E52558CC0189088.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.2CD1DFE4A43BC38C.title": "Forme légendaire"
+	"quest.10B5EEF186851751.title": "Forme légendaire"
+	"quest.10B5EEF186851751.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.508CB11F081A6FE3.title": "Forme mythique"
+	"quest.7429BB22BB3B92D6.title": "Forme mythique"
+	"quest.7429BB22BB3B92D6.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.64DBC8535D9D1328.title": "Fusion"
+	"quest.3909F864A375D984.title": "Fusion"
+	"quest.3909F864A375D984.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.73429E82762F594F.title": "Archéologue — Deux classes"
-	"quest.73429E82762F594F.quest_desc": [
+	"task.54ECF31F95039B6E.title": "Deux classes"
+	"quest.1E19CE56E5E61322.title": "Deux classes"
+	"quest.1E19CE56E5E61322.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.0BC866339FA1589F.title": "Archéologue — Seul"
-	"quest.0BC866339FA1589F.quest_desc": [
+	"task.75AE6C95B5763CBF.title": "Seul"
+	"quest.7E9414BB1725D058.title": "Seul"
+	"quest.7E9414BB1725D058.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.F999EEE35A371BA7.title": "Archer"
-	"quest.F999EEE35A371BA7.quest_desc": [
-		"Tu as choisi : Archer. Cette ligne ne suit que toi."
-	]
-	"quest.EA9C2D506105D6C7.title": "Archer — Les bases"
-	"quest.EA9C2D506105D6C7.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.A0831FA42E8A96C2.title": "Archer — La voie"
-	"quest.A0831FA42E8A96C2.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.AADD7C7F38DEEC4F.title": "Archer — Au-delà"
-	"quest.AADD7C7F38DEEC4F.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.A088CBF8748A73C3.title": "Archer — Ranger"
-	"quest.A088CBF8748A73C3.quest_desc": [
+	"task.084C16BFB9C2A3FD.title": "Ranger"
+	"quest.5A5D49E97BF3B330.title": "Ranger"
+	"quest.5A5D49E97BF3B330.quest_desc": [
 		"Flèches à effet : ronces, poison ou lumière"
 	]
-	"quest.F73931B155F25508.title": "Archer — Sniper"
-	"quest.F73931B155F25508.quest_desc": [
+	"task.7E84CBB0CFC9FA15.title": "Sniper"
+	"quest.0C5BE9A84B085832.title": "Sniper"
+	"quest.0C5BE9A84B085832.quest_desc": [
 		"Plus la cible est loin, plus la flèche fait mal, jusqu'à +50 %"
 	]
-	"quest.0CFB5405AD13AB20.title": "Archer — Chasseur"
-	"quest.0CFB5405AD13AB20.quest_desc": [
+	"task.7AC0A6DAAD642482.title": "Chasseur"
+	"quest.4B39FC1D7CE444C7.title": "Chasseur"
+	"quest.4B39FC1D7CE444C7.quest_desc": [
 		"Un faucon qui marque les cibles et attaque"
 	]
-	"quest.68B9AA68A40314DE.title": "Archer — Fusion"
-	"quest.68B9AA68A40314DE.quest_desc": [
+	"chapter.3D11BF1C6DAA9446.title": "Artificier"
+	"task.5FA4819C23A80768.title": "Artificier"
+	"quest.44C57456D2550598.title": "Artificier"
+	"quest.44C57456D2550598.quest_desc": [
+		"Tu as choisi : Artificier. Ce chapitre ne suit que toi."
+	]
+	"task.0CE93A13C3978228.title": "Les bases"
+	"quest.1000023A2395671A.title": "Les bases"
+	"quest.1000023A2395671A.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.08BAEFCE37855DC5.title": "La voie"
+	"quest.0032562C1D275EDA.title": "La voie"
+	"quest.0032562C1D275EDA.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.3FCF461A72940A4C.title": "Forme rare"
+	"quest.65C7524030DBA520.title": "Forme rare"
+	"quest.65C7524030DBA520.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.6AB5EBADDD2FBEA3.title": "Forme légendaire"
+	"quest.7560F8B4C630600C.title": "Forme légendaire"
+	"quest.7560F8B4C630600C.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.5AE32F6F19224BBC.title": "Forme mythique"
+	"quest.36ACF9CD2AE654F7.title": "Forme mythique"
+	"quest.36ACF9CD2AE654F7.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.5ACA79EB478A1E66.title": "Fusion"
+	"quest.7BB6D4602EEC01E6.title": "Fusion"
+	"quest.7BB6D4602EEC01E6.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.D581DA1749BF4581.title": "Archer — Deux classes"
-	"quest.D581DA1749BF4581.quest_desc": [
+	"task.020513BB65D66722.title": "Deux classes"
+	"quest.5DA63B74C92ACBE5.title": "Deux classes"
+	"quest.5DA63B74C92ACBE5.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.249436F88A9A4B22.title": "Archer — Seul"
-	"quest.249436F88A9A4B22.quest_desc": [
+	"task.224F057D75E0AD76.title": "Seul"
+	"quest.674D398752BF6958.title": "Seul"
+	"quest.674D398752BF6958.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.D5AF413E6F986C06.title": "Artificier"
-	"quest.D5AF413E6F986C06.quest_desc": [
-		"Tu as choisi : Artificier. Cette ligne ne suit que toi."
-	]
-	"quest.DD29EB891F74B3FA.title": "Artificier — Les bases"
-	"quest.DD29EB891F74B3FA.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.B4A3C9C7D63E287F.title": "Artificier — La voie"
-	"quest.B4A3C9C7D63E287F.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.BC2820A5FAB37897.title": "Artificier — Au-delà"
-	"quest.BC2820A5FAB37897.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.64FFD34B5D5C7E99.title": "Artificier — Démolisseur"
-	"quest.64FFD34B5D5C7E99.quest_desc": [
+	"task.775E88B510C80C9F.title": "Démolisseur"
+	"quest.7B704AAA138D47C9.title": "Démolisseur"
+	"quest.7B704AAA138D47C9.quest_desc": [
 		"Explosions plus larges de 50 %"
 	]
-	"quest.42DD4B8D286A16BF.title": "Artificier — Pyrotechnicien"
-	"quest.42DD4B8D286A16BF.quest_desc": [
+	"task.7BE4FE37450EA74B.title": "Pyrotechnicien"
+	"quest.5B199C85CB6ADC89.title": "Pyrotechnicien"
+	"quest.5B199C85CB6ADC89.quest_desc": [
 		"Fusées à tête chercheuse"
 	]
-	"quest.AF81555470D7A223.title": "Artificier — Grenadier"
-	"quest.AF81555470D7A223.quest_desc": [
+	"task.5AF7173375472D37.title": "Grenadier"
+	"quest.17B3EB8AEA463EE7.title": "Grenadier"
+	"quest.17B3EB8AEA463EE7.quest_desc": [
 		"Grenades de fumée, de glace et de flash"
 	]
-	"quest.5294E915AFE98D2A.title": "Artificier — Fusion"
-	"quest.5294E915AFE98D2A.quest_desc": [
+	"chapter.1C1CEAE2A8298F4B.title": "Barde"
+	"task.79A8318F969CE163.title": "Barde"
+	"quest.1C67278458D6964E.title": "Barde"
+	"quest.1C67278458D6964E.quest_desc": [
+		"Tu as choisi : Barde. Ce chapitre ne suit que toi."
+	]
+	"task.6EA561886E82ED48.title": "Les bases"
+	"quest.4EC51EA6BCAC3D67.title": "Les bases"
+	"quest.4EC51EA6BCAC3D67.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.6F0888BF7C3B1FD9.title": "La voie"
+	"quest.1C3BC08C6D888DB4.title": "La voie"
+	"quest.1C3BC08C6D888DB4.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.1C2138385620046E.title": "Forme rare"
+	"quest.4D78720CDD69653D.title": "Forme rare"
+	"quest.4D78720CDD69653D.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.79824262E7A1EF3C.title": "Forme légendaire"
+	"quest.2418B773556FB5CA.title": "Forme légendaire"
+	"quest.2418B773556FB5CA.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.2DB0FFCD92CE516D.title": "Forme mythique"
+	"quest.471BACC436227FCC.title": "Forme mythique"
+	"quest.471BACC436227FCC.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.3378091609AA8FA9.title": "Fusion"
+	"quest.3BD47386B8292740.title": "Fusion"
+	"quest.3BD47386B8292740.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.BB005B8CF9AC25DC.title": "Artificier — Deux classes"
-	"quest.BB005B8CF9AC25DC.quest_desc": [
+	"task.35F15B53DC1E94C2.title": "Deux classes"
+	"quest.6AC63D22EA66786F.title": "Deux classes"
+	"quest.6AC63D22EA66786F.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E995E48FD2D6D61F.title": "Artificier — Seul"
-	"quest.E995E48FD2D6D61F.quest_desc": [
+	"task.09D90ABB3619DC9F.title": "Seul"
+	"quest.0A1C2D10907CCE80.title": "Seul"
+	"quest.0A1C2D10907CCE80.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.5FD7F216DCA5C139.title": "Barde"
-	"quest.5FD7F216DCA5C139.quest_desc": [
-		"Tu as choisi : Barde. Cette ligne ne suit que toi."
-	]
-	"quest.2B1512386172CA45.title": "Barde — Les bases"
-	"quest.2B1512386172CA45.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.8A8355B607002B94.title": "Barde — La voie"
-	"quest.8A8355B607002B94.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.AD727D19332ED1B5.title": "Barde — Au-delà"
-	"quest.AD727D19332ED1B5.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.91F32C96D5977402.title": "Barde — Ménestrel"
-	"quest.91F32C96D5977402.quest_desc": [
+	"task.679B25997282D14C.title": "Ménestrel"
+	"quest.45E92F07A452BA9A.title": "Ménestrel"
+	"quest.45E92F07A452BA9A.quest_desc": [
 		"Deux mélodies actives en même temps"
 	]
-	"quest.6DFF4D47B20655DA.title": "Barde — Skalde"
-	"quest.6DFF4D47B20655DA.quest_desc": [
+	"task.54DFDEFE05AEFDC1.title": "Skalde"
+	"quest.774328A428F57A4B.title": "Skalde"
+	"quest.774328A428F57A4B.quest_desc": [
 		"Les mélodies s'appliquent aussi à soi, doublées"
 	]
-	"quest.3F63ED4F57152169.title": "Barde — Charmeur"
-	"quest.3F63ED4F57152169.quest_desc": [
+	"task.6414E582AC857014.title": "Charmeur"
+	"quest.7309AD25CD80AC25.title": "Charmeur"
+	"quest.7309AD25CD80AC25.quest_desc": [
 		"Peut rendre un mob neutre pendant 20 s"
 	]
-	"quest.8A60B21F87C420FC.title": "Barde — Fusion"
-	"quest.8A60B21F87C420FC.quest_desc": [
+	"chapter.76E83B974CDFCA63.title": "Berserker"
+	"task.7475B17E01B53390.title": "Berserker"
+	"quest.2611ED5156569750.title": "Berserker"
+	"quest.2611ED5156569750.quest_desc": [
+		"Tu as choisi : Berserker. Ce chapitre ne suit que toi."
+	]
+	"task.7AB5750FFACC0945.title": "Les bases"
+	"quest.3045664C798DAB63.title": "Les bases"
+	"quest.3045664C798DAB63.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.448CDFC84C6B159E.title": "La voie"
+	"quest.16639CC92817BC0A.title": "La voie"
+	"quest.16639CC92817BC0A.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.345281E7E4910755.title": "Forme rare"
+	"quest.22CAF55DF150AD0A.title": "Forme rare"
+	"quest.22CAF55DF150AD0A.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.7E36042A7FA53EE4.title": "Forme légendaire"
+	"quest.332F1BADDD0DDC32.title": "Forme légendaire"
+	"quest.332F1BADDD0DDC32.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.493394DD004E2B04.title": "Forme mythique"
+	"quest.5D0845C2163CBB46.title": "Forme mythique"
+	"quest.5D0845C2163CBB46.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.21C5E1A12E3E863F.title": "Fusion"
+	"quest.2913F6CB323A3C2D.title": "Fusion"
+	"quest.2913F6CB323A3C2D.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.4F8E8093BB40B6F4.title": "Barde — Deux classes"
-	"quest.4F8E8093BB40B6F4.quest_desc": [
+	"task.3FC152DA74D884C2.title": "Deux classes"
+	"quest.217A5A94B17D7F5D.title": "Deux classes"
+	"quest.217A5A94B17D7F5D.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.4F05B3CD46B55B6D.title": "Barde — Seul"
-	"quest.4F05B3CD46B55B6D.quest_desc": [
+	"task.6316C594CA58C736.title": "Seul"
+	"quest.4F24225F17FA2F92.title": "Seul"
+	"quest.4F24225F17FA2F92.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.633BCB46E11AC55B.title": "Berserker"
-	"quest.633BCB46E11AC55B.quest_desc": [
-		"Tu as choisi : Berserker. Cette ligne ne suit que toi."
-	]
-	"quest.BDFC2F34ACA4C921.title": "Berserker — Les bases"
-	"quest.BDFC2F34ACA4C921.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.B892DBEE64DD27CC.title": "Berserker — La voie"
-	"quest.B892DBEE64DD27CC.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.E673F69155E4AC43.title": "Berserker — Au-delà"
-	"quest.E673F69155E4AC43.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.86A588602CD38F1B.title": "Berserker — Viking"
-	"quest.86A588602CD38F1B.quest_desc": [
+	"task.6D972E95BE50F1D5.title": "Viking"
+	"quest.26568E069F1B1A7B.title": "Viking"
+	"quest.26568E069F1B1A7B.quest_desc": [
 		"Deux haches lancées en même temps"
 	]
-	"quest.7E0EA1457FE5065A.title": "Berserker — Fou de guerre"
-	"quest.7E0EA1457FE5065A.quest_desc": [
+	"task.2AE08EBCAED67432.title": "Fou de guerre"
+	"quest.5099435658DF652A.title": "Fou de guerre"
+	"quest.5099435658DF652A.quest_desc": [
 		"La Rage ne retombe plus en combat"
 	]
-	"quest.48D6E123A5ED57F0.title": "Berserker — Bourreau"
-	"quest.48D6E123A5ED57F0.quest_desc": [
+	"task.6E6BEF92A08C429F.title": "Bourreau"
+	"quest.0DB9799D6954381A.title": "Bourreau"
+	"quest.0DB9799D6954381A.quest_desc": [
 		"Les mobs sous 20 % de vie meurent en un coup, sauf les boss"
 	]
-	"quest.E109788A373BDD13.title": "Berserker — Fusion"
-	"quest.E109788A373BDD13.quest_desc": [
+	"chapter.64A697194216CCF0.title": "Briseur"
+	"task.7A857F586E4C2372.title": "Briseur"
+	"quest.5B1A548FF86E7F01.title": "Briseur"
+	"quest.5B1A548FF86E7F01.quest_desc": [
+		"Tu as choisi : Briseur. Ce chapitre ne suit que toi."
+	]
+	"task.4644B84037080F93.title": "Les bases"
+	"quest.08909A776C68CBB9.title": "Les bases"
+	"quest.08909A776C68CBB9.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.21E516115A3205B1.title": "La voie"
+	"quest.4E5F2240569FDDB9.title": "La voie"
+	"quest.4E5F2240569FDDB9.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.5DE702D2AA50E45B.title": "Forme rare"
+	"quest.3088DB4F832C4119.title": "Forme rare"
+	"quest.3088DB4F832C4119.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.69AAE841E9E6BB6D.title": "Forme légendaire"
+	"quest.0C3D79CB7AB6D84F.title": "Forme légendaire"
+	"quest.0C3D79CB7AB6D84F.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.2BF20BBDAFF6645D.title": "Forme mythique"
+	"quest.5E349BD0888646F8.title": "Forme mythique"
+	"quest.5E349BD0888646F8.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.6B86381731380CC5.title": "Fusion"
+	"quest.60AF529DB181F7CD.title": "Fusion"
+	"quest.60AF529DB181F7CD.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.96AD746FAD9342A2.title": "Berserker — Deux classes"
-	"quest.96AD746FAD9342A2.quest_desc": [
+	"task.490AD44E3C9718F1.title": "Deux classes"
+	"quest.6C88E2CDA27BE50E.title": "Deux classes"
+	"quest.6C88E2CDA27BE50E.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E254A5952966E6E9.title": "Berserker — Seul"
-	"quest.E254A5952966E6E9.quest_desc": [
+	"task.6A32562B70DF2BAF.title": "Seul"
+	"quest.219773241A1383D9.title": "Seul"
+	"quest.219773241A1383D9.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.CCFDC64C4C4F313B.title": "Briseur"
-	"quest.CCFDC64C4C4F313B.quest_desc": [
-		"Tu as choisi : Briseur. Cette ligne ne suit que toi."
-	]
-	"quest.5A55B5A7B95011EE.title": "Briseur — Les bases"
-	"quest.5A55B5A7B95011EE.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.F065B9F047C32757.title": "Briseur — La voie"
-	"quest.F065B9F047C32757.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.1F3977909B88FD26.title": "Briseur — Au-delà"
-	"quest.1F3977909B88FD26.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.4228E064753DB754.title": "Briseur — Marteau-tonnerre"
-	"quest.4228E064753DB754.quest_desc": [
+	"task.113519AB84DB08AA.title": "Marteau-tonnerre"
+	"quest.5D48D17628486C58.title": "Marteau-tonnerre"
+	"quest.5D48D17628486C58.quest_desc": [
 		"Chaque retombée appelle la foudre"
 	]
-	"quest.9EED9C7DF91AD464.title": "Briseur — Tremblement"
-	"quest.9EED9C7DF91AD464.quest_desc": [
+	"task.2D58679BDD687CF2.title": "Tremblement"
+	"quest.7A82B32036F3ACDC.title": "Tremblement"
+	"quest.7A82B32036F3ACDC.quest_desc": [
 		"L'Onde de choc fait trembler le sol sur 8 blocs"
 	]
-	"quest.D3E835FDABF0F4B6.title": "Briseur — Forgeron de guerre"
-	"quest.D3E835FDABF0F4B6.quest_desc": [
+	"task.5BCADDC5C17F4FCD.title": "Forgeron de guerre"
+	"quest.54DE0BF920DD6C7B.title": "Forgeron de guerre"
+	"quest.54DE0BF920DD6C7B.quest_desc": [
 		"La masse se répare toute seule en frappant"
 	]
-	"quest.09D9BF1C66848A25.title": "Briseur — Fusion"
-	"quest.09D9BF1C66848A25.quest_desc": [
+	"chapter.699D5B891AE372E9.title": "Cavalier"
+	"task.04A939ED138839AC.title": "Cavalier"
+	"quest.6432A8E1A0495FCF.title": "Cavalier"
+	"quest.6432A8E1A0495FCF.quest_desc": [
+		"Tu as choisi : Cavalier. Ce chapitre ne suit que toi."
+	]
+	"task.34859C72E48125E9.title": "Les bases"
+	"quest.16E00F45FBB67F50.title": "Les bases"
+	"quest.16E00F45FBB67F50.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.51F1440D54BDD05C.title": "La voie"
+	"quest.63C454EB81DE16C1.title": "La voie"
+	"quest.63C454EB81DE16C1.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.38E5DEDA00BE706B.title": "Forme rare"
+	"quest.6405A1E75CD66787.title": "Forme rare"
+	"quest.6405A1E75CD66787.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.031AE76A09335423.title": "Forme légendaire"
+	"quest.5361A0DC5F20EEBB.title": "Forme légendaire"
+	"quest.5361A0DC5F20EEBB.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.533AE261AE47FF9D.title": "Forme mythique"
+	"quest.7236E8A758741E6A.title": "Forme mythique"
+	"quest.7236E8A758741E6A.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.4D412B87B06DD7BB.title": "Fusion"
+	"quest.6215C2981715F3A7.title": "Fusion"
+	"quest.6215C2981715F3A7.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.2A2C72CD57D50F4F.title": "Briseur — Deux classes"
-	"quest.2A2C72CD57D50F4F.quest_desc": [
+	"task.4A622650AF3FAC08.title": "Deux classes"
+	"quest.4458D20FFAFD866A.title": "Deux classes"
+	"quest.4458D20FFAFD866A.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.19D1FA58FC757087.title": "Briseur — Seul"
-	"quest.19D1FA58FC757087.quest_desc": [
+	"task.399B494368502C0F.title": "Seul"
+	"quest.28998ACF5774CE63.title": "Seul"
+	"quest.28998ACF5774CE63.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.6A0D5C5B94409C78.title": "Cavalier"
-	"quest.6A0D5C5B94409C78.quest_desc": [
-		"Tu as choisi : Cavalier. Cette ligne ne suit que toi."
-	]
-	"quest.51769121599259F7.title": "Cavalier — Les bases"
-	"quest.51769121599259F7.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.40169721D8528621.title": "Cavalier — La voie"
-	"quest.40169721D8528621.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.376FD428BD1D3A12.title": "Cavalier — Au-delà"
-	"quest.376FD428BD1D3A12.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.3A5B84FAAD9ABF9C.title": "Cavalier — Chevalier"
-	"quest.3A5B84FAAD9ABF9C.quest_desc": [
+	"task.76C19A3D49EA215C.title": "Chevalier"
+	"quest.70B41E3C9881DF3E.title": "Chevalier"
+	"quest.70B41E3C9881DF3E.quest_desc": [
 		"Une lance de cavalerie, dégâts x3 au galop"
 	]
-	"quest.87F2E6A9F9174AA0.title": "Cavalier — Nomade"
-	"quest.87F2E6A9F9174AA0.quest_desc": [
+	"task.454261AE60DA2425.title": "Nomade"
+	"quest.5B56C3D81D1A4EF4.title": "Nomade"
+	"quest.5B56C3D81D1A4EF4.quest_desc": [
 		"Les montures ne se fatiguent jamais, vitesse +20 %"
 	]
-	"quest.51C95C48698C403B.title": "Cavalier — Chevaucheur de ciel"
-	"quest.51C95C48698C403B.quest_desc": [
+	"task.7355A7F5CF9D59C9.title": "Chevaucheur de ciel"
+	"quest.42FCADA2446899D5.title": "Chevaucheur de ciel"
+	"quest.42FCADA2446899D5.quest_desc": [
 		"Les montures volantes gagnent +40 % de vitesse"
 	]
-	"quest.5081DF956A654382.title": "Cavalier — Fusion"
-	"quest.5081DF956A654382.quest_desc": [
+	"chapter.7D2C88BB2243F3B6.title": "Chasseur de démons"
+	"task.150300279ECE5121.title": "Chasseur de démons"
+	"quest.7DF747FFA2B840C9.title": "Chasseur de démons"
+	"quest.7DF747FFA2B840C9.quest_desc": [
+		"Tu as choisi : Chasseur de démons. Ce chapitre ne suit que toi."
+	]
+	"task.1E154C70A6F91F3C.title": "Les bases"
+	"quest.53F8E8B86327715E.title": "Les bases"
+	"quest.53F8E8B86327715E.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.75B112BC6F9C0773.title": "La voie"
+	"quest.04DFF689239C6099.title": "La voie"
+	"quest.04DFF689239C6099.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.7D9200699D6FA97B.title": "Forme rare"
+	"quest.05501620CA837EA0.title": "Forme rare"
+	"quest.05501620CA837EA0.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.1C95FF32898020AF.title": "Forme légendaire"
+	"quest.652109F12160A0E7.title": "Forme légendaire"
+	"quest.652109F12160A0E7.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.66DA45CEF651ACFE.title": "Forme mythique"
+	"quest.3183756682290ABA.title": "Forme mythique"
+	"quest.3183756682290ABA.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.5AFC48D219F5C450.title": "Fusion"
+	"quest.53F4851F72A8E174.title": "Fusion"
+	"quest.53F4851F72A8E174.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.F660660EC57C4F85.title": "Cavalier — Deux classes"
-	"quest.F660660EC57C4F85.quest_desc": [
+	"task.0B460A606FF11C89.title": "Deux classes"
+	"quest.36F339E6247711EA.title": "Deux classes"
+	"quest.36F339E6247711EA.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.3FBB53E345A4287D.title": "Cavalier — Seul"
-	"quest.3FBB53E345A4287D.quest_desc": [
+	"task.16A9A43DA34DB063.title": "Seul"
+	"quest.2DBC0B624ECCDEAE.title": "Seul"
+	"quest.2DBC0B624ECCDEAE.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.B1EA70884DA505E0.title": "Chasseur de démons"
-	"quest.B1EA70884DA505E0.quest_desc": [
-		"Tu as choisi : Chasseur de démons. Cette ligne ne suit que toi."
-	]
-	"quest.9223A3AA36C90EA7.title": "Chasseur de démons — Les bases"
-	"quest.9223A3AA36C90EA7.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.E00D85C48F9DFA89.title": "Chasseur de démons — La voie"
-	"quest.E00D85C48F9DFA89.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.E3B96340C0D8BD54.title": "Chasseur de démons — Au-delà"
-	"quest.E3B96340C0D8BD54.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.A7565BDD32401F22.title": "Chasseur de démons — Dévastation"
-	"quest.A7565BDD32401F22.quest_desc": [
+	"task.7C2D42C3AE9C7CBF.title": "Dévastation"
+	"quest.3B9F436C8D79232A.title": "Dévastation"
+	"quest.3B9F436C8D79232A.quest_desc": [
 		"Glaives lancés qui rebondissent"
 	]
-	"quest.E963C8C5F381A513.title": "Chasseur de démons — Vengeance"
-	"quest.E963C8C5F381A513.quest_desc": [
+	"task.2BACE357AF4C73B4.title": "Vengeance"
+	"quest.673D061DCF5D4B28.title": "Vengeance"
+	"quest.673D061DCF5D4B28.quest_desc": [
 		"Pièges de feu infernal qui provoquent les mobs"
 	]
-	"quest.53CB253FC196ADD2.title": "Chasseur de démons — Souffle"
-	"quest.53CB253FC196ADD2.quest_desc": [
+	"task.16C7E59A6A181182.title": "Souffle"
+	"quest.51CBD05BEFEF596B.title": "Souffle"
+	"quest.51CBD05BEFEF596B.quest_desc": [
 		"Un souffle au choix : Eau, Flamme, Foudre ou Vent, avec des techniques numérotées"
 	]
-	"quest.C94F44F210356437.title": "Chasseur de démons — Fusion"
-	"quest.C94F44F210356437.quest_desc": [
+	"chapter.553DD7A6943C687B.title": "Chevalier runique"
+	"task.5A938EE37AC28A86.title": "Chevalier runique"
+	"quest.15683604E9BEA3D2.title": "Chevalier runique"
+	"quest.15683604E9BEA3D2.quest_desc": [
+		"Tu as choisi : Chevalier runique. Ce chapitre ne suit que toi."
+	]
+	"task.28875CA7D212A028.title": "Les bases"
+	"quest.5C825DC2354B0C27.title": "Les bases"
+	"quest.5C825DC2354B0C27.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.78D03517E364E2B7.title": "La voie"
+	"quest.0A171651B3D1CA10.title": "La voie"
+	"quest.0A171651B3D1CA10.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.52B73104699EAE40.title": "Forme rare"
+	"quest.169E62FC39798310.title": "Forme rare"
+	"quest.169E62FC39798310.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.75E2218BD9613CC8.title": "Forme légendaire"
+	"quest.2FF97C371EE91361.title": "Forme légendaire"
+	"quest.2FF97C371EE91361.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.742A3FBF21CD2F6D.title": "Forme mythique"
+	"quest.7ECFFE4FE12152C3.title": "Forme mythique"
+	"quest.7ECFFE4FE12152C3.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.22C3D812810636EA.title": "Fusion"
+	"quest.37C8F4E527E158A1.title": "Fusion"
+	"quest.37C8F4E527E158A1.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.4962F503B38DD0CE.title": "Chasseur de démons — Deux classes"
-	"quest.4962F503B38DD0CE.quest_desc": [
+	"task.30684C26C905A9FF.title": "Deux classes"
+	"quest.18D0B9F6026EE360.title": "Deux classes"
+	"quest.18D0B9F6026EE360.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.A4B3D8040CEB7093.title": "Chasseur de démons — Seul"
-	"quest.A4B3D8040CEB7093.quest_desc": [
+	"task.2E3AF62A24709810.title": "Seul"
+	"quest.5BD711762FF0B8D2.title": "Seul"
+	"quest.5BD711762FF0B8D2.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.AF788728D21F0C77.title": "Chevalier runique"
-	"quest.AF788728D21F0C77.quest_desc": [
-		"Tu as choisi : Chevalier runique. Cette ligne ne suit que toi."
-	]
-	"quest.BE7307BB9E8E77CA.title": "Chevalier runique — Les bases"
-	"quest.BE7307BB9E8E77CA.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.897DDF29AA41D605.title": "Chevalier runique — La voie"
-	"quest.897DDF29AA41D605.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.6BD40EA877285440.title": "Chevalier runique — Au-delà"
-	"quest.6BD40EA877285440.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.FE089949C8CA784D.title": "Chevalier runique — Givre"
-	"quest.FE089949C8CA784D.quest_desc": [
+	"task.022D242AA9A6367F.title": "Givre"
+	"quest.6B26FBEFB6DA4FBA.title": "Givre"
+	"quest.6B26FBEFB6DA4FBA.quest_desc": [
 		"Les coups ralentissent, les mobs gelés se brisent"
 	]
-	"quest.F353B73770ACEDD8.title": "Chevalier runique — Sang"
-	"quest.F353B73770ACEDD8.quest_desc": [
+	"task.364A9A394801B04C.title": "Sang"
+	"quest.3A75A797CED065F6.title": "Sang"
+	"quest.3A75A797CED065F6.quest_desc": [
 		"Chaque coup soigne 5 % des dégâts faits"
 	]
-	"quest.14CCDA1844B91FB3.title": "Chevalier runique — Impie"
-	"quest.14CCDA1844B91FB3.quest_desc": [
+	"task.280A9E136FBC4C40.title": "Impie"
+	"quest.08DB1B3A6FAEA5C8.title": "Impie"
+	"quest.08DB1B3A6FAEA5C8.quest_desc": [
 		"Les mobs tués explosent en peste"
 	]
-	"quest.3ABE63BDFA3AC010.title": "Chevalier runique — Fusion"
-	"quest.3ABE63BDFA3AC010.quest_desc": [
+	"chapter.1F9B9345874B8B6C.title": "Chronomancien"
+	"task.7C371059BE229DC1.title": "Chronomancien"
+	"quest.0E7E63807BA056F9.title": "Chronomancien"
+	"quest.0E7E63807BA056F9.quest_desc": [
+		"Tu as choisi : Chronomancien. Ce chapitre ne suit que toi."
+	]
+	"task.513969C05D118DD8.title": "Les bases"
+	"quest.18D3F9255AF1D16B.title": "Les bases"
+	"quest.18D3F9255AF1D16B.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.6C21C7C388385AF0.title": "La voie"
+	"quest.500EAA2D57365A03.title": "La voie"
+	"quest.500EAA2D57365A03.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.0F66D26C2D02FFEB.title": "Forme rare"
+	"quest.47E5FE5780316D80.title": "Forme rare"
+	"quest.47E5FE5780316D80.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.690A2BC5A3326152.title": "Forme légendaire"
+	"quest.3961430EBA120B20.title": "Forme légendaire"
+	"quest.3961430EBA120B20.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.3790C9CC4CA88013.title": "Forme mythique"
+	"quest.2C4B8DD307BB5445.title": "Forme mythique"
+	"quest.2C4B8DD307BB5445.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.55228EAAF8B4B024.title": "Fusion"
+	"quest.2AA18B9E9F53D06C.title": "Fusion"
+	"quest.2AA18B9E9F53D06C.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.FB49ADD6DC482F2A.title": "Chevalier runique — Deux classes"
-	"quest.FB49ADD6DC482F2A.quest_desc": [
+	"task.56F69F41B18C9B4B.title": "Deux classes"
+	"quest.0BF428EFF2804784.title": "Deux classes"
+	"quest.0BF428EFF2804784.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.92647FD4FCDE98C3.title": "Chevalier runique — Seul"
-	"quest.92647FD4FCDE98C3.quest_desc": [
+	"task.223F00C8F3959E3C.title": "Seul"
+	"quest.43D28CC49A62F640.title": "Seul"
+	"quest.43D28CC49A62F640.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.D8FC34C0278429D1.title": "Chronomancien"
-	"quest.D8FC34C0278429D1.quest_desc": [
-		"Tu as choisi : Chronomancien. Cette ligne ne suit que toi."
-	]
-	"quest.516F89096D5FC606.title": "Chronomancien — Les bases"
-	"quest.516F89096D5FC606.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.6876689D42674E0C.title": "Chronomancien — La voie"
-	"quest.6876689D42674E0C.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.5A91D0A54CEC9FDD.title": "Chronomancien — Au-delà"
-	"quest.5A91D0A54CEC9FDD.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.2AC08EF60A881EE3.title": "Chronomancien — Gardien du temps"
-	"quest.2AC08EF60A881EE3.quest_desc": [
+	"task.6DBB997B87038BA5.title": "Gardien du temps"
+	"quest.2B587080FF20A77B.title": "Gardien du temps"
+	"quest.2B587080FF20A77B.quest_desc": [
 		"Annule la mort d'un allié en rembobinant ses 5 dernières secondes"
 	]
-	"quest.E0B7E97EFC623EA7.title": "Chronomancien — Briseur du temps"
-	"quest.E0B7E97EFC623EA7.quest_desc": [
+	"task.60E940539216E2FB.title": "Briseur du temps"
+	"quest.4C5DD83C802C400F.title": "Briseur du temps"
+	"quest.4C5DD83C802C400F.quest_desc": [
 		"Les coups frappent deux fois : maintenant et 2 s plus tard"
 	]
-	"quest.1E11BED2AF9A1E19.title": "Chronomancien — Prophète"
-	"quest.1E11BED2AF9A1E19.quest_desc": [
+	"task.056DAE5F49290B3C.title": "Prophète"
+	"quest.0F5F151CECB196E0.title": "Prophète"
+	"quest.0F5F151CECB196E0.quest_desc": [
 		"Voit la silhouette de l'attaque d'un boss 1 s avant"
 	]
-	"quest.9700C77BD96EC3F2.title": "Chronomancien — Fusion"
-	"quest.9700C77BD96EC3F2.quest_desc": [
+	"chapter.6AAFDDAA46C257D9.title": "Cuisinier"
+	"task.67879711A398C429.title": "Cuisinier"
+	"quest.2C19AA7B883F4B3E.title": "Cuisinier"
+	"quest.2C19AA7B883F4B3E.quest_desc": [
+		"Tu as choisi : Cuisinier. Ce chapitre ne suit que toi."
+	]
+	"task.57493482B7F3FF99.title": "Les bases"
+	"quest.023D3DA28E772709.title": "Les bases"
+	"quest.023D3DA28E772709.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.4201389FA2FA6B41.title": "La voie"
+	"quest.394DB91F58E26903.title": "La voie"
+	"quest.394DB91F58E26903.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.179C777066FA3E9A.title": "Forme rare"
+	"quest.1F81BD1A06839FC7.title": "Forme rare"
+	"quest.1F81BD1A06839FC7.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.1E8F7D5AA9D881F4.title": "Forme légendaire"
+	"quest.3EFEF1A3DB4A97F9.title": "Forme légendaire"
+	"quest.3EFEF1A3DB4A97F9.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.248479E4FCE62EA5.title": "Forme mythique"
+	"quest.1967246181632C8C.title": "Forme mythique"
+	"quest.1967246181632C8C.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.2BF95B7B218FDA00.title": "Fusion"
+	"quest.78F8AB8CA9B9E551.title": "Fusion"
+	"quest.78F8AB8CA9B9E551.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.92426DE4958F683F.title": "Chronomancien — Deux classes"
-	"quest.92426DE4958F683F.quest_desc": [
+	"task.1C5E9EBB120EFCAC.title": "Deux classes"
+	"quest.4329FEAD7FF15234.title": "Deux classes"
+	"quest.4329FEAD7FF15234.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.88358B5D99CCEE35.title": "Chronomancien — Seul"
-	"quest.88358B5D99CCEE35.quest_desc": [
+	"task.4352FDAAAA744C75.title": "Seul"
+	"quest.2DCF3B34D8111F3A.title": "Seul"
+	"quest.2DCF3B34D8111F3A.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.1BC70B929665EE45.title": "Cuisinier"
-	"quest.1BC70B929665EE45.quest_desc": [
-		"Tu as choisi : Cuisinier. Cette ligne ne suit que toi."
-	]
-	"quest.BAE92972667DF5BF.title": "Cuisinier — Les bases"
-	"quest.BAE92972667DF5BF.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.7333FDB72C4D92BA.title": "Cuisinier — La voie"
-	"quest.7333FDB72C4D92BA.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.CCD2AA0768C08BC1.title": "Cuisinier — Au-delà"
-	"quest.CCD2AA0768C08BC1.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.BCB429E0EF084B7B.title": "Cuisinier — Chef de guerre"
-	"quest.BCB429E0EF084B7B.quest_desc": [
+	"task.10ACDD8CAA234A8C.title": "Chef de guerre"
+	"quest.0851CA8C42E5D2BB.title": "Chef de guerre"
+	"quest.0851CA8C42E5D2BB.quest_desc": [
 		"Les plats mangés en combat durent 20 % plus longtemps"
 	]
-	"quest.C77B063569782483.title": "Cuisinier — Pâtissier"
-	"quest.C77B063569782483.quest_desc": [
+	"task.000367F4133F4B7C.title": "Pâtissier"
+	"quest.0A1676A0ABE9A1A5.title": "Pâtissier"
+	"quest.0A1676A0ABE9A1A5.quest_desc": [
 		"Les desserts rendent du mana en plus de la faim"
 	]
-	"quest.C50C60328A3F0E12.title": "Cuisinier — Chef des bêtes"
-	"quest.C50C60328A3F0E12.quest_desc": [
+	"task.5144E2FFF0A19310.title": "Chef des bêtes"
+	"quest.549C73E3AD24BEEB.title": "Chef des bêtes"
+	"quest.549C73E3AD24BEEB.quest_desc": [
 		"Cuisine les drops de boss : chaque plat de boss donne un de ses pouvoirs pendant 2 min"
 	]
-	"quest.7AC247DD42FE5863.title": "Cuisinier — Fusion"
-	"quest.7AC247DD42FE5863.quest_desc": [
+	"chapter.03134CC1832F81D0.title": "Dompteur"
+	"task.6612652619410625.title": "Dompteur"
+	"quest.1016788A80898083.title": "Dompteur"
+	"quest.1016788A80898083.quest_desc": [
+		"Tu as choisi : Dompteur. Ce chapitre ne suit que toi."
+	]
+	"task.265DFD8C2BF5726E.title": "Les bases"
+	"quest.4ED800A252CC7535.title": "Les bases"
+	"quest.4ED800A252CC7535.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.43C853FC886B4CD5.title": "La voie"
+	"quest.004127FD8827364F.title": "La voie"
+	"quest.004127FD8827364F.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.01CC07FD08C27D07.title": "Forme rare"
+	"quest.507E732258DDCE1C.title": "Forme rare"
+	"quest.507E732258DDCE1C.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.3E0E63D560FCE45B.title": "Forme légendaire"
+	"quest.09C476B98A58DDE6.title": "Forme légendaire"
+	"quest.09C476B98A58DDE6.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.5409A590BEBAB2BB.title": "Forme mythique"
+	"quest.2C10F3FE585EE5D6.title": "Forme mythique"
+	"quest.2C10F3FE585EE5D6.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.05B01BACE6AB5128.title": "Fusion"
+	"quest.0C91F606F52AB4C1.title": "Fusion"
+	"quest.0C91F606F52AB4C1.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E8B73972E3608A5D.title": "Cuisinier — Deux classes"
-	"quest.E8B73972E3608A5D.quest_desc": [
+	"task.68D1B6AE0A6912AA.title": "Deux classes"
+	"quest.50C4EB1473612580.title": "Deux classes"
+	"quest.50C4EB1473612580.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.EA6253D6D86B37FA.title": "Cuisinier — Seul"
-	"quest.EA6253D6D86B37FA.quest_desc": [
+	"task.216D2924132BCFE3.title": "Seul"
+	"quest.682A1253EC18D7B9.title": "Seul"
+	"quest.682A1253EC18D7B9.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.5BD0ECBAAF8D12E7.title": "Dompteur"
-	"quest.5BD0ECBAAF8D12E7.quest_desc": [
-		"Tu as choisi : Dompteur. Cette ligne ne suit que toi."
-	]
-	"quest.3E943EEB944812BE.title": "Dompteur — Les bases"
-	"quest.3E943EEB944812BE.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.2AC4A4C9CE3202A4.title": "Dompteur — La voie"
-	"quest.2AC4A4C9CE3202A4.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.FF1107E223CBA1CD.title": "Dompteur — Au-delà"
-	"quest.FF1107E223CBA1CD.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.BEF7F292F679E4F2.title": "Dompteur — Maître-chien"
-	"quest.BEF7F292F679E4F2.quest_desc": [
+	"task.658EC2A60370E22D.title": "Maître-chien"
+	"quest.592E80521F8B15D0.title": "Maître-chien"
+	"quest.592E80521F8B15D0.quest_desc": [
 		"Jusqu'à 6 loups"
 	]
-	"quest.14049C77C69E77F8.title": "Dompteur — Maître des dragons"
-	"quest.14049C77C69E77F8.quest_desc": [
+	"task.1B3A8D395C08D761.title": "Maître des dragons"
+	"quest.49A0AF5CE789A701.title": "Maître des dragons"
+	"quest.49A0AF5CE789A701.quest_desc": [
 		"Les dragons gagnent +30 % de vie et de dégâts"
 	]
-	"quest.2430388E44C8EA49.title": "Dompteur — Zoologue"
-	"quest.2430388E44C8EA49.quest_desc": [
+	"task.2B183F6E01934314.title": "Zoologue"
+	"quest.45E21CA345EEB5C5.title": "Zoologue"
+	"quest.45E21CA345EEB5C5.quest_desc": [
 		"Apprivoise des mobs sauvages, comme les ours ou les renards"
 	]
-	"quest.B98457E0074C0DDF.title": "Dompteur — Fusion"
-	"quest.B98457E0074C0DDF.quest_desc": [
+	"chapter.6D05351046DB2006.title": "Druide"
+	"task.5F4A8F8C1D4BF18C.title": "Druide"
+	"quest.6C804A06F5275EBB.title": "Druide"
+	"quest.6C804A06F5275EBB.quest_desc": [
+		"Tu as choisi : Druide. Ce chapitre ne suit que toi."
+	]
+	"task.04B48A76B220C81A.title": "Les bases"
+	"quest.503ED22EE53F183A.title": "Les bases"
+	"quest.503ED22EE53F183A.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.4E5BE6792E56522E.title": "La voie"
+	"quest.7D05690CEE82DCC2.title": "La voie"
+	"quest.7D05690CEE82DCC2.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.0E4C377EE59F72F5.title": "Forme rare"
+	"quest.7D05BB04B9E88FC6.title": "Forme rare"
+	"quest.7D05BB04B9E88FC6.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.4EF01E790C725345.title": "Forme légendaire"
+	"quest.316AF08ABD811D88.title": "Forme légendaire"
+	"quest.316AF08ABD811D88.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.04776D5DD14801D6.title": "Forme mythique"
+	"quest.319DEF38F0B55A6F.title": "Forme mythique"
+	"quest.319DEF38F0B55A6F.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.126FADA74AAD1E9E.title": "Fusion"
+	"quest.2A1C6F2EE5E676C0.title": "Fusion"
+	"quest.2A1C6F2EE5E676C0.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.8E24A60F3C126616.title": "Dompteur — Deux classes"
-	"quest.8E24A60F3C126616.quest_desc": [
+	"task.64762A2449A66D20.title": "Deux classes"
+	"quest.21CA065466240317.title": "Deux classes"
+	"quest.21CA065466240317.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.C000906C671033CD.title": "Dompteur — Seul"
-	"quest.C000906C671033CD.quest_desc": [
+	"task.3D00645984E8C474.title": "Seul"
+	"quest.4D523F509E4419CE.title": "Seul"
+	"quest.4D523F509E4419CE.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.5F0CE12E0CAD475C.title": "Druide"
-	"quest.5F0CE12E0CAD475C.quest_desc": [
-		"Tu as choisi : Druide. Cette ligne ne suit que toi."
-	]
-	"quest.BC17333DBF64D6FA.title": "Druide — Les bases"
-	"quest.BC17333DBF64D6FA.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.C9D109EDE198E3A2.title": "Druide — La voie"
-	"quest.C9D109EDE198E3A2.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.F6DF6756AD6D8E37.title": "Druide — Au-delà"
-	"quest.F6DF6756AD6D8E37.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.6C683894AB07C2CB.title": "Druide — Gardien des bêtes"
-	"quest.6C683894AB07C2CB.quest_desc": [
+	"task.3259AAFF49CB6C0E.title": "Gardien des bêtes"
+	"quest.46AAAB720B97BDC6.title": "Gardien des bêtes"
+	"quest.46AAAB720B97BDC6.quest_desc": [
 		"La forme d'ours dure indéfiniment"
 	]
-	"quest.E6D0CDF2C957FEF0.title": "Druide — Équilibre"
-	"quest.E6D0CDF2C957FEF0.quest_desc": [
+	"task.1F868D57BDCFEF2B.title": "Équilibre"
+	"quest.5F526269BAD2664A.title": "Équilibre"
+	"quest.5F526269BAD2664A.quest_desc": [
 		"Sorts de Nature et de Géo +20 %"
 	]
-	"quest.507D81A4A02570DB.title": "Druide — Restauration"
-	"quest.507D81A4A02570DB.quest_desc": [
+	"task.15A150C1968EC411.title": "Restauration"
+	"quest.7D663B6BA5E60718.title": "Restauration"
+	"quest.7D663B6BA5E60718.quest_desc": [
 		"Les plantes posées soignent les alliés proches"
 	]
-	"quest.72607EDB0496ED94.title": "Druide — Fusion"
-	"quest.72607EDB0496ED94.quest_desc": [
+	"chapter.27A094EA9373255E.title": "Ensorceleur"
+	"task.25FFC82DDDB34449.title": "Ensorceleur"
+	"quest.54EF5B9C0E08E498.title": "Ensorceleur"
+	"quest.54EF5B9C0E08E498.quest_desc": [
+		"Tu as choisi : Ensorceleur. Ce chapitre ne suit que toi."
+	]
+	"task.2307EAAFFCCDCD4F.title": "Les bases"
+	"quest.66D09D0A70D7575E.title": "Les bases"
+	"quest.66D09D0A70D7575E.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.0646903BC966AE54.title": "La voie"
+	"quest.2BC7675E30FFD738.title": "La voie"
+	"quest.2BC7675E30FFD738.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.0E9A9DCA8F9970C0.title": "Forme rare"
+	"quest.4B0DF46F2A176C6A.title": "Forme rare"
+	"quest.4B0DF46F2A176C6A.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.22A257C1E1D17EB3.title": "Forme légendaire"
+	"quest.08BC3F4E23BA2C4E.title": "Forme légendaire"
+	"quest.08BC3F4E23BA2C4E.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.04CC72F0DDCA7C13.title": "Forme mythique"
+	"quest.480623BE35A3E515.title": "Forme mythique"
+	"quest.480623BE35A3E515.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.048A2BF9E68AA827.title": "Fusion"
+	"quest.356048FE6816EF28.title": "Fusion"
+	"quest.356048FE6816EF28.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.2542FD6EFCCFDA4F.title": "Druide — Deux classes"
-	"quest.2542FD6EFCCFDA4F.quest_desc": [
+	"task.36A3F07374E21723.title": "Deux classes"
+	"quest.6D293A2984437A90.title": "Deux classes"
+	"quest.6D293A2984437A90.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.4AC6F16D8E191E92.title": "Druide — Seul"
-	"quest.4AC6F16D8E191E92.quest_desc": [
+	"task.7DBDA51575E3EB08.title": "Seul"
+	"quest.694D33CDF5D88892.title": "Seul"
+	"quest.694D33CDF5D88892.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.C768AAF9D9DFFF47.title": "Ensorceleur"
-	"quest.C768AAF9D9DFFF47.quest_desc": [
-		"Tu as choisi : Ensorceleur. Cette ligne ne suit que toi."
-	]
-	"quest.F40B1AF64974B232.title": "Ensorceleur — Les bases"
-	"quest.F40B1AF64974B232.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.CBB266226E732284.title": "Ensorceleur — La voie"
-	"quest.CBB266226E732284.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.3DBEFC2507169D5D.title": "Ensorceleur — Au-delà"
-	"quest.3DBEFC2507169D5D.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.FE2292FBD12B65B8.title": "Ensorceleur — Lignée draconique"
-	"quest.FE2292FBD12B65B8.quest_desc": [
+	"task.07ECC1A17D27861A.title": "Lignée draconique"
+	"quest.0790B3075C91F8FE.title": "Lignée draconique"
+	"quest.0790B3075C91F8FE.quest_desc": [
 		"Ailes spectrales et sorts de Feu +20 %"
 	]
-	"quest.4BDA48624F64BB14.title": "Ensorceleur — Âme divine"
-	"quest.4BDA48624F64BB14.quest_desc": [
+	"task.15C15D95ACE7F5EE.title": "Âme divine"
+	"quest.4AABEDB9D18E2A29.title": "Âme divine"
+	"quest.4AABEDB9D18E2A29.quest_desc": [
 		"Les soins sont aussi des attaques contre les morts-vivants"
 	]
-	"quest.FE18191A24EF4961.title": "Ensorceleur — Magie sauvage"
-	"quest.FE18191A24EF4961.quest_desc": [
+	"task.5519283C4EC5ECAC.title": "Magie sauvage"
+	"quest.0A6E62CA02037597.title": "Magie sauvage"
+	"quest.0A6E62CA02037597.quest_desc": [
 		"Marée sauvage à 20 %, avec des effets plus puissants"
 	]
-	"quest.8F12F8129CC14481.title": "Ensorceleur — Fusion"
-	"quest.8F12F8129CC14481.quest_desc": [
+	"chapter.21084D748D6AEC96.title": "Épéiste"
+	"task.7070362C9762D463.title": "Épéiste"
+	"quest.4706262F71175869.title": "Épéiste"
+	"quest.4706262F71175869.quest_desc": [
+		"Tu as choisi : Épéiste. Ce chapitre ne suit que toi."
+	]
+	"task.0BCEF8DD1C702BE8.title": "Les bases"
+	"quest.2B08317DE72068BD.title": "Les bases"
+	"quest.2B08317DE72068BD.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.4AB3E6050C24AFB6.title": "La voie"
+	"quest.2BDA38757D906E24.title": "La voie"
+	"quest.2BDA38757D906E24.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.650234C8DBB18233.title": "Forme rare"
+	"quest.3FDDF500491E4DAF.title": "Forme rare"
+	"quest.3FDDF500491E4DAF.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.2E022D3866855DC1.title": "Forme légendaire"
+	"quest.51EBAB19CC0C74A0.title": "Forme légendaire"
+	"quest.51EBAB19CC0C74A0.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.262D96C1812B59BC.title": "Forme mythique"
+	"quest.7DEAB5D1C79468FC.title": "Forme mythique"
+	"quest.7DEAB5D1C79468FC.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.02EA0FEC4A7D366F.title": "Fusion"
+	"quest.7DF8495B08DE4275.title": "Fusion"
+	"quest.7DF8495B08DE4275.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E81595F21651FE3F.title": "Ensorceleur — Deux classes"
-	"quest.E81595F21651FE3F.quest_desc": [
+	"task.3038B456DDEC8552.title": "Deux classes"
+	"quest.57EF87CD79CB1DB4.title": "Deux classes"
+	"quest.57EF87CD79CB1DB4.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.4353D86E0329C967.title": "Ensorceleur — Seul"
-	"quest.4353D86E0329C967.quest_desc": [
+	"task.6CF75E6E64F878BC.title": "Seul"
+	"quest.4A97E781A99BA040.title": "Seul"
+	"quest.4A97E781A99BA040.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.8A6A12E107B5D826.title": "Épéiste"
-	"quest.8A6A12E107B5D826.quest_desc": [
-		"Tu as choisi : Épéiste. Cette ligne ne suit que toi."
-	]
-	"quest.C2986928F0DAD46F.title": "Épéiste — Les bases"
-	"quest.C2986928F0DAD46F.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.0BEA18968EED977B.title": "Épéiste — La voie"
-	"quest.0BEA18968EED977B.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.4E10063E59A07B81.title": "Épéiste — Au-delà"
-	"quest.4E10063E59A07B81.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.1ACC6431E63F3227.title": "Épéiste — Duelliste"
-	"quest.1ACC6431E63F3227.quest_desc": [
+	"task.4C8FE3F1DE3957AD.title": "Duelliste"
+	"quest.5693FB23DCD00D57.title": "Duelliste"
+	"quest.5693FB23DCD00D57.quest_desc": [
 		"Chaque parade réussie donne +10 % de dégâts, cumulable 3 fois"
 	]
-	"quest.10BD966529A01989.title": "Épéiste — Maître-lame"
-	"quest.10BD966529A01989.quest_desc": [
+	"task.4845058293453AF1.title": "Maître-lame"
+	"quest.41899A479D183FAA.title": "Maître-lame"
+	"quest.41899A479D183FAA.quest_desc": [
 		"Une épée dans chaque main"
 	]
-	"quest.A8AA84646C552A62.title": "Épéiste — Samouraï"
-	"quest.A8AA84646C552A62.quest_desc": [
+	"task.7E76BBA16C762FB9.title": "Samouraï"
+	"quest.0E8BF1C5434FC9D9.title": "Samouraï"
+	"quest.0E8BF1C5434FC9D9.quest_desc": [
 		"Dégainer après 3 s sans frapper : critique garanti"
 	]
-	"quest.6B9CF406133080BC.title": "Épéiste — Fusion"
-	"quest.6B9CF406133080BC.quest_desc": [
+	"chapter.51DF7FE38E9A347D.title": "Exorciste"
+	"task.0EC3CE53597C4E53.title": "Exorciste"
+	"quest.0ABAAA733ADDF55A.title": "Exorciste"
+	"quest.0ABAAA733ADDF55A.quest_desc": [
+		"Tu as choisi : Exorciste. Ce chapitre ne suit que toi."
+	]
+	"task.6EA756AB5749B1B6.title": "Les bases"
+	"quest.3F7C798CBC5B36AC.title": "Les bases"
+	"quest.3F7C798CBC5B36AC.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.72C5E18869AE4AA6.title": "La voie"
+	"quest.6EE9308D00D695A2.title": "La voie"
+	"quest.6EE9308D00D695A2.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.14870DCB36F86C64.title": "Forme rare"
+	"quest.21F4012428FC7D08.title": "Forme rare"
+	"quest.21F4012428FC7D08.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.3F6031FAFBDE74E5.title": "Forme légendaire"
+	"quest.0A44B772F9D2CF33.title": "Forme légendaire"
+	"quest.0A44B772F9D2CF33.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.6DAFF43D532570F5.title": "Forme mythique"
+	"quest.6B4F957317AEDD3F.title": "Forme mythique"
+	"quest.6B4F957317AEDD3F.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.618AF97EA3868B8B.title": "Fusion"
+	"quest.068D243D4E6B159B.title": "Fusion"
+	"quest.068D243D4E6B159B.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.820DB12A297D671B.title": "Épéiste — Deux classes"
-	"quest.820DB12A297D671B.quest_desc": [
+	"task.6D9B8D13D5C5EA47.title": "Deux classes"
+	"quest.0BA8606DE1DEA8E8.title": "Deux classes"
+	"quest.0BA8606DE1DEA8E8.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E4B336EE1B59FA8F.title": "Épéiste — Seul"
-	"quest.E4B336EE1B59FA8F.quest_desc": [
+	"task.1F65C0A3FA0BEF45.title": "Seul"
+	"quest.732C8ACCA3072906.title": "Seul"
+	"quest.732C8ACCA3072906.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.7C40557798C193C6.title": "Exorciste"
-	"quest.7C40557798C193C6.quest_desc": [
-		"Tu as choisi : Exorciste. Cette ligne ne suit que toi."
-	]
-	"quest.24BC7A1E0983FF1D.title": "Exorciste — Les bases"
-	"quest.24BC7A1E0983FF1D.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.91DD15D431E65765.title": "Exorciste — La voie"
-	"quest.91DD15D431E65765.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.A2E323066CC97F3D.title": "Exorciste — Au-delà"
-	"quest.A2E323066CC97F3D.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.283A9D0594A6331D.title": "Exorciste — Chasseur d'esprits"
-	"quest.283A9D0594A6331D.quest_desc": [
+	"task.5CC695870ACAC107.title": "Chasseur d'esprits"
+	"quest.7DB9F02EBF3158F8.title": "Chasseur d'esprits"
+	"quest.7DB9F02EBF3158F8.quest_desc": [
 		"Dégâts x2 contre les fantômes, phantoms et vex"
 	]
-	"quest.5BEE8321C34769B2.title": "Exorciste — Sorcier maudit"
-	"quest.5BEE8321C34769B2.quest_desc": [
+	"task.494D269BC8BE987D.title": "Sorcier maudit"
+	"quest.5FBF1E9232659228.title": "Sorcier maudit"
+	"quest.5FBF1E9232659228.quest_desc": [
 		"Plus tu prends de coups, plus tes sceaux sont forts"
 	]
-	"quest.8ABA382C3C81CC5A.title": "Exorciste — Gardien des sceaux"
-	"quest.8ABA382C3C81CC5A.quest_desc": [
+	"task.3A6617172F9A5FD3.title": "Gardien des sceaux"
+	"quest.6D6C0235F88DE359.title": "Gardien des sceaux"
+	"quest.6D6C0235F88DE359.quest_desc": [
 		"Scelle un mob vaincu, puis le libère comme allié 30 s"
 	]
-	"quest.93D951BC59CE4C37.title": "Exorciste — Fusion"
-	"quest.93D951BC59CE4C37.quest_desc": [
+	"chapter.484F4965F492E878.title": "Gardien"
+	"task.154F3802A6F6C186.title": "Gardien"
+	"quest.56BD79341DE6F4E2.title": "Gardien"
+	"quest.56BD79341DE6F4E2.quest_desc": [
+		"Tu as choisi : Gardien. Ce chapitre ne suit que toi."
+	]
+	"task.3B9521B5CF48F955.title": "Les bases"
+	"quest.4DB4C1981DCD484C.title": "Les bases"
+	"quest.4DB4C1981DCD484C.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.2DEE9FFF7543F0A3.title": "La voie"
+	"quest.307A112CF3BD1D9C.title": "La voie"
+	"quest.307A112CF3BD1D9C.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.43F2261BC3698FFB.title": "Forme rare"
+	"quest.5B55AB39F88D347B.title": "Forme rare"
+	"quest.5B55AB39F88D347B.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.155BE47A798F0282.title": "Forme légendaire"
+	"quest.6A440CF71BA25EDF.title": "Forme légendaire"
+	"quest.6A440CF71BA25EDF.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.3B1B0CB6FB971FD0.title": "Forme mythique"
+	"quest.456ED64A8B581F4D.title": "Forme mythique"
+	"quest.456ED64A8B581F4D.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.1212A3CC965108BE.title": "Fusion"
+	"quest.2172D68FE5374134.title": "Fusion"
+	"quest.2172D68FE5374134.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.DBFB2AF64F339138.title": "Exorciste — Deux classes"
-	"quest.DBFB2AF64F339138.quest_desc": [
+	"task.01A31F89E7BFDF68.title": "Deux classes"
+	"quest.526E238120D7893F.title": "Deux classes"
+	"quest.526E238120D7893F.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.51CCA742E3571C61.title": "Exorciste — Seul"
-	"quest.51CCA742E3571C61.quest_desc": [
+	"task.5725A2F4F339C1C1.title": "Seul"
+	"quest.16B94A78B16038E6.title": "Seul"
+	"quest.16B94A78B16038E6.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.BD73CAAD61A83BD7.title": "Gardien"
-	"quest.BD73CAAD61A83BD7.quest_desc": [
-		"Tu as choisi : Gardien. Cette ligne ne suit que toi."
-	]
-	"quest.B4AEB8F3D5F90EA1.title": "Gardien — Les bases"
-	"quest.B4AEB8F3D5F90EA1.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.5F8DBD6FE20501BA.title": "Gardien — La voie"
-	"quest.5F8DBD6FE20501BA.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.E1880BC7520ABAB9.title": "Gardien — Au-delà"
-	"quest.E1880BC7520ABAB9.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.1210ED1A3C40A069.title": "Gardien — Protecteur"
-	"quest.1210ED1A3C40A069.quest_desc": [
+	"task.198734C2C17D17BF.title": "Protecteur"
+	"quest.15156CC406359CDC.title": "Protecteur"
+	"quest.15156CC406359CDC.quest_desc": [
 		"+4 cœurs"
 	]
-	"quest.0878D880334DF793.title": "Gardien — Paladin"
-	"quest.0878D880334DF793.quest_desc": [
+	"task.568637DB0F618B32.title": "Paladin"
+	"quest.1D64EA88CB5C77F6.title": "Paladin"
+	"quest.1D64EA88CB5C77F6.quest_desc": [
 		"Bloquer un coup soigne les alliés proches"
 	]
-	"quest.134601D5AD296C0F.title": "Gardien — Templier noir"
-	"quest.134601D5AD296C0F.quest_desc": [
+	"task.74F5751D69B14166.title": "Templier noir"
+	"quest.5BAC513BFB72C31D.title": "Templier noir"
+	"quest.5BAC513BFB72C31D.quest_desc": [
 		"30 % des dégâts bloqués sont renvoyés"
 	]
-	"quest.A19E98DC3273C943.title": "Gardien — Fusion"
-	"quest.A19E98DC3273C943.quest_desc": [
+	"chapter.286A7A6A569CFA88.title": "Lame de l'ombre"
+	"task.4652E9B729D533F3.title": "Lame de l'ombre"
+	"quest.4E3542379240DF96.title": "Lame de l'ombre"
+	"quest.4E3542379240DF96.quest_desc": [
+		"Tu as choisi : Lame de l'ombre. Ce chapitre ne suit que toi."
+	]
+	"task.2DD7E4E9EE8509E7.title": "Les bases"
+	"quest.6B5131ECD882CEEE.title": "Les bases"
+	"quest.6B5131ECD882CEEE.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.61B9F3741B3111B6.title": "La voie"
+	"quest.53E6D008EBE9FDAA.title": "La voie"
+	"quest.53E6D008EBE9FDAA.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.1C2DFE273AADAA35.title": "Forme rare"
+	"quest.55C539CA52B106C1.title": "Forme rare"
+	"quest.55C539CA52B106C1.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.289088E4A6456991.title": "Forme légendaire"
+	"quest.4297A7DA6DB4D0A1.title": "Forme légendaire"
+	"quest.4297A7DA6DB4D0A1.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.6810D61EE232CF0E.title": "Forme mythique"
+	"quest.214F6700FFAE6DB4.title": "Forme mythique"
+	"quest.214F6700FFAE6DB4.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.4181E4CDEC4EEFD4.title": "Fusion"
+	"quest.4BDCAF92F0055539.title": "Fusion"
+	"quest.4BDCAF92F0055539.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.EAECF0B9AAC821F0.title": "Gardien — Deux classes"
-	"quest.EAECF0B9AAC821F0.quest_desc": [
+	"task.3FEC56C3FF607BAD.title": "Deux classes"
+	"quest.116D8268CA106175.title": "Deux classes"
+	"quest.116D8268CA106175.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.D9FC8F818C584424.title": "Gardien — Seul"
-	"quest.D9FC8F818C584424.quest_desc": [
+	"task.7F401C4D364B39DA.title": "Seul"
+	"quest.307AAEACB097B145.title": "Seul"
+	"quest.307AAEACB097B145.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.9AA9669856EC2450.title": "Lame de l'ombre"
-	"quest.9AA9669856EC2450.quest_desc": [
-		"Tu as choisi : Lame de l'ombre. Cette ligne ne suit que toi."
-	]
-	"quest.8C9EB6BD8374A9CF.title": "Lame de l'ombre — Les bases"
-	"quest.8C9EB6BD8374A9CF.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.E27C7BB36A8F75AB.title": "Lame de l'ombre — La voie"
-	"quest.E27C7BB36A8F75AB.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.97D75AAD6F8ABE9B.title": "Lame de l'ombre — Au-delà"
-	"quest.97D75AAD6F8ABE9B.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.499F0579B41EBF2B.title": "Lame de l'ombre — Assassin"
-	"quest.499F0579B41EBF2B.quest_desc": [
+	"task.220B3041D7F879C3.title": "Assassin"
+	"quest.6BD6D24A4523EACF.title": "Assassin"
+	"quest.6BD6D24A4523EACF.quest_desc": [
 		"Coup dans le dos d'un mob qui ne t'a pas vu : dégâts x3"
 	]
-	"quest.AB3ED79235427F0F.title": "Lame de l'ombre — Ninja"
-	"quest.AB3ED79235427F0F.quest_desc": [
+	"task.3BC82CCE7B6A7DFC.title": "Ninja"
+	"quest.6A5A80277A6C8485.title": "Ninja"
+	"quest.6A5A80277A6C8485.quest_desc": [
 		"Double saut et course sur les murs pendant 2 s"
 	]
-	"quest.80D7324FAF6E3131.title": "Lame de l'ombre — Hors-la-loi"
-	"quest.80D7324FAF6E3131.quest_desc": [
+	"task.4C5E31D92BD4DEA5.title": "Hors-la-loi"
+	"quest.031637EBEE68CF40.title": "Hors-la-loi"
+	"quest.031637EBEE68CF40.quest_desc": [
 		"Frapper un mob peut lui voler un objet"
 	]
-	"quest.BCE46493458CD6D5.title": "Lame de l'ombre — Fusion"
-	"quest.BCE46493458CD6D5.quest_desc": [
+	"chapter.01782DFDF1D5AB83.title": "Lancier"
+	"task.4DAF0659608527DE.title": "Lancier"
+	"quest.75BDB9DFE4CC43BA.title": "Lancier"
+	"quest.75BDB9DFE4CC43BA.quest_desc": [
+		"Tu as choisi : Lancier. Ce chapitre ne suit que toi."
+	]
+	"task.51C87FA6ACBF0C1E.title": "Les bases"
+	"quest.5103FD7093786000.title": "Les bases"
+	"quest.5103FD7093786000.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.2746FAF97297DFBC.title": "La voie"
+	"quest.73AE0F9BEB9D64A4.title": "La voie"
+	"quest.73AE0F9BEB9D64A4.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.0B65A73CD2FF281F.title": "Forme rare"
+	"quest.4C986050545A0096.title": "Forme rare"
+	"quest.4C986050545A0096.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.0568F31980F6D781.title": "Forme légendaire"
+	"quest.6B0F5B3321A1AD61.title": "Forme légendaire"
+	"quest.6B0F5B3321A1AD61.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.0D6ED10508AAF0B8.title": "Forme mythique"
+	"quest.3639FE79B2BF1111.title": "Forme mythique"
+	"quest.3639FE79B2BF1111.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.5F96AC001968DE9B.title": "Fusion"
+	"quest.5F40BBC44B8BD7DD.title": "Fusion"
+	"quest.5F40BBC44B8BD7DD.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.2E1E14001A585B89.title": "Lame de l'ombre — Deux classes"
-	"quest.2E1E14001A585B89.quest_desc": [
+	"task.608C4C5DA4555245.title": "Deux classes"
+	"quest.3ADD9134733C7A18.title": "Deux classes"
+	"quest.3ADD9134733C7A18.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E2922AC7E6B612E0.title": "Lame de l'ombre — Seul"
-	"quest.E2922AC7E6B612E0.quest_desc": [
+	"task.29E9BEA398F90392.title": "Seul"
+	"quest.7D92C6923AB44428.title": "Seul"
+	"quest.7D92C6923AB44428.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.0744CE3A025CB6E1.title": "Lancier"
-	"quest.0744CE3A025CB6E1.quest_desc": [
-		"Tu as choisi : Lancier. Cette ligne ne suit que toi."
-	]
-	"quest.E3CF3CC0E1E8C8A9.title": "Lancier — Les bases"
-	"quest.E3CF3CC0E1E8C8A9.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.8C1785229D1E88C5.title": "Lancier — La voie"
-	"quest.8C1785229D1E88C5.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.E7CDD3FDDAD0A0CF.title": "Lancier — Au-delà"
-	"quest.E7CDD3FDDAD0A0CF.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.630DAB4E9FDE300A.title": "Lancier — Dragon"
-	"quest.630DAB4E9FDE300A.quest_desc": [
+	"task.0DD0E9C36563A99B.title": "Dragon"
+	"quest.2E424064507DD4C4.title": "Dragon"
+	"quest.2E424064507DD4C4.quest_desc": [
 		"Le Saut du dragon monte deux fois plus haut"
 	]
-	"quest.5C58034D7044982A.title": "Lancier — Phalange"
-	"quest.5C58034D7044982A.quest_desc": [
+	"task.44895BB14180ABB3.title": "Phalange"
+	"quest.65E6A08A47EF6023.title": "Phalange"
+	"quest.65E6A08A47EF6023.quest_desc": [
 		"Lance et bouclier en même temps, portée conservée"
 	]
-	"quest.6B65D9C2FF6B8CE0.title": "Lancier — Chasseur des mers"
-	"quest.6B65D9C2FF6B8CE0.quest_desc": [
+	"task.3CE6AAD598B1B09C.title": "Chasseur des mers"
+	"quest.2C3BEC9DEA89909F.title": "Chasseur des mers"
+	"quest.2C3BEC9DEA89909F.quest_desc": [
 		"Sous l'eau et sous la pluie : dégâts +25 %, vitesse +30 %"
 	]
-	"quest.CB5FF8D201B74015.title": "Lancier — Fusion"
-	"quest.CB5FF8D201B74015.quest_desc": [
+	"chapter.7D45E7122F47890D.title": "Mage élémentaire"
+	"task.40E7E34DF78A8704.title": "Mage élémentaire"
+	"quest.056AA7FAAB3D048E.title": "Mage élémentaire"
+	"quest.056AA7FAAB3D048E.quest_desc": [
+		"Tu as choisi : Mage élémentaire. Ce chapitre ne suit que toi."
+	]
+	"task.141437F71F74102F.title": "Les bases"
+	"quest.52D49AE057894881.title": "Les bases"
+	"quest.52D49AE057894881.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.3EEB1C9CD3C0CBC9.title": "La voie"
+	"quest.39864F769F66E7C4.title": "La voie"
+	"quest.39864F769F66E7C4.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.37819AE05AF65688.title": "Forme rare"
+	"quest.5AF25D6E520374FC.title": "Forme rare"
+	"quest.5AF25D6E520374FC.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.1216CCFA02B2B57F.title": "Forme légendaire"
+	"quest.30A61290D3666317.title": "Forme légendaire"
+	"quest.30A61290D3666317.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.7B5E9A59E3F0CA0B.title": "Forme mythique"
+	"quest.050A953236280194.title": "Forme mythique"
+	"quest.050A953236280194.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.6C13DA80E2947416.title": "Fusion"
+	"quest.10A669BD7F482A83.title": "Fusion"
+	"quest.10A669BD7F482A83.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.D6D13517BEC74D1B.title": "Lancier — Deux classes"
-	"quest.D6D13517BEC74D1B.quest_desc": [
+	"task.41503F09CD591E94.title": "Deux classes"
+	"quest.535E6316A95FF9D4.title": "Deux classes"
+	"quest.535E6316A95FF9D4.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.0B0E0BCBA274BA96.title": "Lancier — Seul"
-	"quest.0B0E0BCBA274BA96.quest_desc": [
+	"task.0994E7EDBF339EBF.title": "Seul"
+	"quest.06562B7C17017465.title": "Seul"
+	"quest.06562B7C17017465.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.6BE5037AEB7DEB73.title": "Mage élémentaire"
-	"quest.6BE5037AEB7DEB73.quest_desc": [
-		"Tu as choisi : Mage élémentaire. Cette ligne ne suit que toi."
-	]
-	"quest.FCE2B618EB3E406C.title": "Mage élémentaire — Les bases"
-	"quest.FCE2B618EB3E406C.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.154FE911442F3FB2.title": "Mage élémentaire — La voie"
-	"quest.154FE911442F3FB2.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.FC9F7811BF9F828A.title": "Mage élémentaire — Au-delà"
-	"quest.FC9F7811BF9F828A.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.0CCF25058FB32634.title": "Mage élémentaire — Pyromancien"
-	"quest.0CCF25058FB32634.quest_desc": [
+	"task.6DA23ED94A46873A.title": "Pyromancien"
+	"quest.6FDA719972C540AB.title": "Pyromancien"
+	"quest.6FDA719972C540AB.quest_desc": [
 		"Les mobs en feu explosent à leur mort"
 	]
-	"quest.3EF53880E542F190.title": "Mage élémentaire — Cryomancien"
-	"quest.3EF53880E542F190.quest_desc": [
+	"task.5AD30E2B37F5FCF5.title": "Cryomancien"
+	"quest.46D202C1A1B06234.title": "Cryomancien"
+	"quest.46D202C1A1B06234.quest_desc": [
 		"Les mobs gelés prennent double dégâts"
 	]
-	"quest.07DFB2B11C509C49.title": "Mage élémentaire — Tempestaire"
-	"quest.07DFB2B11C509C49.quest_desc": [
+	"task.40466BBEDCD15515.title": "Tempestaire"
+	"quest.775F44928E0730DB.title": "Tempestaire"
+	"quest.775F44928E0730DB.quest_desc": [
 		"La foudre rebondit sur 3 mobs"
 	]
-	"quest.87441F8771E78FBB.title": "Mage élémentaire — Hydromancien"
-	"quest.87441F8771E78FBB.quest_desc": [
+	"task.3E3C1FA6359CD231.title": "Hydromancien"
+	"quest.7C41BF156FFBBD06.title": "Hydromancien"
+	"quest.7C41BF156FFBBD06.quest_desc": [
 		"Les sorts Aqua mouillent les mobs : +20 % de dégâts de foudre et de glace"
 	]
-	"quest.A7371886EB3AC5D9.title": "Mage élémentaire — Géomancien"
-	"quest.A7371886EB3AC5D9.quest_desc": [
+	"task.2806A4A68FC9DC02.title": "Géomancien"
+	"quest.550E8BF122B35A83.title": "Géomancien"
+	"quest.550E8BF122B35A83.quest_desc": [
 		"Les sorts de terre donnent +4 armure pendant 10 s"
 	]
-	"quest.381E6CED3CA02EF1.title": "Mage élémentaire — Fusion"
-	"quest.381E6CED3CA02EF1.quest_desc": [
+	"chapter.36CC4409FB36639D.title": "Marionnettiste"
+	"task.5BFCD741CC6305E0.title": "Marionnettiste"
+	"quest.7EE70D2432AD2B69.title": "Marionnettiste"
+	"quest.7EE70D2432AD2B69.quest_desc": [
+		"Tu as choisi : Marionnettiste. Ce chapitre ne suit que toi."
+	]
+	"task.4CB4061CEC0A3D54.title": "Les bases"
+	"quest.2BD76CAB04021C8A.title": "Les bases"
+	"quest.2BD76CAB04021C8A.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.5C7F0E38FD544EB5.title": "La voie"
+	"quest.6A36F0909B45A2FA.title": "La voie"
+	"quest.6A36F0909B45A2FA.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.6EF8D053EA1EBB79.title": "Forme rare"
+	"quest.2AC51A170FAC6784.title": "Forme rare"
+	"quest.2AC51A170FAC6784.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.649AB5226B3E5F7F.title": "Forme légendaire"
+	"quest.6907E4BB0CD6F649.title": "Forme légendaire"
+	"quest.6907E4BB0CD6F649.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.0A9DE03BE8FB1DEF.title": "Forme mythique"
+	"quest.7ADFF32B5DD652B9.title": "Forme mythique"
+	"quest.7ADFF32B5DD652B9.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.65CF1B10E169AEEA.title": "Fusion"
+	"quest.746F2DE79C0C5A8D.title": "Fusion"
+	"quest.746F2DE79C0C5A8D.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.2B76779DCA5AF0F4.title": "Mage élémentaire — Deux classes"
-	"quest.2B76779DCA5AF0F4.quest_desc": [
+	"task.2264A9D97EB5DE3C.title": "Deux classes"
+	"quest.700EF2EFCA653B15.title": "Deux classes"
+	"quest.700EF2EFCA653B15.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E136864B21C05404.title": "Mage élémentaire — Seul"
-	"quest.E136864B21C05404.quest_desc": [
+	"task.25368916CA6F2E80.title": "Seul"
+	"quest.4EBE0AF3DD6397E5.title": "Seul"
+	"quest.4EBE0AF3DD6397E5.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.53CBD713F28F2FC0.title": "Marionnettiste"
-	"quest.53CBD713F28F2FC0.quest_desc": [
-		"Tu as choisi : Marionnettiste. Cette ligne ne suit que toi."
-	]
-	"quest.77280F36BD7B4694.title": "Marionnettiste — Les bases"
-	"quest.77280F36BD7B4694.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.AE9A5547F6848ADA.title": "Marionnettiste — La voie"
-	"quest.AE9A5547F6848ADA.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.B92536A0A32978E2.title": "Marionnettiste — Au-delà"
-	"quest.B92536A0A32978E2.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.A53EC61E46797CE1.title": "Marionnettiste — Maître des golems"
-	"quest.A53EC61E46797CE1.quest_desc": [
+	"task.1D7C382A7DFD1437.title": "Maître des golems"
+	"quest.0AC808C3F27802CA.title": "Maître des golems"
+	"quest.0AC808C3F27802CA.quest_desc": [
 		"Les marionnettes deviennent des golems de fer"
 	]
-	"quest.4009C2AE11DFB89E.title": "Marionnettiste — Ventriloque"
-	"quest.4009C2AE11DFB89E.quest_desc": [
+	"task.4E040E4674A53E73.title": "Ventriloque"
+	"quest.7FF43E43540D0836.title": "Ventriloque"
+	"quest.7FF43E43540D0836.quest_desc": [
 		"Les marionnettes provoquent les mobs"
 	]
-	"quest.059A88D56EA1D0AB.title": "Marionnettiste — Chirurgien des âmes"
-	"quest.059A88D56EA1D0AB.quest_desc": [
+	"task.58580538C2F40D5B.title": "Chirurgien des âmes"
+	"quest.2CEFC1833B2C97B6.title": "Chirurgien des âmes"
+	"quest.2CEFC1833B2C97B6.quest_desc": [
 		"Les mobs vaincus peuvent devenir des marionnettes"
 	]
-	"quest.8138E77569520B3C.title": "Marionnettiste — Fusion"
-	"quest.8138E77569520B3C.quest_desc": [
+	"chapter.6D85C24B42EAF5E6.title": "Moine"
+	"task.7F9513748ECA1113.title": "Moine"
+	"quest.528320C6613DB502.title": "Moine"
+	"quest.528320C6613DB502.quest_desc": [
+		"Tu as choisi : Moine. Ce chapitre ne suit que toi."
+	]
+	"task.14D8B48D6E08AAC9.title": "Les bases"
+	"quest.7BEA15CB8B9A5099.title": "Les bases"
+	"quest.7BEA15CB8B9A5099.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.67E5E96A3B53A28D.title": "La voie"
+	"quest.1BF3D9B3D6293ED0.title": "La voie"
+	"quest.1BF3D9B3D6293ED0.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.0DF3A89066426266.title": "Forme rare"
+	"quest.37712725541F60CA.title": "Forme rare"
+	"quest.37712725541F60CA.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.5CABBEA7D7C9F32D.title": "Forme légendaire"
+	"quest.5C223FDDBF731355.title": "Forme légendaire"
+	"quest.5C223FDDBF731355.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.16B2E8CE7F793E5E.title": "Forme mythique"
+	"quest.7BD965299ED98D84.title": "Forme mythique"
+	"quest.7BD965299ED98D84.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.469AC1A013A978F3.title": "Fusion"
+	"quest.137058DA9009BC5F.title": "Fusion"
+	"quest.137058DA9009BC5F.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.2D9136D3F0A92F8F.title": "Marionnettiste — Deux classes"
-	"quest.2D9136D3F0A92F8F.quest_desc": [
+	"task.087BA9BB0224B078.title": "Deux classes"
+	"quest.70B7C218F0021860.title": "Deux classes"
+	"quest.70B7C218F0021860.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E5DFF9DA33C0C157.title": "Marionnettiste — Seul"
-	"quest.E5DFF9DA33C0C157.quest_desc": [
+	"task.6457981A965F05BA.title": "Seul"
+	"quest.7866822D372B1A02.title": "Seul"
+	"quest.7866822D372B1A02.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.2F5768E6B8E38864.title": "Moine"
-	"quest.2F5768E6B8E38864.quest_desc": [
-		"Tu as choisi : Moine. Cette ligne ne suit que toi."
-	]
-	"quest.25BE0131D25911C4.title": "Moine — Les bases"
-	"quest.25BE0131D25911C4.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.25238B9B0E502EA6.title": "Moine — La voie"
-	"quest.25238B9B0E502EA6.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.438CE5299789082E.title": "Moine — Au-delà"
-	"quest.438CE5299789082E.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.07FDF5FB7B788627.title": "Moine — Maître brasseur"
-	"quest.07FDF5FB7B788627.quest_desc": [
+	"task.1AE9F9028C1CC03D.title": "Maître brasseur"
+	"quest.44684C1E992E5733.title": "Maître brasseur"
+	"quest.44684C1E992E5733.quest_desc": [
 		"Boire une potion ou du lait : -30 % de dégâts reçus pendant 10 s"
 	]
-	"quest.AC6148C0B5011702.title": "Moine — Tisse-brume"
-	"quest.AC6148C0B5011702.quest_desc": [
+	"task.0ABB2C236ACEBEB5.title": "Tisse-brume"
+	"quest.08BA7CD387DECC3E.title": "Tisse-brume"
+	"quest.08BA7CD387DECC3E.quest_desc": [
 		"Les coups de poing soignent l'allié le plus blessé"
 	]
-	"quest.7EE228AB37340690.title": "Moine — Marche-vent"
-	"quest.7EE228AB37340690.quest_desc": [
+	"task.77C729F57B1912CC.title": "Marche-vent"
+	"quest.14404CF0DA82F352.title": "Marche-vent"
+	"quest.14404CF0DA82F352.quest_desc": [
 		"Chaque combo de 5 coups libère une tornade"
 	]
-	"quest.91184ECAF9C72984.title": "Moine — Fusion"
-	"quest.91184ECAF9C72984.quest_desc": [
+	"chapter.47F27B307B4BE494.title": "Nécromancien"
+	"task.58DD29C7FCDCBCDD.title": "Nécromancien"
+	"quest.40B4CF8227D41327.title": "Nécromancien"
+	"quest.40B4CF8227D41327.quest_desc": [
+		"Tu as choisi : Nécromancien. Ce chapitre ne suit que toi."
+	]
+	"task.4DA0AF5E1F592531.title": "Les bases"
+	"quest.4B57BD198F7627EB.title": "Les bases"
+	"quest.4B57BD198F7627EB.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.052C0C6719BCF7FA.title": "La voie"
+	"quest.44C95A89E754D949.title": "La voie"
+	"quest.44C95A89E754D949.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.08E2E02F65EC236F.title": "Forme rare"
+	"quest.46FDFAF3EA2D5E7B.title": "Forme rare"
+	"quest.46FDFAF3EA2D5E7B.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.76049AB50672D76A.title": "Forme légendaire"
+	"quest.6991391257CC5449.title": "Forme légendaire"
+	"quest.6991391257CC5449.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.7E6FB19504545C89.title": "Forme mythique"
+	"quest.457DBDB55CAF7C3D.title": "Forme mythique"
+	"quest.457DBDB55CAF7C3D.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.5649CDC5D8E67B72.title": "Fusion"
+	"quest.6451D8CBAACC84D3.title": "Fusion"
+	"quest.6451D8CBAACC84D3.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.C6D1D1BBC1BE097F.title": "Moine — Deux classes"
-	"quest.C6D1D1BBC1BE097F.quest_desc": [
+	"task.4B2FCF31808746ED.title": "Deux classes"
+	"quest.3D514CA041C1D485.title": "Deux classes"
+	"quest.3D514CA041C1D485.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.EFDEC7B3F8AA45F6.title": "Moine — Seul"
-	"quest.EFDEC7B3F8AA45F6.quest_desc": [
+	"task.413DB3B9F1BD5D94.title": "Seul"
+	"quest.64A18ED8A54E99DC.title": "Seul"
+	"quest.64A18ED8A54E99DC.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.4F6DD2EFC6BE639F.title": "Nécromancien"
-	"quest.4F6DD2EFC6BE639F.quest_desc": [
-		"Tu as choisi : Nécromancien. Cette ligne ne suit que toi."
-	]
-	"quest.ABD41396D97882B7.title": "Nécromancien — Les bases"
-	"quest.ABD41396D97882B7.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.9A162202F2B5C125.title": "Nécromancien — La voie"
-	"quest.9A162202F2B5C125.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.9C7B0FDDB159F960.title": "Nécromancien — Au-delà"
-	"quest.9C7B0FDDB159F960.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.CFB44030EE9D8316.title": "Nécromancien — Liche"
-	"quest.CFB44030EE9D8316.quest_desc": [
+	"task.16750ED69A911945.title": "Liche"
+	"quest.406C8F122EE20562.title": "Liche"
+	"quest.406C8F122EE20562.quest_desc": [
 		"Puissance des sorts de Sang +25 %"
 	]
-	"quest.2E9EE7E29D17BAEF.title": "Nécromancien — Seigneur des os"
-	"quest.2E9EE7E29D17BAEF.quest_desc": [
+	"task.0F61721753DBFEDC.title": "Seigneur des os"
+	"quest.54E77DA990F11B2A.title": "Seigneur des os"
+	"quest.54E77DA990F11B2A.quest_desc": [
 		"+2 invocations"
 	]
-	"quest.AC417735296F2EFD.title": "Nécromancien — Faucheur"
-	"quest.AC417735296F2EFD.quest_desc": [
+	"task.23450F3487E91747.title": "Faucheur"
+	"quest.713DA8920302A9B5.title": "Faucheur"
+	"quest.713DA8920302A9B5.quest_desc": [
 		"Chaque mob tué laisse une âme qui rend de la vie"
 	]
-	"quest.9492CB89DB481E93.title": "Nécromancien — Fusion"
-	"quest.9492CB89DB481E93.quest_desc": [
+	"chapter.1A1F216B393015DB.title": "Occultiste"
+	"task.6914F8CF700C7A54.title": "Occultiste"
+	"quest.0FEDA7FE30572265.title": "Occultiste"
+	"quest.0FEDA7FE30572265.quest_desc": [
+		"Tu as choisi : Occultiste. Ce chapitre ne suit que toi."
+	]
+	"task.4F99E066F58DE35E.title": "Les bases"
+	"quest.29505B03809EE1E4.title": "Les bases"
+	"quest.29505B03809EE1E4.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.25F98DD9EDB11298.title": "La voie"
+	"quest.622A0E7BBE8FF276.title": "La voie"
+	"quest.622A0E7BBE8FF276.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.1AEE880683669E39.title": "Forme rare"
+	"quest.0D7EF1A096FF6490.title": "Forme rare"
+	"quest.0D7EF1A096FF6490.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.03C43447463A66EC.title": "Forme légendaire"
+	"quest.7A65EFE56E5A522E.title": "Forme légendaire"
+	"quest.7A65EFE56E5A522E.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.01FA24B472FC32BF.title": "Forme mythique"
+	"quest.71005C8904C437CD.title": "Forme mythique"
+	"quest.71005C8904C437CD.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.2C04E45B04D9BB69.title": "Fusion"
+	"quest.1DB6E1E4C2FA9102.title": "Fusion"
+	"quest.1DB6E1E4C2FA9102.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.E96345F6F2BD91A3.title": "Nécromancien — Deux classes"
-	"quest.E96345F6F2BD91A3.quest_desc": [
+	"task.14A1890F717923AC.title": "Deux classes"
+	"quest.474CB73E2EE4F4A5.title": "Deux classes"
+	"quest.474CB73E2EE4F4A5.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.A0917AB21904DB9B.title": "Nécromancien — Seul"
-	"quest.A0917AB21904DB9B.quest_desc": [
+	"task.5EB4D7E8138F35AC.title": "Seul"
+	"quest.315FD4202FDD6B38.title": "Seul"
+	"quest.315FD4202FDD6B38.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.9F068CAD1B946691.title": "Occultiste"
-	"quest.9F068CAD1B946691.quest_desc": [
-		"Tu as choisi : Occultiste. Cette ligne ne suit que toi."
-	]
-	"quest.3EC4CF3B03F5AD22.title": "Occultiste — Les bases"
-	"quest.3EC4CF3B03F5AD22.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.D3E9B98C052A2289.title": "Occultiste — La voie"
-	"quest.D3E9B98C052A2289.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.1EF92E570C751902.title": "Occultiste — Au-delà"
-	"quest.1EF92E570C751902.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.49CC94F6F3F8E70C.title": "Occultiste — Démoniste"
-	"quest.49CC94F6F3F8E70C.quest_desc": [
+	"task.25E81BEBFCC49409.title": "Démoniste"
+	"quest.0D110DFF7DF01ED5.title": "Démoniste"
+	"quest.0D110DFF7DF01ED5.quest_desc": [
 		"Invoque un démon du Nether, un blaze ou un ghast miniature"
 	]
-	"quest.F9E4FB7B96C64934.title": "Occultiste — Affliction"
-	"quest.F9E4FB7B96C64934.quest_desc": [
+	"task.36CAEF5C1E623819.title": "Affliction"
+	"quest.7EC5F88418BA6CF4.title": "Affliction"
+	"quest.7EC5F88418BA6CF4.quest_desc": [
 		"Trois malédictions à la fois sur le même mob"
 	]
-	"quest.64CAF57D9DA7C67D.title": "Occultiste — Voyageur du Vide"
-	"quest.64CAF57D9DA7C67D.quest_desc": [
+	"task.44636E573277CD41.title": "Voyageur du Vide"
+	"quest.38279F6351AB95AC.title": "Voyageur du Vide"
+	"quest.38279F6351AB95AC.quest_desc": [
 		"Téléportation courte sans recharge, mais coûteuse en mana"
 	]
-	"quest.7291E56ABE496033.title": "Occultiste — Fusion"
-	"quest.7291E56ABE496033.quest_desc": [
+	"chapter.3F6F4D33FFC3AFE2.title": "Pactisant"
+	"task.7D34A2CD742D880B.title": "Pactisant"
+	"quest.047D8C3828BA0F01.title": "Pactisant"
+	"quest.047D8C3828BA0F01.quest_desc": [
+		"Tu as choisi : Pactisant. Ce chapitre ne suit que toi."
+	]
+	"task.4756D5F8E1F37774.title": "Les bases"
+	"quest.05F38FD6369871D2.title": "Les bases"
+	"quest.05F38FD6369871D2.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.65CA61201F34FD9C.title": "La voie"
+	"quest.2316C4356C97F707.title": "La voie"
+	"quest.2316C4356C97F707.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.121DD25B52610783.title": "Forme rare"
+	"quest.3599F574BAF55B8D.title": "Forme rare"
+	"quest.3599F574BAF55B8D.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.6799793835D49DF4.title": "Forme légendaire"
+	"quest.3BA00798D2C4D61A.title": "Forme légendaire"
+	"quest.3BA00798D2C4D61A.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.39DEE5D769408E30.title": "Forme mythique"
+	"quest.63B9E5314644348F.title": "Forme mythique"
+	"quest.63B9E5314644348F.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.6EDAD9A3AABE3846.title": "Fusion"
+	"quest.58C061CA4125F7E5.title": "Fusion"
+	"quest.58C061CA4125F7E5.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.9D212469B02A7BE5.title": "Occultiste — Deux classes"
-	"quest.9D212469B02A7BE5.quest_desc": [
+	"task.0E7575C676963716.title": "Deux classes"
+	"quest.1C05A0586EE9FFCA.title": "Deux classes"
+	"quest.1C05A0586EE9FFCA.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.35A329DB341A93EC.title": "Occultiste — Seul"
-	"quest.35A329DB341A93EC.quest_desc": [
+	"task.20E89BBBD43E4FF3.title": "Seul"
+	"quest.0791FF9D529D05FB.title": "Seul"
+	"quest.0791FF9D529D05FB.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.6368E4EC00C5AB95.title": "Pactisant"
-	"quest.6368E4EC00C5AB95.quest_desc": [
-		"Tu as choisi : Pactisant. Cette ligne ne suit que toi."
-	]
-	"quest.4ACA863914DDB1BD.title": "Pactisant — Les bases"
-	"quest.4ACA863914DDB1BD.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.F535E74D5FECC2C7.title": "Pactisant — La voie"
-	"quest.F535E74D5FECC2C7.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.6B1DEBDC19688833.title": "Pactisant — Au-delà"
-	"quest.6B1DEBDC19688833.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.835D311DA0C52EC4.title": "Pactisant — Pacte de la lame"
-	"quest.835D311DA0C52EC4.quest_desc": [
+	"task.5402763E65ED40DD.title": "Pacte de la lame"
+	"quest.3AB765D07188955A.title": "Pacte de la lame"
+	"quest.3AB765D07188955A.quest_desc": [
 		"Une arme invoquée qui grandit avec tes niveaux"
 	]
-	"quest.DCFEFE3E9EEC5672.title": "Pactisant — Pacte du tome"
-	"quest.DCFEFE3E9EEC5672.quest_desc": [
+	"task.6CEA4C9B2F587436.title": "Pacte du tome"
+	"quest.735435939B28B447.title": "Pacte du tome"
+	"quest.735435939B28B447.quest_desc": [
 		"Un sort de chaque école"
 	]
-	"quest.29D56BE02958B440.title": "Pactisant — Pacte de la chaîne"
-	"quest.29D56BE02958B440.quest_desc": [
+	"task.412CB5A5D143C834.title": "Pacte de la chaîne"
+	"quest.3F55AE4C4F0E96A5.title": "Pacte de la chaîne"
+	"quest.3F55AE4C4F0E96A5.quest_desc": [
 		"Un familier qui évolue comme un compagnon de Tensura"
 	]
-	"quest.427051C239B71BE3.title": "Pactisant — Fusion"
-	"quest.427051C239B71BE3.quest_desc": [
+	"chapter.1E5E878B779182E2.title": "Prêtre"
+	"task.34BDF7146C35083F.title": "Prêtre"
+	"quest.202E93834ACBC77B.title": "Prêtre"
+	"quest.202E93834ACBC77B.quest_desc": [
+		"Tu as choisi : Prêtre. Ce chapitre ne suit que toi."
+	]
+	"task.0EA4407B934D26E2.title": "Les bases"
+	"quest.0DF5EAFE49D3ED41.title": "Les bases"
+	"quest.0DF5EAFE49D3ED41.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.3982FE6B18E1EB8D.title": "La voie"
+	"quest.71B0A2AF3444BF83.title": "La voie"
+	"quest.71B0A2AF3444BF83.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.20349AF6F4B76342.title": "Forme rare"
+	"quest.76FC3E1E37FB3BBC.title": "Forme rare"
+	"quest.76FC3E1E37FB3BBC.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.1A063C91983CB49D.title": "Forme légendaire"
+	"quest.2EA4EF4E06F3A5B4.title": "Forme légendaire"
+	"quest.2EA4EF4E06F3A5B4.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.0D6EF3704E6EBFFC.title": "Forme mythique"
+	"quest.1B2C3074484F5FF2.title": "Forme mythique"
+	"quest.1B2C3074484F5FF2.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.7F2F34CCB01256FF.title": "Fusion"
+	"quest.7F9BFE7792396B13.title": "Fusion"
+	"quest.7F9BFE7792396B13.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.FA523DE538EADD79.title": "Pactisant — Deux classes"
-	"quest.FA523DE538EADD79.quest_desc": [
+	"task.5C6C3B33BDB4A27F.title": "Deux classes"
+	"quest.0AB7004F4B14F17A.title": "Deux classes"
+	"quest.0AB7004F4B14F17A.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.7B606CA1A9902E48.title": "Pactisant — Seul"
-	"quest.7B606CA1A9902E48.quest_desc": [
+	"task.70B9EAAC50427130.title": "Seul"
+	"quest.710FB20B984E2280.title": "Seul"
+	"quest.710FB20B984E2280.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.356FADC750AF41EA.title": "Prêtre"
-	"quest.356FADC750AF41EA.quest_desc": [
-		"Tu as choisi : Prêtre. Cette ligne ne suit que toi."
-	]
-	"quest.8127FAF12DC91176.title": "Prêtre — Les bases"
-	"quest.8127FAF12DC91176.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.3A62B6126E90B38C.title": "Prêtre — La voie"
-	"quest.3A62B6126E90B38C.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.6669F33FDA1174A0.title": "Prêtre — Au-delà"
-	"quest.6669F33FDA1174A0.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.3A3FC74368B3A117.title": "Prêtre — Sacré"
-	"quest.3A3FC74368B3A117.quest_desc": [
+	"task.4DAE0A0EC56CAEF1.title": "Sacré"
+	"quest.2F40B0D1D25E20A1.title": "Sacré"
+	"quest.2F40B0D1D25E20A1.quest_desc": [
 		"Les soins en trop deviennent de l'absorption"
 	]
-	"quest.E4E037995001BFB6.title": "Prêtre — Discipline"
-	"quest.E4E037995001BFB6.quest_desc": [
+	"task.1A8881F43F7B6575.title": "Discipline"
+	"quest.6ADFAA1CA68FA15A.title": "Discipline"
+	"quest.6ADFAA1CA68FA15A.quest_desc": [
 		"Pose des boucliers sur les alliés au lieu de les soigner"
 	]
-	"quest.BCDBCC63FE86C65A.title": "Prêtre — Ombre"
-	"quest.BCDBCC63FE86C65A.quest_desc": [
+	"task.1221CBCBFBB1F468.title": "Ombre"
+	"quest.7A7BC1B1C610F549.title": "Ombre"
+	"quest.7A7BC1B1C610F549.quest_desc": [
 		"Sorts Eldritch débloqués, ses dégâts le soignent"
 	]
-	"quest.5CE05D9C1AE90E35.title": "Prêtre — Fusion"
-	"quest.5CE05D9C1AE90E35.quest_desc": [
+	"chapter.3D9BD89F03CC5515.title": "Ritualiste"
+	"task.48E9A7CB213987D0.title": "Ritualiste"
+	"quest.43DFC98D1047D046.title": "Ritualiste"
+	"quest.43DFC98D1047D046.quest_desc": [
+		"Tu as choisi : Ritualiste. Ce chapitre ne suit que toi."
+	]
+	"task.0FA62D5BB17190A7.title": "Les bases"
+	"quest.6D9826C5C4E77D73.title": "Les bases"
+	"quest.6D9826C5C4E77D73.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.3916CC465E173164.title": "La voie"
+	"quest.449000B8561A113B.title": "La voie"
+	"quest.449000B8561A113B.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.601E3A9BDC0430B6.title": "Forme rare"
+	"quest.2368E609C5A760AC.title": "Forme rare"
+	"quest.2368E609C5A760AC.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.63CEAF6774CF96BC.title": "Forme légendaire"
+	"quest.5C9590E442FBC55E.title": "Forme légendaire"
+	"quest.5C9590E442FBC55E.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.0F4F494C6C43D450.title": "Forme mythique"
+	"quest.15631C3B19022A25.title": "Forme mythique"
+	"quest.15631C3B19022A25.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.2B9E7208AB8712D4.title": "Fusion"
+	"quest.74C6B3BB1A3B79A1.title": "Fusion"
+	"quest.74C6B3BB1A3B79A1.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.0FF7C95053652D29.title": "Prêtre — Deux classes"
-	"quest.0FF7C95053652D29.quest_desc": [
+	"task.51464FB9B80ECC58.title": "Deux classes"
+	"quest.672C50C2331CB768.title": "Deux classes"
+	"quest.672C50C2331CB768.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.027BEC646E091FE9.title": "Prêtre — Seul"
-	"quest.027BEC646E091FE9.quest_desc": [
+	"task.79FACE9558986078.title": "Seul"
+	"quest.4EACD56BF5EFFFAD.title": "Seul"
+	"quest.4EACD56BF5EFFFAD.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.DBA22F7BCD139BA9.title": "Ritualiste"
-	"quest.DBA22F7BCD139BA9.quest_desc": [
-		"Tu as choisi : Ritualiste. Cette ligne ne suit que toi."
-	]
-	"quest.D35983DD26A2A0A9.title": "Ritualiste — Les bases"
-	"quest.D35983DD26A2A0A9.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.211F1FDD7FB74FA5.title": "Ritualiste — La voie"
-	"quest.211F1FDD7FB74FA5.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.299A63024F2E0C0B.title": "Ritualiste — Au-delà"
-	"quest.299A63024F2E0C0B.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.E2B2039C8FAE01B1.title": "Ritualiste — Loup-garou"
-	"quest.E2B2039C8FAE01B1.quest_desc": [
+	"task.770EA70FB588C9C3.title": "Loup-garou"
+	"quest.09600BFC98EE90A0.title": "Loup-garou"
+	"quest.09600BFC98EE90A0.quest_desc": [
 		"La forme bestiale devient un loup-garou, +6 cœurs"
 	]
-	"quest.7D94574385C269E9.title": "Ritualiste — Maître des totems"
-	"quest.7D94574385C269E9.quest_desc": [
+	"task.19C87E6315331997.title": "Maître des totems"
+	"quest.7642A8EB996BC908.title": "Maître des totems"
+	"quest.7642A8EB996BC908.quest_desc": [
 		"Trois totems en même temps"
 	]
-	"quest.65CEEF468852B7B4.title": "Ritualiste — Vampire"
-	"quest.65CEEF468852B7B4.quest_desc": [
+	"task.35EF07803F406CDF.title": "Vampire"
+	"quest.0A311C79BC47A60A.title": "Vampire"
+	"quest.0A311C79BC47A60A.quest_desc": [
 		"Vol de vie +10 %, plus faible au soleil"
 	]
-	"quest.08B0C675B69C6A42.title": "Ritualiste — Fusion"
-	"quest.08B0C675B69C6A42.quest_desc": [
+	"chapter.046852828EF8AF00.title": "Tueur de titans"
+	"task.5077BFE01FDB6C8C.title": "Tueur de titans"
+	"quest.6D433A096446E157.title": "Tueur de titans"
+	"quest.6D433A096446E157.quest_desc": [
+		"Tu as choisi : Tueur de titans. Ce chapitre ne suit que toi."
+	]
+	"task.3F5C3002105A296D.title": "Les bases"
+	"quest.0220E8FD74D395ED.title": "Les bases"
+	"quest.0220E8FD74D395ED.quest_desc": [
+		"Atteins le niveau 10."
+	]
+	"task.525A2ED711954F6A.title": "La voie"
+	"quest.20FB1E1B73DB40E9.title": "La voie"
+	"quest.20FB1E1B73DB40E9.quest_desc": [
+		"Atteins le niveau 30, puis choisis : deux classes, une fusion, ou seul."
+	]
+	"task.51F861F5C1CBBA54.title": "Forme rare"
+	"quest.1D63422FCF68713C.title": "Forme rare"
+	"quest.1D63422FCF68713C.quest_desc": [
+		"Atteins le niveau 60 : ta forme se tire au sort."
+	]
+	"task.657DB2CA79EF3D12.title": "Forme légendaire"
+	"quest.1F4FFBB65F387127.title": "Forme légendaire"
+	"quest.1F4FFBB65F387127.quest_desc": [
+		"Atteins le niveau 90."
+	]
+	"task.0124FA15006BC535.title": "Forme mythique"
+	"quest.4662FCFD86F2113A.title": "Forme mythique"
+	"quest.4662FCFD86F2113A.quest_desc": [
+		"Atteins le niveau 120."
+	]
+	"task.06E16B9A723D9FF2.title": "Fusion"
+	"quest.613E6462D14BA069.title": "Fusion"
+	"quest.613E6462D14BA069.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.51D42CDF794D2B4E.title": "Ritualiste — Deux classes"
-	"quest.51D42CDF794D2B4E.quest_desc": [
+	"task.181F1232637AC852.title": "Deux classes"
+	"quest.5BF665D433EC3371.title": "Deux classes"
+	"quest.5BF665D433EC3371.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.5D0DEBBF88820213.title": "Ritualiste — Seul"
-	"quest.5D0DEBBF88820213.quest_desc": [
+	"task.58FA02C9E9B3A547.title": "Seul"
+	"quest.7AFA6B39574FEF1D.title": "Seul"
+	"quest.7AFA6B39574FEF1D.quest_desc": [
 		"Ta voie au niveau 30."
 	]
-	"quest.C499BF7581309563.title": "Tueur de titans"
-	"quest.C499BF7581309563.quest_desc": [
-		"Tu as choisi : Tueur de titans. Cette ligne ne suit que toi."
-	]
-	"quest.BBBB26A5475A4BDF.title": "Tueur de titans — Les bases"
-	"quest.BBBB26A5475A4BDF.quest_desc": [
-		"Niveau 10. Ta classe commence à avoir une forme."
-	]
-	"quest.CBBB7555A98579F3.title": "Tueur de titans — La voie"
-	"quest.CBBB7555A98579F3.quest_desc": [
-		"Niveau 30 : garder deux classes, fusionner, ou rester seul."
-	]
-	"quest.3ABDE8D9A0755FE0.title": "Tueur de titans — Au-delà"
-	"quest.3ABDE8D9A0755FE0.quest_desc": [
-		"Premier prestige."
-	]
-	"quest.EDC1D268BD48B827.title": "Tueur de titans — Chasseur de dragons"
-	"quest.EDC1D268BD48B827.quest_desc": [
+	"task.3B1FD12915CAC864.title": "Chasseur de dragons"
+	"quest.5B049D6C76AAFDC2.title": "Chasseur de dragons"
+	"quest.5B049D6C76AAFDC2.quest_desc": [
 		"+30 % de dégâts contre les créatures volantes"
 	]
-	"quest.E2D1CF4F0D9F7BE9.title": "Tueur de titans — Briseur de colosses"
-	"quest.E2D1CF4F0D9F7BE9.quest_desc": [
+	"task.52E4087AE3866DEE.title": "Briseur de colosses"
+	"quest.197A3CECAE1D3841.title": "Briseur de colosses"
+	"quest.197A3CECAE1D3841.quest_desc": [
 		"Grimper sur les boss géants pour frapper leur point faible"
 	]
-	"quest.C6273A81708C0F6F.title": "Tueur de titans — Mercenaire"
-	"quest.C6273A81708C0F6F.quest_desc": [
+	"task.31F040D81433A21F.title": "Mercenaire"
+	"quest.4919297C966731D6.title": "Mercenaire"
+	"quest.4919297C966731D6.quest_desc": [
 		"Les boss donnent 50 % de butin en plus"
 	]
-	"quest.99084661C02BE301.title": "Tueur de titans — Fusion"
-	"quest.99084661C02BE301.quest_desc": [
-		"Ta voie au niveau 30."
+	"chapter_group.1F85617E076BCC4A.title": "Ton origine"
+	"chapter.4E4BFF1A14227DA4.title": "Ange"
+	"task.73C9E0ED5EE5BDFD.title": "Ange"
+	"quest.3C3D020A536C041D.title": "Ange"
+	"quest.3C3D020A536C041D.quest_desc": [
+		"Ton origine : Ange. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.9149E36F1988524F.title": "Tueur de titans — Deux classes"
-	"quest.9149E36F1988524F.quest_desc": [
-		"Ta voie au niveau 30."
-	]
-	"quest.E91391CA668151EC.title": "Tueur de titans — Seul"
-	"quest.E91391CA668151EC.quest_desc": [
-		"Ta voie au niveau 30."
-	]
-	"chapter.A820E5C36224198D.title": "Ton origine"
-	"quest.4C734E7A2C7F647C.title": "Ange"
-	"quest.4C734E7A2C7F647C.quest_desc": [
-		"Tu as choisi : Ange. Cette ligne ne suit que toi."
-	]
-	"quest.CB3FD28B84E97AFB.title": "Ange — Archange"
-	"quest.CB3FD28B84E97AFB.quest_desc": [
+	"task.3FDD768DED92EE8B.title": "Archange"
+	"quest.3CBA57892C5BFF73.title": "Archange"
+	"quest.3CBA57892C5BFF73.quest_desc": [
 		"vrai vol de 10 s"
 	]
-	"quest.9F718E83B1F5EE99.title": "Ange — Séraphin"
-	"quest.9F718E83B1F5EE99.quest_desc": [
+	"task.7D072BD832091089.title": "Séraphin"
+	"quest.20F5A1CE91F822F1.title": "Séraphin"
+	"quest.20F5A1CE91F822F1.quest_desc": [
 		"aura de lumière, morts-vivants -20 % de dégâts"
 	]
-	"quest.680456DEA2E09D83.title": "Ange — Trône"
-	"quest.680456DEA2E09D83.quest_desc": [
-		"vol libre, faiblesse réduite. Branche secrète : Ange déchu"
+	"task.1186F2764849A4DB.title": "Trône"
+	"quest.599426EF8AC7682A.title": "Trône"
+	"quest.599426EF8AC7682A.quest_desc": [
+		"vol sans limite (garde saut appuyé en vol), faiblesse réduite. Branche secrète : Ange déchu"
 	]
-	"quest.040A6BC5212C19ED.title": "Arachnide"
-	"quest.040A6BC5212C19ED.quest_desc": [
-		"Tu as choisi : Arachnide. Cette ligne ne suit que toi."
+	"chapter.52E5A2DB646BA356.title": "Arachnide"
+	"task.3245C9FDF09BC0DC.title": "Arachnide"
+	"quest.3EB9DFCD1D5C1EC7.title": "Arachnide"
+	"quest.3EB9DFCD1D5C1EC7.quest_desc": [
+		"Ton origine : Arachnide. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.27E96270EA60B739.title": "Arachnide — Tisseuse"
-	"quest.27E96270EA60B739.quest_desc": [
+	"task.677076BDA2C8A53A.title": "Tisseuse"
+	"quest.6C69C5E68EE6AF6A.title": "Tisseuse"
+	"quest.6C69C5E68EE6AF6A.quest_desc": [
 		"toiles plus solides"
 	]
-	"quest.8CFE096B5E545023.title": "Arachnide — Drider"
-	"quest.8CFE096B5E545023.quest_desc": [
+	"task.784863886679377A.title": "Drider"
+	"quest.4431BD11004DEA7A.title": "Drider"
+	"quest.4431BD11004DEA7A.quest_desc": [
 		"+4 cœurs, toiles empoisonnées"
 	]
-	"quest.4B1B5BC9308E1625.title": "Arachnide — Reine araignée"
-	"quest.4B1B5BC9308E1625.quest_desc": [
+	"task.35EED4C3886AD612.title": "Reine araignée"
+	"quest.256505E43A1BDF96.title": "Reine araignée"
+	"quest.256505E43A1BDF96.quest_desc": [
 		"invoque des araignées alliées"
 	]
-	"quest.20F3DFD81769C6C8.title": "Avien"
-	"quest.20F3DFD81769C6C8.quest_desc": [
-		"Tu as choisi : Avien. Cette ligne ne suit que toi."
+	"chapter.4B34EC455D5BE832.title": "Avien"
+	"task.454C633EA3F18502.title": "Avien"
+	"quest.5FE8DCCA4FEF81B9.title": "Avien"
+	"quest.5FE8DCCA4FEF81B9.quest_desc": [
+		"Ton origine : Avien. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.373A11675045E9CD.title": "Avien — Harpie"
-	"quest.373A11675045E9CD.quest_desc": [
+	"task.6B6F5C873AF8006A.title": "Harpie"
+	"quest.4153D4D4462D0DDF.title": "Harpie"
+	"quest.4153D4D4462D0DDF.quest_desc": [
 		"serres, attaque en piqué"
 	]
-	"quest.EA1D0EAE8963493C.title": "Avien — Roc"
-	"quest.EA1D0EAE8963493C.quest_desc": [
+	"task.0F35F5A5FE9A3340.title": "Roc"
+	"quest.6075575539E7CCFF.title": "Roc"
+	"quest.6075575539E7CCFF.quest_desc": [
 		"peut porter un allié en planant"
 	]
-	"quest.9FD0D7FCCC3E6DD6.title": "Avien — Garuda"
-	"quest.9FD0D7FCCC3E6DD6.quest_desc": [
-		"vol libre, peut manger de la viande"
+	"task.6665723CF8039D2F.title": "Garuda"
+	"quest.10934DEF9CC68E01.title": "Garuda"
+	"quest.10934DEF9CC68E01.quest_desc": [
+		"vol sans limite (garde saut appuyé en vol), peut manger de la viande"
 	]
-	"quest.EAC7D413F9E204AF.title": "Centaure"
-	"quest.EAC7D413F9E204AF.quest_desc": [
-		"Tu as choisi : Centaure. Cette ligne ne suit que toi."
+	"chapter.7B9F6FEFA1FAAA8F.title": "Centaure"
+	"task.2DD516B5A72C6884.title": "Centaure"
+	"quest.31B9F360D737A3C7.title": "Centaure"
+	"quest.31B9F360D737A3C7.quest_desc": [
+		"Ton origine : Centaure. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.D52DFAD8C397C1F6.title": "Centaure — Centaure archer"
-	"quest.D52DFAD8C397C1F6.quest_desc": [
+	"task.775312B45B94E1B0.title": "Centaure archer"
+	"quest.42DE80A86F27588D.title": "Centaure archer"
+	"quest.42DE80A86F27588D.quest_desc": [
 		"arc +15 % au galop"
 	]
-	"quest.6818474BCFD9EB95.title": "Centaure — Sage centaure"
-	"quest.6818474BCFD9EB95.quest_desc": [
+	"task.7A3765AC7C7C9641.title": "Sage centaure"
+	"quest.3E6F600986A0DE06.title": "Sage centaure"
+	"quest.3E6F600986A0DE06.quest_desc": [
 		"mana max +60"
 	]
-	"quest.27253D18201B0532.title": "Centaure — Seigneur des plaines"
-	"quest.27253D18201B0532.quest_desc": [
+	"task.0D268245A560EB2F.title": "Seigneur des plaines"
+	"quest.5F5B42D9B042EAF8.title": "Seigneur des plaines"
+	"quest.5F5B42D9B042EAF8.quest_desc": [
 		"vitesse +40 %"
 	]
-	"quest.74ED5E1E603DAF84.title": "Changelin"
-	"quest.74ED5E1E603DAF84.quest_desc": [
-		"Tu as choisi : Changelin. Cette ligne ne suit que toi."
+	"chapter.1B50B549C2A9F6FB.title": "Changelin"
+	"task.59EAE39DAA411ED4.title": "Changelin"
+	"quest.777A9BC72EDA1851.title": "Changelin"
+	"quest.777A9BC72EDA1851.quest_desc": [
+		"Ton origine : Changelin. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.B494CCBCE2C7FBC8.title": "Changelin — Changelin rusé"
-	"quest.B494CCBCE2C7FBC8.quest_desc": [
+	"task.21997428459C7BF5.title": "Changelin rusé"
+	"quest.34DC8661BC14060C.title": "Changelin rusé"
+	"quest.34DC8661BC14060C.quest_desc": [
 		"apparence de piglin ou d'illageois"
 	]
-	"quest.FD752D4077F4254B.title": "Changelin — Visage-mille"
-	"quest.FD752D4077F4254B.quest_desc": [
+	"task.19F97378FAD511E7.title": "Visage-mille"
+	"quest.01B0CA5972B17920.title": "Visage-mille"
+	"quest.01B0CA5972B17920.quest_desc": [
 		"apparence de n'importe quel mob vaincu"
 	]
-	"quest.A232E16BAF969D6F.title": "Changelin — Sans-visage"
-	"quest.A232E16BAF969D6F.quest_desc": [
+	"task.6FA92001B2A42DCF.title": "Sans-visage"
+	"quest.48728F074AE798F2.title": "Sans-visage"
+	"quest.48728F074AE798F2.quest_desc": [
 		"copie aussi une capacité du mob imité"
 	]
-	"quest.E3DDFA662CC032DC.title": "Démon"
-	"quest.E3DDFA662CC032DC.quest_desc": [
-		"Tu as choisi : Démon. Cette ligne ne suit que toi."
+	"chapter.28F36D58B344BB25.title": "Démon"
+	"task.21CC19A8913A0F78.title": "Démon"
+	"quest.1384D58FA4CA5746.title": "Démon"
+	"quest.1384D58FA4CA5746.quest_desc": [
+		"Ton origine : Démon. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.6106B07D956AA122.title": "Démon — Diablotin"
-	"quest.6106B07D956AA122.quest_desc": [
+	"task.569D7796DFC1226F.title": "Diablotin"
+	"quest.7C10D49F7E237A56.title": "Diablotin"
+	"quest.7C10D49F7E237A56.quest_desc": [
 		"boules de feu"
 	]
-	"quest.7FBB386ED9983D6C.title": "Démon — Queue de démon"
-	"quest.7FBB386ED9983D6C.quest_desc": [
+	"task.4B772D25760368BA.title": "Queue de démon"
+	"quest.5DE8AE5DC57FDA8F.title": "Queue de démon"
+	"quest.5DE8AE5DC57FDA8F.quest_desc": [
 		"la queue pousse, +5 % dégâts"
 	]
-	"quest.2743D9CC6B868F0B.title": "Démon — Démon majeur"
-	"quest.2743D9CC6B868F0B.quest_desc": [
+	"task.69E98C6DA046FF18.title": "Démon majeur"
+	"quest.316B32B3BACAC202.title": "Démon majeur"
+	"quest.316B32B3BACAC202.quest_desc": [
 		"ailes, +4 cœurs"
 	]
-	"quest.686BDA02DF6C356F.title": "Démon — Archidémon"
-	"quest.686BDA02DF6C356F.quest_desc": [
+	"task.15766C750DCE405B.title": "Archidémon"
+	"quest.35A24B7964A2BFD6.title": "Archidémon"
+	"quest.35A24B7964A2BFD6.quest_desc": [
 		"invoque des démons du Nether. Branche secrète : Démon racheté"
 	]
-	"quest.3D9E3E372694858D.title": "Elfe"
-	"quest.3D9E3E372694858D.quest_desc": [
-		"Tu as choisi : Elfe. Cette ligne ne suit que toi."
+	"chapter.32167E400054C3D0.title": "Elfe"
+	"task.42A856E6CE2A3734.title": "Elfe"
+	"quest.4B4524E0FE939220.title": "Elfe"
+	"quest.4B4524E0FE939220.quest_desc": [
+		"Ton origine : Elfe. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.24D8F96D7763D6CF.title": "Elfe — Haut-elfe"
-	"quest.24D8F96D7763D6CF.quest_desc": [
+	"task.781F01F86A26E87B.title": "Haut-elfe"
+	"quest.0A640A47AFC3087C.title": "Haut-elfe"
+	"quest.0A640A47AFC3087C.quest_desc": [
 		"mana max +50"
 	]
-	"quest.FE441C5761AA94E2.title": "Elfe — Elfe ancien"
-	"quest.FE441C5761AA94E2.quest_desc": [
+	"task.19835FD55C0993C8.title": "Elfe ancien"
+	"quest.64F9D627B1912F35.title": "Elfe ancien"
+	"quest.64F9D627B1912F35.quest_desc": [
 		"voit à travers les feuillages, arc +20 %"
 	]
-	"quest.735FE0498CBEF9CA.title": "Elfe — Esprit sylvestre"
-	"quest.735FE0498CBEF9CA.quest_desc": [
+	"task.75488CB3ECD62ED8.title": "Esprit sylvestre"
+	"quest.7812BD8AC90F0BD5.title": "Esprit sylvestre"
+	"quest.7812BD8AC90F0BD5.quest_desc": [
 		"invisible dans les arbres, faiblesse supprimée"
 	]
-	"quest.14C50180AA6F2BA7.title": "Elfe noir"
-	"quest.14C50180AA6F2BA7.quest_desc": [
-		"Tu as choisi : Elfe noir. Cette ligne ne suit que toi."
+	"chapter.354BB5E75B8CCE43.title": "Elfe noir"
+	"task.2183EBB81CB66307.title": "Elfe noir"
+	"quest.256249DC7067475A.title": "Elfe noir"
+	"quest.256249DC7067475A.quest_desc": [
+		"Ton origine : Elfe noir. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.5536925A262727C9.title": "Elfe noir — Elfe de l'ombre"
-	"quest.5536925A262727C9.quest_desc": [
+	"task.218F38EC529AF880.title": "Elfe de l'ombre"
+	"quest.46E56C0A8C275433.title": "Elfe de l'ombre"
+	"quest.46E56C0A8C275433.quest_desc": [
 		"invisible même debout dans le noir"
 	]
-	"quest.FEF3FE7B5478E407.title": "Elfe noir — Drow"
-	"quest.FEF3FE7B5478E407.quest_desc": [
+	"task.1766B9A50794A645.title": "Drow"
+	"quest.4D4A7FCCCB69901B.title": "Drow"
+	"quest.4D4A7FCCCB69901B.quest_desc": [
 		"téléportation d'ombre en ombre"
 	]
-	"quest.F42B372EF55A34A9.title": "Elfe noir — Avatar de la nuit"
-	"quest.F42B372EF55A34A9.quest_desc": [
+	"task.1053FA5DB9B689E3.title": "Avatar de la nuit"
+	"quest.000A59837A70CA91.title": "Avatar de la nuit"
+	"quest.000A59837A70CA91.quest_desc": [
 		"+30 % à tout la nuit, plus aveuglé par le soleil"
 	]
-	"quest.F21114E2BF53B671.title": "Élytrin"
-	"quest.F21114E2BF53B671.quest_desc": [
-		"Tu as choisi : Élytrin. Cette ligne ne suit que toi."
+	"chapter.71F6364BAD479BDF.title": "Élytrin"
+	"task.7046A1A5517C9876.title": "Élytrin"
+	"quest.51D999199F38F0E0.title": "Élytrin"
+	"quest.51D999199F38F0E0.quest_desc": [
+		"Ton origine : Élytrin. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.C7ABB57B97076A28.title": "Élytrin — Ailé"
-	"quest.C7ABB57B97076A28.quest_desc": [
+	"task.3D3272564494F41C.title": "Ailé"
+	"quest.7DEA07AC02C1EAF9.title": "Ailé"
+	"quest.7DEA07AC02C1EAF9.quest_desc": [
 		"plane plus longtemps"
 	]
-	"quest.795285D5E372527C.title": "Élytrin — Séraphin du vent"
-	"quest.795285D5E372527C.quest_desc": [
+	"task.70356F228B19C376.title": "Séraphin du vent"
+	"quest.5CD33D551513DE87.title": "Séraphin du vent"
+	"quest.5CD33D551513DE87.quest_desc": [
 		"un battement d'ailes donne un bond"
 	]
-	"quest.2E5EFFB2205F0375.title": "Élytrin — Seigneur des cieux"
-	"quest.2E5EFFB2205F0375.quest_desc": [
-		"vol libre, armure lourde permise"
+	"task.486C0BB706F74B73.title": "Seigneur des cieux"
+	"quest.36E1271091B5B25F.title": "Seigneur des cieux"
+	"quest.36E1271091B5B25F.quest_desc": [
+		"vol sans limite (garde saut appuyé en vol), armure lourde permise"
 	]
-	"quest.1B70A8026259FFA3.title": "Enderien"
-	"quest.1B70A8026259FFA3.quest_desc": [
-		"Tu as choisi : Enderien. Cette ligne ne suit que toi."
+	"chapter.4B6D863EFD3D5E8F.title": "Enderman"
+	"task.58A2A2878624ADD2.title": "Enderman"
+	"quest.3DF9702AE629E2E3.title": "Enderman"
+	"quest.3DF9702AE629E2E3.quest_desc": [
+		"Ton origine : Enderman. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.5F392814D48A87C9.title": "Enderien — Marcheur du Vide"
-	"quest.5F392814D48A87C9.quest_desc": [
-		"téléportation de 12 blocs"
+	"task.3F749D23E5577B9C.title": "Marcheur du Vide"
+	"quest.1156143CFCF93116.title": "Marcheur du Vide"
+	"quest.1156143CFCF93116.quest_desc": [
+		"la téléportation et la magie de l'Ender continuent de monter"
 	]
-	"quest.20F9E1FB53C19F80.title": "Enderien — Enderman ancien"
-	"quest.20F9E1FB53C19F80.quest_desc": [
+	"task.16283D9EC59C443F.title": "Enderman ancien"
+	"quest.2AE08F87019251FF.title": "Enderman ancien"
+	"quest.2AE08F87019251FF.quest_desc": [
 		"la pluie ne fait plus que ralentir"
 	]
-	"quest.DBB94C06F07B1D17.title": "Enderien — Avatar de l'End"
-	"quest.DBB94C06F07B1D17.quest_desc": [
+	"task.6AD7C38FC2CD4E09.title": "Avatar de l'End"
+	"quest.22CA3EAE13903D19.title": "Avatar de l'End"
+	"quest.22CA3EAE13903D19.quest_desc": [
 		"téléporte aussi les alliés proches"
 	]
-	"quest.5FC87CE1222996F4.title": "Fantôme"
-	"quest.5FC87CE1222996F4.quest_desc": [
-		"Tu as choisi : Fantôme. Cette ligne ne suit que toi."
+	"chapter.3FBA078A2FAEE262.title": "Fantôme"
+	"task.5C8F299E875FC398.title": "Fantôme"
+	"quest.4984B65813EA706B.title": "Fantôme"
+	"quest.4984B65813EA706B.quest_desc": [
+		"Ton origine : Fantôme. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.0D7363477E2E533A.title": "Fantôme — Spectre"
-	"quest.0D7363477E2E533A.quest_desc": [
+	"task.723F3F5FE75FA249.title": "Spectre"
+	"quest.7BAFEFE85C95BC63.title": "Spectre"
+	"quest.7BAFEFE85C95BC63.quest_desc": [
 		"traverse aussi portes et vitres"
 	]
-	"quest.76D34E7B44D38845.title": "Fantôme — Banshee"
-	"quest.76D34E7B44D38845.quest_desc": [
+	"task.68616C0F9E641525.title": "Banshee"
+	"quest.4B2959281C12453A.title": "Banshee"
+	"quest.4B2959281C12453A.quest_desc": [
 		"un cri qui étourdit les mobs"
 	]
-	"quest.740D8C0F97D4E69A.title": "Fantôme — Faucheuse"
-	"quest.740D8C0F97D4E69A.quest_desc": [
+	"task.7BEAC74BB9C7C113.title": "Faucheuse"
+	"quest.79EADA1EAC5F9355.title": "Faucheuse"
+	"quest.79EADA1EAC5F9355.quest_desc": [
 		"chaque mob tué rend 1 cœur, le soleil ne fait que ralentir"
 	]
-	"quest.016CE3E489D1DEDD.title": "Fée"
-	"quest.016CE3E489D1DEDD.quest_desc": [
-		"Tu as choisi : Fée. Cette ligne ne suit que toi."
+	"chapter.0B1CA1A854BA4D28.title": "Fée"
+	"task.33EBA22FD3E01057.title": "Fée"
+	"quest.1F1858AAD4308FAE.title": "Fée"
+	"quest.1F1858AAD4308FAE.quest_desc": [
+		"Ton origine : Fée. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.57EE868B01983AA3.title": "Fée — Ailes transparentes"
-	"quest.57EE868B01983AA3.quest_desc": [
+	"task.1F86BE62918DA4A5.title": "Ailes transparentes"
+	"quest.0CF21FCC8F3FB2C1.title": "Ailes transparentes"
+	"quest.0CF21FCC8F3FB2C1.quest_desc": [
 		"chute lente en s'accroupissant dans le vide"
 	]
-	"quest.6E6637C1107FBAEE.title": "Fée — Pixie"
-	"quest.6E6637C1107FBAEE.quest_desc": [
+	"task.14E02C6C49F5EB25.title": "Pixie"
+	"quest.75BA5AF09556758E.title": "Pixie"
+	"quest.75BA5AF09556758E.quest_desc": [
 		"poussière de fée qui soigne les alliés"
 	]
-	"quest.31D1A45768D15FA5.title": "Fée — Sylphe"
-	"quest.31D1A45768D15FA5.quest_desc": [
+	"task.0B78A7B8BF95D0F8.title": "Sylphe"
+	"quest.08AC4FCB1BF9546F.title": "Sylphe"
+	"quest.08AC4FCB1BF9546F.quest_desc": [
 		"vrai vol de 10 s, recharge 30 s"
 	]
-	"quest.A428E7E4D80EAC0F.title": "Fée — Reine ou Roi des fées"
-	"quest.A428E7E4D80EAC0F.quest_desc": [
-		"vol libre, faiblesse réduite à -2 cœurs"
+	"task.452C8C16B0F944B6.title": "Reine ou Roi des fées"
+	"quest.4B23F01334DC8CD5.title": "Reine ou Roi des fées"
+	"quest.4B23F01334DC8CD5.quest_desc": [
+		"vol sans limite (garde saut appuyé en vol), faiblesse réduite à -2 cœurs"
 	]
-	"quest.EC00EE6197FC0E63.title": "Félin"
-	"quest.EC00EE6197FC0E63.quest_desc": [
-		"Tu as choisi : Félin. Cette ligne ne suit que toi."
+	"chapter.54DE0046DE980095.title": "Félin"
+	"task.07BAFBF65F2D968B.title": "Félin"
+	"quest.4E9501F39AA090A2.title": "Félin"
+	"quest.4E9501F39AA090A2.quest_desc": [
+		"Ton origine : Félin. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.A311920AF177EA99.title": "Félin — Chat-garou"
-	"quest.A311920AF177EA99.quest_desc": [
+	"task.6911B120B076479F.title": "Chat-garou"
+	"quest.67DA3412C6E79765.title": "Chat-garou"
+	"quest.67DA3412C6E79765.quest_desc": [
 		"forme de chat à volonté"
 	]
-	"quest.2EDE09924FE55D43.title": "Félin — Panthère"
-	"quest.2EDE09924FE55D43.quest_desc": [
+	"task.1B5F739851D85DE1.title": "Panthère"
+	"quest.7920BECED1DBA1F5.title": "Panthère"
+	"quest.7920BECED1DBA1F5.quest_desc": [
 		"dégâts +15 % dans le noir"
 	]
-	"quest.5F4B7E6D9EA9DA40.title": "Félin — Bakeneko"
-	"quest.5F4B7E6D9EA9DA40.quest_desc": [
+	"task.13013F9427236181.title": "Bakeneko"
+	"quest.7B85EC3B588D22F9.title": "Bakeneko"
+	"quest.7B85EC3B588D22F9.quest_desc": [
 		"chat à deux queues, 9 vies"
 	]
-	"quest.FF1169423724674F.title": "Firbolg"
-	"quest.FF1169423724674F.quest_desc": [
-		"Tu as choisi : Firbolg. Cette ligne ne suit que toi."
+	"chapter.7984E617A73EF400.title": "Firbolg"
+	"task.7CC46353458F973F.title": "Firbolg"
+	"quest.7E22D6E437389610.title": "Firbolg"
+	"quest.7E22D6E437389610.quest_desc": [
+		"Ton origine : Firbolg. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.3A5F70E0BE1244A7.title": "Firbolg — Firbolg sage"
-	"quest.3A5F70E0BE1244A7.quest_desc": [
+	"task.2CFC703FEB8E4BEA.title": "Firbolg sage"
+	"quest.2FD0C402E6588CE7.title": "Firbolg sage"
+	"quest.2FD0C402E6588CE7.quest_desc": [
 		"les plantes poussent autour"
 	]
-	"quest.E4442ACA5B42BB9F.title": "Firbolg — Gardien des bois"
-	"quest.E4442ACA5B42BB9F.quest_desc": [
+	"task.58AB8D929D7621FF.title": "Gardien des bois"
+	"quest.2EA2C0A70836F094.title": "Gardien des bois"
+	"quest.2EA2C0A70836F094.quest_desc": [
 		"les arbres le soignent"
 	]
-	"quest.8D71B7627D020A4B.title": "Firbolg — Esprit géant de la forêt"
-	"quest.8D71B7627D020A4B.quest_desc": [
+	"task.2F2791138122A4FA.title": "Esprit géant de la forêt"
+	"quest.101247C510576AA1.title": "Esprit géant de la forêt"
+	"quest.101247C510576AA1.quest_desc": [
 		"taille +30 %, +8 cœurs"
 	]
-	"quest.B8DA2EF2B1BBB07C.title": "Forgelier"
-	"quest.B8DA2EF2B1BBB07C.quest_desc": [
-		"Tu as choisi : Forgelier. Cette ligne ne suit que toi."
+	"chapter.02DFC9CDFB6885DC.title": "Forgelier"
+	"task.0F4C789DCEE4A723.title": "Forgelier"
+	"quest.7C52A83744699154.title": "Forgelier"
+	"quest.7C52A83744699154.quest_desc": [
+		"Ton origine : Forgelier. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.B355EEADE306BE73.title": "Forgelier — Forgelier blindé"
-	"quest.B355EEADE306BE73.quest_desc": [
+	"task.3CEDC1FC51408013.title": "Forgelier blindé"
+	"quest.7A6185FC732CC020.title": "Forgelier blindé"
+	"quest.7A6185FC732CC020.quest_desc": [
 		"+4 armure"
 	]
-	"quest.2EEB2020310139B6.title": "Forgelier — Forgelier de guerre"
-	"quest.2EEB2020310139B6.quest_desc": [
+	"task.07609EFE0076CB03.title": "Forgelier de guerre"
+	"quest.3759EB17C1D60B88.title": "Forgelier de guerre"
+	"quest.3759EB17C1D60B88.quest_desc": [
 		"arme intégrée au bras"
 	]
-	"quest.06DA508402DDCA42.title": "Forgelier — Titan d'acier"
-	"quest.06DA508402DDCA42.quest_desc": [
+	"task.1910D310EAFCE6D4.title": "Titan d'acier"
+	"quest.2987855D5244C55C.title": "Titan d'acier"
+	"quest.2987855D5244C55C.quest_desc": [
 		"se répare tout seul"
 	]
-	"quest.4E9349C597307241.title": "Genasi"
-	"quest.4E9349C597307241.quest_desc": [
-		"Tu as choisi : Genasi. Cette ligne ne suit que toi."
+	"chapter.06532A22A41C2DAD.title": "Genasi"
+	"task.41CBE867F2592D44.title": "Genasi"
+	"quest.59603673F836C8DA.title": "Genasi"
+	"quest.59603673F836C8DA.quest_desc": [
+		"Ton origine : Genasi. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.97C86AE29778B503.title": "Genasi — Élémentaire mineur"
-	"quest.97C86AE29778B503.quest_desc": [
+	"task.06DDCCCCB677A2B9.title": "Élémentaire mineur"
+	"quest.659DA5004FDAFFD3.title": "Élémentaire mineur"
+	"quest.659DA5004FDAFFD3.quest_desc": [
 		"petit sort gratuit"
 	]
-	"quest.74CBC203D56D384F.title": "Genasi — Élémentaire majeur"
-	"quest.74CBC203D56D384F.quest_desc": [
+	"task.4BBBC09A51077C39.title": "Élémentaire majeur"
+	"quest.048C8DCACCAB9569.title": "Élémentaire majeur"
+	"quest.048C8DCACCAB9569.quest_desc": [
 		"immunisé à son élément"
 	]
-	"quest.68E780F20E9C3D58.title": "Genasi — Seigneur élémentaire"
-	"quest.68E780F20E9C3D58.quest_desc": [
+	"task.40975F3DB6E78C3F.title": "Seigneur élémentaire"
+	"quest.3A0A458010EB532A.title": "Seigneur élémentaire"
+	"quest.3A0A458010EB532A.quest_desc": [
 		"forme élémentaire 20 s"
 	]
-	"quest.ABD3E6536EBF02D0.title": "Géolithe"
-	"quest.ABD3E6536EBF02D0.quest_desc": [
-		"Tu as choisi : Géolithe. Cette ligne ne suit que toi."
+	"chapter.3A83D03AA4AD3BCB.title": "Géolithe"
+	"task.07D8525C98AFA926.title": "Géolithe"
+	"quest.1B1109DD8FE744F9.title": "Géolithe"
+	"quest.1B1109DD8FE744F9.quest_desc": [
+		"Ton origine : Géolithe. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.EEB628DEF0D19E9F.title": "Géolithe — Golem de pierre"
-	"quest.EEB628DEF0D19E9F.quest_desc": [
+	"task.44BF4E9AE2BEEB73.title": "Golem de pierre"
+	"quest.6A95B0E4EC650E88.title": "Golem de pierre"
+	"quest.6A95B0E4EC650E88.quest_desc": [
 		"+3 armure"
 	]
-	"quest.84A5C3B5E5677FF8.title": "Géolithe — Golem de fer"
-	"quest.84A5C3B5E5677FF8.quest_desc": [
+	"task.41C2ED52529DA397.title": "Golem de fer"
+	"quest.1497033B18D408C6.title": "Golem de fer"
+	"quest.1497033B18D408C6.quest_desc": [
 		"casse le fer à mains nues, +4 cœurs"
 	]
-	"quest.91BE6655EE259EC1.title": "Géolithe — Colosse ancien"
-	"quest.91BE6655EE259EC1.quest_desc": [
+	"task.2D51C232CCED09F2.title": "Colosse ancien"
+	"quest.45305F7103D1A506.title": "Colosse ancien"
+	"quest.45305F7103D1A506.quest_desc": [
 		"plus grand, la lenteur disparaît"
 	]
-	"quest.3B6AD746D984C5E1.title": "Gnome"
-	"quest.3B6AD746D984C5E1.quest_desc": [
-		"Tu as choisi : Gnome. Cette ligne ne suit que toi."
+	"chapter.7F87583578FCF3A2.title": "Gnome"
+	"task.4467D5474BFBBB42.title": "Gnome"
+	"quest.4C15531306401FCC.title": "Gnome"
+	"quest.4C15531306401FCC.quest_desc": [
+		"Ton origine : Gnome. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.4041518C79FF75FB.title": "Gnome — Gnome inventeur"
-	"quest.4041518C79FF75FB.quest_desc": [
+	"task.5952ADFAD7868650.title": "Gnome inventeur"
+	"quest.6EF1C01B9725B2F3.title": "Gnome inventeur"
+	"quest.6EF1C01B9725B2F3.quest_desc": [
 		"un petit robot compagnon"
 	]
-	"quest.7904A0E36BB6FC2A.title": "Gnome — Gnome savant"
-	"quest.7904A0E36BB6FC2A.quest_desc": [
+	"task.5DC2A6B58E0820C3.title": "Gnome savant"
+	"quest.13EE18BC7AE4EDF2.title": "Gnome savant"
+	"quest.13EE18BC7AE4EDF2.quest_desc": [
 		"mana max +80"
 	]
-	"quest.32A0E897FDE7877A.title": "Gnome — Grand inventeur"
-	"quest.32A0E897FDE7877A.quest_desc": [
+	"task.7D1DECAE8183D156.title": "Grand inventeur"
+	"quest.6E4DBBD85C780041.title": "Grand inventeur"
+	"quest.6E4DBBD85C780041.quest_desc": [
 		"le robot devient un golem de combat"
 	]
-	"quest.7878A1A5871785B2.title": "Gobelin"
-	"quest.7878A1A5871785B2.quest_desc": [
-		"Tu as choisi : Gobelin. Cette ligne ne suit que toi."
+	"chapter.738B65396643996A.title": "Gobelin"
+	"task.2F58B5F73CA002E0.title": "Gobelin"
+	"quest.7E8D574EDB865556.title": "Gobelin"
+	"quest.7E8D574EDB865556.quest_desc": [
+		"Ton origine : Gobelin. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.83EBA22453241021.title": "Gobelin — Gobelin aguerri"
-	"quest.83EBA22453241021.quest_desc": [
+	"task.6392702BAB8A85C6.title": "Gobelin aguerri"
+	"quest.112524633B61885E.title": "Gobelin aguerri"
+	"quest.112524633B61885E.quest_desc": [
 		"+2 cœurs, vision de nuit dans les grottes"
 	]
-	"quest.041B688DADCD8D52.title": "Gobelin — Hobgobelin"
-	"quest.041B688DADCD8D52.quest_desc": [
+	"task.6664F92FC8717CA0.title": "Hobgobelin"
+	"quest.63EDD77FBC8FBC98.title": "Hobgobelin"
+	"quest.63EDD77FBC8FBC98.quest_desc": [
 		"taille normale, +4 cœurs, faiblesse supprimée"
 	]
-	"quest.9CBD5248DFF15B81.title": "Gobelin — Au choix"
-	"quest.9CBD5248DFF15B81.quest_desc": [
+	"task.335FB53E2DD7F1D3.title": "Au choix"
+	"quest.1F97248072343CBA.title": "Au choix"
+	"quest.1F97248072343CBA.quest_desc": [
 		"Ogre (+6 cœurs, dégâts +20 %) ou Orque (rejoint la chaîne Orque)"
 	]
-	"quest.2A584B2055CC8CB1.title": "Gobelin — Kijin, depuis Ogre"
-	"quest.2A584B2055CC8CB1.quest_desc": [
+	"task.09C189BD9AF57936.title": "Kijin, depuis Ogre"
+	"quest.250D600BDC89A53D.title": "Kijin, depuis Ogre"
+	"quest.250D600BDC89A53D.quest_desc": [
 		"vitesse +20 %, dégâts +20 %, cri d'intimidation"
 	]
-	"quest.B80955F161A60243.title": "Goliath"
-	"quest.B80955F161A60243.quest_desc": [
-		"Tu as choisi : Goliath. Cette ligne ne suit que toi."
+	"chapter.771CF805CB4CB9B5.title": "Goliath"
+	"task.0821E8C47961528A.title": "Goliath"
+	"quest.4F32084ECC5CC772.title": "Goliath"
+	"quest.4F32084ECC5CC772.quest_desc": [
+		"Ton origine : Goliath. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.4221AC5B8EBC76EE.title": "Goliath — Goliath des pics"
-	"quest.4221AC5B8EBC76EE.quest_desc": [
+	"task.447B26B381FD6B28.title": "Goliath des pics"
+	"quest.7945EF907D41D4D4.title": "Goliath des pics"
+	"quest.7945EF907D41D4D4.quest_desc": [
 		"immunisé au froid"
 	]
-	"quest.EF38A0D34ED98FE3.title": "Goliath — Enfant des géants"
-	"quest.EF38A0D34ED98FE3.quest_desc": [
+	"task.274F2E1973F879A1.title": "Enfant des géants"
+	"quest.5530F304AFEEBFEF.title": "Enfant des géants"
+	"quest.5530F304AFEEBFEF.quest_desc": [
 		"taille +20 %"
 	]
-	"quest.06CED769BEBE05E4.title": "Goliath — Géant des tempêtes"
-	"quest.06CED769BEBE05E4.quest_desc": [
+	"task.67382FFD493197B5.title": "Géant des tempêtes"
+	"quest.1DDAAD6F0E85ABAE.title": "Géant des tempêtes"
+	"quest.1DDAAD6F0E85ABAE.quest_desc": [
 		"appelle la foudre"
 	]
-	"quest.11856BEA8ECD6AE1.title": "Halfelin"
-	"quest.11856BEA8ECD6AE1.quest_desc": [
-		"Tu as choisi : Halfelin. Cette ligne ne suit que toi."
+	"chapter.5864401ABCCAA86B.title": "Halfelin"
+	"task.42C37B657463C286.title": "Halfelin"
+	"quest.737356D0E1E6D999.title": "Halfelin"
+	"quest.737356D0E1E6D999.quest_desc": [
+		"Ton origine : Halfelin. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.DCF796D40DC5A078.title": "Halfelin — Halfelin agile"
-	"quest.DCF796D40DC5A078.quest_desc": [
+	"task.535BCF687CDEED2B.title": "Halfelin agile"
+	"quest.7C0FD9059492EF1D.title": "Halfelin agile"
+	"quest.7C0FD9059492EF1D.quest_desc": [
 		"esquive 15 %"
 	]
-	"quest.49B91B1356BB9CE2.title": "Halfelin — Halfelin héroïque"
-	"quest.49B91B1356BB9CE2.quest_desc": [
+	"task.0172330285483EEE.title": "Halfelin héroïque"
+	"quest.5FDE6F8207C686F6.title": "Halfelin héroïque"
+	"quest.5FDE6F8207C686F6.quest_desc": [
 		"butin +20 %"
 	]
-	"quest.164952E26D5F8BEF.title": "Halfelin — Porteur de l'anneau"
-	"quest.164952E26D5F8BEF.quest_desc": [
+	"task.67849B6EE6812E5C.title": "Porteur de l'anneau"
+	"quest.19F96548BE40C67C.title": "Porteur de l'anneau"
+	"quest.19F96548BE40C67C.quest_desc": [
 		"invisible 10 s, recharge 60 s"
 	]
-	"quest.C7D0421E5E921AF5.title": "Homme-lézard"
-	"quest.C7D0421E5E921AF5.quest_desc": [
-		"Tu as choisi : Homme-lézard. Cette ligne ne suit que toi."
+	"chapter.6675BE5C11208A5B.title": "Homme-lézard"
+	"task.19DA680F330C6B9A.title": "Homme-lézard"
+	"quest.213F93FB1FE95CAB.title": "Homme-lézard"
+	"quest.213F93FB1FE95CAB.quest_desc": [
+		"Ton origine : Homme-lézard. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.6B3901F4E85DF74D.title": "Homme-lézard — Guerrier écaille"
-	"quest.6B3901F4E85DF74D.quest_desc": [
+	"task.604EACFA6873F044.title": "Guerrier écaille"
+	"quest.783BC827DB6340E7.title": "Guerrier écaille"
+	"quest.783BC827DB6340E7.quest_desc": [
 		"+2 armure"
 	]
-	"quest.BF0C054DD0234195.title": "Homme-lézard — Naga"
-	"quest.BF0C054DD0234195.quest_desc": [
+	"task.644C4BD437B20900.title": "Naga"
+	"quest.6330E1DB04A494FB.title": "Naga"
+	"quest.6330E1DB04A494FB.quest_desc": [
 		"corps de serpent, nage très rapide"
 	]
-	"quest.E503468E41C1EC47.title": "Homme-lézard — Basilic"
-	"quest.E503468E41C1EC47.quest_desc": [
+	"task.67EA0BCC67E91712.title": "Basilic"
+	"quest.087830BC19838691.title": "Basilic"
+	"quest.087830BC19838691.quest_desc": [
 		"un regard pétrifie un mob 3 s, le froid ne gêne plus"
 	]
-	"quest.0DF16CFFEEF189D9.title": "Humain"
-	"quest.0DF16CFFEEF189D9.quest_desc": [
-		"Tu as choisi : Humain. Cette ligne ne suit que toi."
+	"chapter.17945D39A85901C2.title": "Humain"
+	"task.56EE91EEF61CDF28.title": "Humain"
+	"quest.10BF6DCCF474C639.title": "Humain"
+	"quest.10BF6DCCF474C639.quest_desc": [
+		"Ton origine : Humain. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.76198FAD20108F22.title": "Humain — Aventurier"
-	"quest.76198FAD20108F22.quest_desc": [
+	"task.7A5A8F910CFE2EC4.title": "Aventurier"
+	"quest.0C297AEEA7AE3648.title": "Aventurier"
+	"quest.0C297AEEA7AE3648.quest_desc": [
 		"+15 % d'XP"
 	]
-	"quest.9F7ECC19106AC2C8.title": "Humain — Héros"
-	"quest.9F7ECC19106AC2C8.quest_desc": [
+	"task.291DF2EEDC144338.title": "Héros"
+	"quest.1F47F13CC4952114.title": "Héros"
+	"quest.1F47F13CC4952114.quest_desc": [
 		"+2 cœurs, +10 % à tout"
 	]
-	"quest.962FA07DC24A60EA.title": "Humain — Au choix"
-	"quest.962FA07DC24A60EA.quest_desc": [
+	"task.2272C59F5087E39F.title": "Au choix"
+	"quest.1CC72880172055AC.title": "Au choix"
+	"quest.1CC72880172055AC.quest_desc": [
 		"Demi-dieu (résistance +20 %), Saint (soins reçus x2), ou branche secrète Seigneur démon"
 	]
-	"quest.7818F4E633FDDE4E.title": "Kitsune"
-	"quest.7818F4E633FDDE4E.quest_desc": [
-		"Tu as choisi : Kitsune. Cette ligne ne suit que toi."
+	"chapter.2EA5945B6C70E8DF.title": "Kitsune"
+	"task.1786295A9C8F3393.title": "Kitsune"
+	"quest.297C283633557A22.title": "Kitsune"
+	"quest.297C283633557A22.quest_desc": [
+		"Ton origine : Kitsune. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.9AFB7C3FA4994150.title": "Kitsune — Une queue"
-	"quest.9AFB7C3FA4994150.quest_desc": [
+	"task.63376F327CB55021.title": "Une queue"
+	"quest.7745308E66C6ECDE.title": "Une queue"
+	"quest.7745308E66C6ECDE.quest_desc": [
 		"pelage au choix, +3 % vitesse"
 	]
-	"quest.774171436FB64812.title": "Kitsune — Deux queues"
-	"quest.774171436FB64812.quest_desc": [
+	"task.132BDB2E467D0001.title": "Deux queues"
+	"quest.2D2DF85D86A473F1.title": "Deux queues"
+	"quest.2D2DF85D86A473F1.quest_desc": [
 		"feu follet qui éclaire la nuit"
 	]
-	"quest.C93DAB4CD1DBF877.title": "Kitsune — Trois queues"
-	"quest.C93DAB4CD1DBF877.quest_desc": [
+	"task.3ED7D9FD3D3FF573.title": "Trois queues"
+	"quest.464E63CCDC0AAB55.title": "Trois queues"
+	"quest.464E63CCDC0AAB55.quest_desc": [
 		"2 illusions, feu de renard bleu"
 	]
-	"quest.62B790A6FE43AF02.title": "Kitsune — Quatre queues"
-	"quest.62B790A6FE43AF02.quest_desc": [
+	"task.34DA7301682E36FD.title": "Quatre queues"
+	"quest.4F6FF9818DD16C17.title": "Quatre queues"
+	"quest.4F6FF9818DD16C17.quest_desc": [
 		"les illusions durent 2 s de plus"
 	]
-	"quest.A6FFC48EB66A744C.title": "Kitsune — Cinq queues"
-	"quest.A6FFC48EB66A744C.quest_desc": [
+	"task.6616FE7888C5DCE3.title": "Cinq queues"
+	"quest.64FF7DAE88399507.title": "Cinq queues"
+	"quest.64FF7DAE88399507.quest_desc": [
 		"pas de renard, chute réduite de moitié"
 	]
-	"quest.CB17AF064FC4ED58.title": "Kitsune — Six queues"
-	"quest.CB17AF064FC4ED58.quest_desc": [
+	"task.5F3B253190960FD4.title": "Six queues"
+	"quest.7DD2E6F22D20DFA5.title": "Six queues"
+	"quest.7DD2E6F22D20DFA5.quest_desc": [
 		"téléportation par illusion"
 	]
-	"quest.F8DFC15CA00B3977.title": "Kitsune — Sept queues"
-	"quest.F8DFC15CA00B3977.quest_desc": [
+	"task.5E1F99852D979C5C.title": "Sept queues"
+	"quest.44B4A89823AA8E7E.title": "Sept queues"
+	"quest.44B4A89823AA8E7E.quest_desc": [
 		"feu de renard plus chaud (+20 % dégâts de feu)"
 	]
-	"quest.DC93AD89DDEEA398.title": "Kitsune — Huit queues"
-	"quest.DC93AD89DDEEA398.quest_desc": [
+	"task.674E124A946F61C8.title": "Huit queues"
+	"quest.1760B69F0453839B.title": "Huit queues"
+	"quest.1760B69F0453839B.quest_desc": [
 		"une illusion de plus"
 	]
-	"quest.231D426EDAA41418.title": "Kitsune — Neuf queues"
-	"quest.231D426EDAA41418.quest_desc": [
+	"task.41027A437FC4F044.title": "Neuf queues"
+	"quest.759641C239D69F6B.title": "Neuf queues"
+	"quest.759641C239D69F6B.quest_desc": [
 		"3 illusions qui frappent, renard géant 20 s"
 	]
-	"quest.E3FE3B9A24E39DA1.title": "Kobold"
-	"quest.E3FE3B9A24E39DA1.quest_desc": [
-		"Tu as choisi : Kobold. Cette ligne ne suit que toi."
+	"chapter.366482D28BE7BBF1.title": "Kobold"
+	"task.0D7E3576AEC30A45.title": "Kobold"
+	"quest.6E6AE75AAFEFCDFB.title": "Kobold"
+	"quest.6E6AE75AAFEFCDFB.quest_desc": [
+		"Ton origine : Kobold. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.7BC5DDA064166D4A.title": "Kobold — Kobold royal"
-	"quest.7BC5DDA064166D4A.quest_desc": [
+	"task.5DBB35C260BC9175.title": "Kobold royal"
+	"quest.53BC1C21E893EA57.title": "Kobold royal"
+	"quest.53BC1C21E893EA57.quest_desc": [
 		"trouve des minerais à travers 8 blocs"
 	]
-	"quest.ED03CB97E87E4A81.title": "Kobold — Au choix"
-	"quest.ED03CB97E87E4A81.quest_desc": [
+	"task.362D90B2DDAD17DE.title": "Au choix"
+	"quest.11DA52B791917713.title": "Au choix"
+	"quest.11DA52B791917713.quest_desc": [
 		"Kobold-dragon (rejoint Sang de dragon) ou Maître des mines (minage +30 %)"
 	]
-	"quest.96987571ABCFC466.title": "Kobold — Wyverne"
-	"quest.96987571ABCFC466.quest_desc": [
+	"task.5CF4302156903139.title": "Wyverne"
+	"quest.1E10F5B327330285.title": "Wyverne"
+	"quest.1E10F5B327330285.quest_desc": [
 		"vol plané et queue empoisonnée"
 	]
-	"quest.36D4D4772527DCB9.title": "Merling"
-	"quest.36D4D4772527DCB9.quest_desc": [
-		"Tu as choisi : Merling. Cette ligne ne suit que toi."
+	"chapter.676520153845265A.title": "Merling"
+	"task.47EC183D696A9EE2.title": "Merling"
+	"quest.449C8880D6DA5629.title": "Merling"
+	"quest.449C8880D6DA5629.quest_desc": [
+		"Ton origine : Merling. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.99C1703BD984AC83.title": "Merling — Triton"
-	"quest.99C1703BD984AC83.quest_desc": [
+	"task.7D8F3D59F29AB25B.title": "Triton"
+	"quest.59268E1735FB0426.title": "Triton"
+	"quest.59268E1735FB0426.quest_desc": [
 		"trident +15 %"
 	]
-	"quest.6D25009B7E7B6124.title": "Merling — Léviathan juvénile"
-	"quest.6D25009B7E7B6124.quest_desc": [
+	"task.44D7792C9D153304.title": "Léviathan juvénile"
+	"quest.38375827764ABF80.title": "Léviathan juvénile"
+	"quest.38375827764ABF80.quest_desc": [
 		"5 min hors de l'eau"
 	]
-	"quest.71E32A0289282873.title": "Merling — Seigneur des abysses"
-	"quest.71E32A0289282873.quest_desc": [
+	"task.6F34C91BB9B9ACA4.title": "Seigneur des abysses"
+	"quest.58EEE43A2F2279E0.title": "Seigneur des abysses"
+	"quest.58EEE43A2F2279E0.quest_desc": [
 		"contrôle les courants, mobs marins alliés"
 	]
-	"quest.4CFA2154E10513DB.title": "Minotaure"
-	"quest.4CFA2154E10513DB.quest_desc": [
-		"Tu as choisi : Minotaure. Cette ligne ne suit que toi."
+	"chapter.37561221D715C30D.title": "Minotaure"
+	"task.660A704D21A05BCA.title": "Minotaure"
+	"quest.5D66D1319C3E3DFD.title": "Minotaure"
+	"quest.5D66D1319C3E3DFD.quest_desc": [
+		"Ton origine : Minotaure. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.C301D51D7B47693B.title": "Minotaure — Minotaure furieux"
-	"quest.C301D51D7B47693B.quest_desc": [
+	"task.0348585EAFC0192D.title": "Minotaure furieux"
+	"quest.4D2CBEF0698E45B2.title": "Minotaure furieux"
+	"quest.4D2CBEF0698E45B2.quest_desc": [
 		"charge plus forte"
 	]
-	"quest.8C8A1E708B23263B.title": "Minotaure — Gardien du labyrinthe"
-	"quest.8C8A1E708B23263B.quest_desc": [
+	"task.2D0896D05E11CE5A.title": "Gardien du labyrinthe"
+	"quest.6792E4889CD12AFF.title": "Gardien du labyrinthe"
+	"quest.6792E4889CD12AFF.quest_desc": [
 		"immunisé au recul"
 	]
-	"quest.072465D298730A31.title": "Minotaure — Roi minotaure"
-	"quest.072465D298730A31.quest_desc": [
+	"task.41F658363B1A641A.title": "Roi minotaure"
+	"quest.534CE2B420D8A890.title": "Roi minotaure"
+	"quest.534CE2B420D8A890.quest_desc": [
 		"la charge traverse tous les mobs"
 	]
-	"quest.2975D6610F51E72F.title": "Nain"
-	"quest.2975D6610F51E72F.quest_desc": [
-		"Tu as choisi : Nain. Cette ligne ne suit que toi."
+	"chapter.4217A43D88924FC0.title": "Nain"
+	"task.51BE2164AD83561A.title": "Nain"
+	"quest.7206E99391B91873.title": "Nain"
+	"quest.7206E99391B91873.quest_desc": [
+		"Ton origine : Nain. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.CEAB00FC485E6615.title": "Nain — Nain de fer"
-	"quest.CEAB00FC485E6615.quest_desc": [
+	"task.7846397B836784F3.title": "Nain de fer"
+	"quest.4B3B644C3502C283.title": "Nain de fer"
+	"quest.4B3B644C3502C283.quest_desc": [
 		"+2 armure"
 	]
-	"quest.4601F5511DA54F81.title": "Nain — Seigneur des runes"
-	"quest.4601F5511DA54F81.quest_desc": [
+	"task.4870C1AF2E2FC46F.title": "Seigneur des runes"
+	"quest.1E6CC461CE69B3C6.title": "Seigneur des runes"
+	"quest.1E6CC461CE69B3C6.quest_desc": [
 		"une rune de feu, de glace ou de solidité sur l'équipement"
 	]
-	"quest.E7D76D75A590AF62.title": "Nain — Forgeron éternel"
-	"quest.E7D76D75A590AF62.quest_desc": [
+	"task.57FC459025D51A8D.title": "Forgeron éternel"
+	"quest.39B80D1C1DA04756.title": "Forgeron éternel"
+	"quest.39B80D1C1DA04756.quest_desc": [
 		"l'équipement ne s'use plus"
 	]
-	"quest.9FAC7BB758FBB84A.title": "Né du ciel"
-	"quest.9FAC7BB758FBB84A.quest_desc": [
-		"Tu as choisi : Né du ciel. Cette ligne ne suit que toi."
+	"chapter.2965B6480AF29765.title": "Né du ciel"
+	"task.6954D826B6EA2E40.title": "Né du ciel"
+	"quest.15A5406FD7814B74.title": "Né du ciel"
+	"quest.15A5406FD7814B74.quest_desc": [
+		"Ton origine : Né du ciel. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.248077051CEFD712.title": "Né du ciel — Voyageur céleste"
-	"quest.248077051CEFD712.quest_desc": [
+	"task.534DC9E52C88007B.title": "Voyageur céleste"
+	"quest.3FA7978F9895E1A6.title": "Voyageur céleste"
+	"quest.3FA7978F9895E1A6.quest_desc": [
 		"vitesse +15 % dans l'Aether"
 	]
-	"quest.7F305836DB218C0E.title": "Né du ciel — Valkyrie céleste"
-	"quest.7F305836DB218C0E.quest_desc": [
+	"task.4CB6956E9D32588C.title": "Valkyrie céleste"
+	"quest.5B093DDBDA83EF74.title": "Valkyrie céleste"
+	"quest.5B093DDBDA83EF74.quest_desc": [
 		"chute lente permanente, +20 % depuis les airs"
 	]
-	"quest.577C862CE42C0746.title": "Né du ciel — Ange de l'Aether"
-	"quest.577C862CE42C0746.quest_desc": [
+	"task.3BC0889B8A6B7A2C.title": "Ange de l'Aether"
+	"quest.5B45CA8E0D6898DB.title": "Ange de l'Aether"
+	"quest.5B45CA8E0D6898DB.quest_desc": [
 		"vol libre dans l'Aether, faiblesse supprimée"
 	]
-	"quest.8660E0E1E698C8C4.title": "Né du feu"
-	"quest.8660E0E1E698C8C4.quest_desc": [
-		"Tu as choisi : Né du feu. Cette ligne ne suit que toi."
+	"chapter.333F9CFD7982EBD9.title": "Né du feu"
+	"task.1900154ECDC6D526.title": "Né du feu"
+	"quest.0432C7FA95A494DA.title": "Né du feu"
+	"quest.0432C7FA95A494DA.quest_desc": [
+		"Ton origine : Né du feu. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.6C0526AAB826B4AB.title": "Né du feu — Ifrit"
-	"quest.6C0526AAB826B4AB.quest_desc": [
+	"task.6B07B8D74FF37244.title": "Ifrit"
+	"quest.259DAFCA49D5C4FC.title": "Ifrit"
+	"quest.259DAFCA49D5C4FC.quest_desc": [
 		"laisse une traînée de feu"
 	]
-	"quest.FF1525E0D7EAA32A.title": "Né du feu — Seigneur des braises"
-	"quest.FF1525E0D7EAA32A.quest_desc": [
+	"task.2DC193FE9E81A0E1.title": "Seigneur des braises"
+	"quest.0163F3C1C0E2FBD0.title": "Seigneur des braises"
+	"quest.0163F3C1C0E2FBD0.quest_desc": [
 		"l'eau ne fait plus que ralentir"
 	]
-	"quest.B6FFCA916485CB32.title": "Né du feu — Phénix"
-	"quest.B6FFCA916485CB32.quest_desc": [
+	"task.1876452CB0B6B404.title": "Phénix"
+	"quest.7F44136411B3E17E.title": "Phénix"
+	"quest.7F44136411B3E17E.quest_desc": [
 		"renaît de ses cendres une fois toutes les 20 min"
 	]
-	"quest.62F197174B70542F.title": "Orque"
-	"quest.62F197174B70542F.quest_desc": [
-		"Tu as choisi : Orque. Cette ligne ne suit que toi."
+	"chapter.070F70FB069B44ED.title": "Orque"
+	"task.2DDCBCCB453B2B76.title": "Orque"
+	"quest.77059EF1166703DB.title": "Orque"
+	"quest.77059EF1166703DB.quest_desc": [
+		"Ton origine : Orque. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.7C26E5226EC3253A.title": "Orque — Orque de guerre"
-	"quest.7C26E5226EC3253A.quest_desc": [
+	"task.4DE45A2021168973.title": "Orque de guerre"
+	"quest.71E94A6BB982BDC1.title": "Orque de guerre"
+	"quest.71E94A6BB982BDC1.quest_desc": [
 		"dégâts +10 %"
 	]
-	"quest.5DE613FB5B92EE64.title": "Orque — Chef de clan"
-	"quest.5DE613FB5B92EE64.quest_desc": [
+	"task.73E64593BA7709ED.title": "Chef de clan"
+	"quest.58DA65857106D954.title": "Chef de clan"
+	"quest.58DA65857106D954.quest_desc": [
 		"les alliés proches gagnent +10 % de dégâts"
 	]
-	"quest.FB54DD64AD1E7CF0.title": "Orque — Haut-orque"
-	"quest.FB54DD64AD1E7CF0.quest_desc": [
+	"task.4E0D4890F4CA4E7A.title": "Haut-orque"
+	"quest.6E7AAEC650CAAE8A.title": "Haut-orque"
+	"quest.6E7AAEC650CAAE8A.quest_desc": [
 		"+6 cœurs, immunisé au recul"
 	]
-	"quest.892AE8157EA44AD7.title": "Revenant"
-	"quest.892AE8157EA44AD7.quest_desc": [
-		"Tu as choisi : Revenant. Cette ligne ne suit que toi."
+	"chapter.21A2B2E98B0BBDDC.title": "Revenant"
+	"task.016F526872A296F9.title": "Revenant"
+	"quest.5281B9382BF9DA2F.title": "Revenant"
+	"quest.5281B9382BF9DA2F.quest_desc": [
+		"Ton origine : Revenant. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.73EB443B0FBD4651.title": "Revenant — Goule"
-	"quest.73EB443B0FBD4651.quest_desc": [
+	"task.4AE9DE0032CD0D69.title": "Goule"
+	"quest.5CA8E8F97265D475.title": "Goule"
+	"quest.5CA8E8F97265D475.quest_desc": [
 		"la chair putréfiée soigne"
 	]
-	"quest.71BDCE9DF1E405B4.title": "Revenant — Wight"
-	"quest.71BDCE9DF1E405B4.quest_desc": [
+	"task.5AC021B4D3802D96.title": "Wight"
+	"quest.166ABE0EF6F505BC.title": "Wight"
+	"quest.166ABE0EF6F505BC.quest_desc": [
 		"touche glacée qui ralentit"
 	]
-	"quest.586DC5B5F31A1A3D.title": "Revenant — Au choix"
-	"quest.586DC5B5F31A1A3D.quest_desc": [
+	"task.3B0237EC866F483F.title": "Au choix"
+	"quest.6AD72A9FF4878DA7.title": "Au choix"
+	"quest.6AD72A9FF4878DA7.quest_desc": [
 		"Liche (sorts +20 %, immortel une fois par jour) ou Chevalier de la mort (+6 cœurs, vol de vie +10 %)"
 	]
-	"quest.9E8C178E24AD5938.title": "Sang de dragon"
-	"quest.9E8C178E24AD5938.quest_desc": [
-		"Tu as choisi : Sang de dragon. Cette ligne ne suit que toi."
+	"chapter.64CA9A130382AB80.title": "Sang de dragon"
+	"task.5FF3A5E9679E0F4F.title": "Sang de dragon"
+	"quest.70F338E5A3DB0737.title": "Sang de dragon"
+	"quest.70F338E5A3DB0737.quest_desc": [
+		"Ton origine : Sang de dragon. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.89A448EE38E4F75F.title": "Sang de dragon — Draconide"
-	"quest.89A448EE38E4F75F.quest_desc": [
-		"écailles, +3 armure"
+	"task.0919F583FBF482B6.title": "Draconide"
+	"quest.7A0F792D8CD75D4E.title": "Draconide"
+	"quest.7A0F792D8CD75D4E.quest_desc": [
+		"écailles, +3 armure, les ailes poussent : saute en l'air et tu voles comme avec des élytres"
 	]
-	"quest.DDCE942617D2704A.title": "Sang de dragon — Griffes"
-	"quest.DDCE942617D2704A.quest_desc": [
+	"task.4055142D2CAE675B.title": "Griffes"
+	"quest.000771283ED5CDDF.title": "Griffes"
+	"quest.000771283ED5CDDF.quest_desc": [
 		"dégâts à mains nues +50 %"
 	]
-	"quest.6F9D73B9C6A19FBA.title": "Sang de dragon — Cornes"
-	"quest.6F9D73B9C6A19FBA.quest_desc": [
+	"task.22732ABE83CE3F73.title": "Cornes"
+	"quest.1DE0A1A106A9DB98.title": "Cornes"
+	"quest.1DE0A1A106A9DB98.quest_desc": [
 		"les cornes poussent, +1 armure"
 	]
-	"quest.C0C4F42436B7E399.title": "Sang de dragon — Demi-dragon"
-	"quest.C0C4F42436B7E399.quest_desc": [
-		"ailes pour planer, souffle plus long"
+	"task.124CB51D47741C5B.title": "Demi-dragon"
+	"quest.68CF38483D218E20.title": "Demi-dragon"
+	"quest.68CF38483D218E20.quest_desc": [
+		"en vol, saute pour un coup d'ailes qui te fait remonter ; souffle plus long"
 	]
-	"quest.E8CFF8A1BF54E360.title": "Sang de dragon — Dragon"
-	"quest.E8CFF8A1BF54E360.quest_desc": [
-		"vol libre, immunisé au feu, faiblesse supprimée"
+	"task.453968AE6625CBA0.title": "Dragon"
+	"quest.7C380F2F8A69462A.title": "Dragon"
+	"quest.7C380F2F8A69462A.quest_desc": [
+		"vol sans limite (garde saut appuyé en vol), immunisé au feu, faiblesse supprimée"
 	]
-	"quest.6D7939142190D6A1.title": "Satyre"
-	"quest.6D7939142190D6A1.quest_desc": [
-		"Tu as choisi : Satyre. Cette ligne ne suit que toi."
+	"chapter.792DBC839A0CA6B2.title": "Satyre"
+	"task.4B5FE5299F49CA62.title": "Satyre"
+	"quest.38C59F32F8FE2AF9.title": "Satyre"
+	"quest.38C59F32F8FE2AF9.quest_desc": [
+		"Ton origine : Satyre. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.05A1BC247B3CB6E8.title": "Satyre — Satyre musicien"
-	"quest.05A1BC247B3CB6E8.quest_desc": [
+	"task.180D836335C5DE8B.title": "Satyre musicien"
+	"quest.06A888BC45597069.title": "Satyre musicien"
+	"quest.06A888BC45597069.quest_desc": [
 		"mélodies sans instrument"
 	]
-	"quest.CD5E7C98C3415F64.title": "Satyre — Faune"
-	"quest.CD5E7C98C3415F64.quest_desc": [
+	"task.7B234176D6C3F411.title": "Faune"
+	"quest.3024A0385A823BCB.title": "Faune"
+	"quest.3024A0385A823BCB.quest_desc": [
 		"les animaux le suivent"
 	]
-	"quest.A936917BE472CD75.title": "Satyre — Pan"
-	"quest.A936917BE472CD75.quest_desc": [
+	"task.29A6D41264ADD725.title": "Pan"
+	"quest.1A2C3A84A2978170.title": "Pan"
+	"quest.1A2C3A84A2978170.quest_desc": [
 		"sa flûte fait fuir tous les mobs"
 	]
-	"quest.FFCDCDD3D15F8C98.title": "Shulk"
-	"quest.FFCDCDD3D15F8C98.quest_desc": [
-		"Tu as choisi : Shulk. Cette ligne ne suit que toi."
+	"chapter.527848EFBFE0E80F.title": "Shulk"
+	"task.7FBC17798C3A5DD1.title": "Shulk"
+	"quest.295CC728B6B0E5F7.title": "Shulk"
+	"quest.295CC728B6B0E5F7.quest_desc": [
+		"Ton origine : Shulk. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.895082EF20D27255.title": "Shulk — Gardien de l'End"
-	"quest.895082EF20D27255.quest_desc": [
+	"task.2B177A8AFF91D129.title": "Gardien de l'End"
+	"quest.494DC3BFD7877CC6.title": "Gardien de l'End"
+	"quest.494DC3BFD7877CC6.quest_desc": [
 		"18 cases en plus"
 	]
-	"quest.59CBA2AF9E83FBD5.title": "Shulk — Shulker ancien"
-	"quest.59CBA2AF9E83FBD5.quest_desc": [
+	"task.2ED3CBD1FABF2CDC.title": "Shulker ancien"
+	"quest.3E21DF60A9C8A578.title": "Shulker ancien"
+	"quest.3E21DF60A9C8A578.quest_desc": [
 		"tire des projectiles de lévitation"
 	]
-	"quest.AC1B0A2A8E37466E.title": "Shulk — Forteresse vivante"
-	"quest.AC1B0A2A8E37466E.quest_desc": [
+	"task.275AB9A4EC307195.title": "Forteresse vivante"
+	"quest.509CC999EA8C90FE.title": "Forteresse vivante"
+	"quest.509CC999EA8C90FE.quest_desc": [
 		"armure +8, mange moins"
 	]
-	"quest.494879041B583000.title": "Sirène"
-	"quest.494879041B583000.quest_desc": [
-		"Tu as choisi : Sirène. Cette ligne ne suit que toi."
+	"chapter.72ED8A63278785B2.title": "Sirène"
+	"task.5C76F4C0C2F56474.title": "Sirène"
+	"quest.598E8E805FCE00D6.title": "Sirène"
+	"quest.598E8E805FCE00D6.quest_desc": [
+		"Ton origine : Sirène. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.40AED9BCFBC3BC00.title": "Sirène — Sirène envoûtante"
-	"quest.40AED9BCFBC3BC00.quest_desc": [
+	"task.26A362D7BE42C504.title": "Sirène envoûtante"
+	"quest.0F90EE8833A0A660.title": "Sirène envoûtante"
+	"quest.0F90EE8833A0A660.quest_desc": [
 		"le chant immobilise"
 	]
-	"quest.6AB5FEDF8FD2A875.title": "Sirène — Reine des sirènes"
-	"quest.6AB5FEDF8FD2A875.quest_desc": [
+	"task.413DC42B52BACA1F.title": "Reine des sirènes"
+	"quest.13442A4EDF5411E4.title": "Reine des sirènes"
+	"quest.13442A4EDF5411E4.quest_desc": [
 		"les gardiens sont neutres"
 	]
-	"quest.FA4B6DFCE6065A37.title": "Sirène — Voix des océans"
-	"quest.FA4B6DFCE6065A37.quest_desc": [
+	"task.531B16AED84D001B.title": "Voix des océans"
+	"quest.70778CC60C1369D1.title": "Voix des océans"
+	"quest.70778CC60C1369D1.quest_desc": [
 		"le chant soigne les alliés"
 	]
-	"quest.169FFEFA14E160D7.title": "Slime"
-	"quest.169FFEFA14E160D7.quest_desc": [
-		"Tu as choisi : Slime. Cette ligne ne suit que toi."
+	"chapter.120EA6E08B3BC4D1.title": "Slime"
+	"task.08812D419A65D8B1.title": "Slime"
+	"quest.36B6ECF12D97CF49.title": "Slime"
+	"quest.36B6ECF12D97CF49.quest_desc": [
+		"Ton origine : Slime. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.564A4214AF6D812D.title": "Slime — Goutte"
-	"quest.564A4214AF6D812D.quest_desc": [
+	"task.3F2253E2941D36ED.title": "Goutte"
+	"quest.6BA58F47D0FAD999.title": "Goutte"
+	"quest.6BA58F47D0FAD999.quest_desc": [
 		"petite forme gélatineuse, rebondit sur les chutes"
 	]
-	"quest.1DB2DC92D17592F2.title": "Slime — Slime majeur"
-	"quest.1DB2DC92D17592F2.quest_desc": [
+	"task.4638C615D9B8BB65.title": "Slime majeur"
+	"quest.000FF5506E6038AC.title": "Slime majeur"
+	"quest.000FF5506E6038AC.quest_desc": [
 		"+4 cœurs, absorbe 2 effets"
 	]
-	"quest.71C5F2415EACBDE3.title": "Slime — Slime magique"
-	"quest.71C5F2415EACBDE3.quest_desc": [
+	"task.040CCE8A467E7C10.title": "Slime magique"
+	"quest.03AD26D851324A76.title": "Slime magique"
+	"quest.03AD26D851324A76.quest_desc": [
 		"copie un passif d'un mob vaincu"
 	]
-	"quest.F8F8051F22E22FDD.title": "Slime — Gelée vivante"
-	"quest.F8F8051F22E22FDD.quest_desc": [
+	"task.1C033D02D9CCA712.title": "Gelée vivante"
+	"quest.6FB912C9B5C38662.title": "Gelée vivante"
+	"quest.6FB912C9B5C38662.quest_desc": [
 		"la gelée se dresse en silhouette, +2 cœurs"
 	]
-	"quest.B485A3AE609A63A2.title": "Slime — Slime primordial"
-	"quest.B485A3AE609A63A2.quest_desc": [
+	"task.0DC875030E490271.title": "Slime primordial"
+	"quest.3103EC909CC4EE77.title": "Slime primordial"
+	"quest.3103EC909CC4EE77.quest_desc": [
 		"garde 3 capacités copiées, forme humaine, faiblesses supprimées"
 	]
-	"quest.4AC44C8E00C9F73B.title": "Squelette"
-	"quest.4AC44C8E00C9F73B.quest_desc": [
-		"Tu as choisi : Squelette. Cette ligne ne suit que toi."
+	"chapter.407FB09A8F8EFAD1.title": "Squelette"
+	"task.72D566A660E7911B.title": "Squelette"
+	"quest.72D3C59CBD389DAE.title": "Squelette"
+	"quest.72D3C59CBD389DAE.quest_desc": [
+		"Ton origine : Squelette. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.697D4D88D43D0D95.title": "Squelette — Squelette guerrier"
-	"quest.697D4D88D43D0D95.quest_desc": [
+	"task.5A91BC9D84EDE58C.title": "Squelette guerrier"
+	"quest.5058EAFA334603F2.title": "Squelette guerrier"
+	"quest.5058EAFA334603F2.quest_desc": [
 		"+4 cœurs"
 	]
-	"quest.4279AFEE9BF5815E.title": "Squelette — Chevalier squelette"
-	"quest.4279AFEE9BF5815E.quest_desc": [
+	"task.1C026F68F8F54A97.title": "Chevalier squelette"
+	"quest.61B94E3D61F13D5F.title": "Chevalier squelette"
+	"quest.61B94E3D61F13D5F.quest_desc": [
 		"armure noire, +4 armure"
 	]
-	"quest.84AACB541F7F82C3.title": "Squelette — Roi squelette"
-	"quest.84AACB541F7F82C3.quest_desc": [
+	"task.09E2125BF5793E94.title": "Roi squelette"
+	"quest.277D0ABBA93B1D87.title": "Roi squelette"
+	"quest.277D0ABBA93B1D87.quest_desc": [
 		"les morts-vivants proches deviennent alliés"
 	]
-	"quest.BE0C60279AD78063.title": "Tortle"
-	"quest.BE0C60279AD78063.quest_desc": [
-		"Tu as choisi : Tortle. Cette ligne ne suit que toi."
+	"chapter.4EFBE4CE916F1030.title": "Tortle"
+	"task.32D4E91EB3282BD5.title": "Tortle"
+	"quest.1035992AD5CA79E6.title": "Tortle"
+	"quest.1035992AD5CA79E6.quest_desc": [
+		"Ton origine : Tortle. Joue pour la faire monter : elle s'éveille par étapes."
 	]
-	"quest.5510C5E9D310DE09.title": "Tortle — Tortle robuste"
-	"quest.5510C5E9D310DE09.quest_desc": [
+	"task.257D530C1285DD04.title": "Tortle robuste"
+	"quest.05C828656CFCA240.title": "Tortle robuste"
+	"quest.05C828656CFCA240.quest_desc": [
 		"se cache dans sa carapace"
 	]
-	"quest.161918B4BCD78F6D.title": "Tortle — Tortle ancien"
-	"quest.161918B4BCD78F6D.quest_desc": [
+	"task.64BCFF352CDA2928.title": "Tortle ancien"
+	"quest.3B5903B24EEB3B88.title": "Tortle ancien"
+	"quest.3B5903B24EEB3B88.quest_desc": [
 		"vitesse normale"
 	]
-	"quest.947796A57FB39DE8.title": "Tortle — Tortue-monde"
-	"quest.947796A57FB39DE8.quest_desc": [
+	"task.70738B8DD7188469.title": "Tortue-monde"
+	"quest.7DBDD179460E1C06.title": "Tortue-monde"
+	"quest.7DBDD179460E1C06.quest_desc": [
 		"la carapace protège les alliés derrière"
 	]
-	"chapter.9D1495B5A70E9A30.title": "Iron's Spellbooks"
-	"quest.F291422B01FF887F.title": "La table d'inscription"
-	"quest.F291422B01FF887F.quest_desc": [
+	"chapter_group.4273094694ED1483.title": "Les mods"
+	"chapter.1D1495B5A70E9A30.title": "Iron's Spellbooks"
+	"quest.7291422B01FF887F.title": "La table d'inscription"
+	"quest.7291422B01FF887F.quest_desc": [
 		"Là où les parchemins deviennent des sorts dans ton livre."
 	]
 	"quest.6B6F036728C29151.title": "Essence arcanique"
@@ -1973,46 +2849,21 @@
 	"quest.009E0BD0CF793E39.quest_desc": [
 		"Le livre de fer : plus de cases, plus de sorts."
 	]
-	"quest.C79350BE38B00487.title": "L'enclume arcanique"
-	"quest.C79350BE38B00487.quest_desc": [
+	"quest.479350BE38B00487.title": "L'enclume arcanique"
+	"quest.479350BE38B00487.quest_desc": [
 		"Améliore tes sorts et tes équipements."
 	]
-	"quest.AFDEDD8133CFFDAF.title": "Livre d'or"
-	"quest.AFDEDD8133CFFDAF.quest_desc": [
+	"quest.2FDEDD8133CFFDAF.title": "Livre d'or"
+	"quest.2FDEDD8133CFFDAF.quest_desc": [
 		"Pour ceux qui vivent de la magie."
 	]
-	"chapter.1EB88CFBEC6F777D.title": "Ars Nouveau"
-	"quest.DEBE57B88A472356.title": "Livre du novice"
-	"quest.DEBE57B88A472356.quest_desc": [
-		"Ars se joue en composant tes propres sorts."
-	]
-	"quest.87826FF0F1A58438.title": "La Source"
-	"quest.87826FF0F1A58438.quest_desc": [
-		"Gemmes de source : l'énergie de tout le mod."
-	]
-	"quest.286EDB9387713CAB.title": "Table du scribe"
-	"quest.286EDB9387713CAB.quest_desc": [
-		"Pour écrire tes glyphes."
-	]
-	"quest.688008ED89BCAA81.title": "Chambre d'imprégnation"
-	"quest.688008ED89BCAA81.quest_desc": [
-		"Transforme les objets avec la source."
-	]
-	"quest.CDE1FA93BC85A0E0.title": "Livre d'apprenti"
-	"quest.CDE1FA93BC85A0E0.quest_desc": [
-		"Plus de glyphes, sorts plus longs."
-	]
-	"quest.B50C5A7018C7B703.title": "Archimage"
-	"quest.B50C5A7018C7B703.quest_desc": [
-		"Le dernier livre."
-	]
 	"chapter.01B3AED06913BBAE.title": "L'Ender's Cataclysm"
-	"quest.F9488A1986F1FC91.title": "Le Harbinger"
-	"quest.F9488A1986F1FC91.quest_desc": [
+	"quest.79488A1986F1FC91.title": "Le Harbinger"
+	"quest.79488A1986F1FC91.quest_desc": [
 		"Une machine de guerre wither. Elle attend sous terre."
 	]
-	"quest.C2537B72038A20A6.title": "Ignis"
-	"quest.C2537B72038A20A6.quest_desc": [
+	"quest.42537B72038A20A6.title": "Ignis"
+	"quest.42537B72038A20A6.quest_desc": [
 		"Le chevalier de feu de la citadelle du Nether."
 	]
 	"quest.53824221AA34E629.title": "La Monstruosité"
@@ -2027,57 +2878,57 @@
 	"quest.51431879E0453D70.quest_desc": [
 		"Forge-toi quelque chose avec leurs restes."
 	]
-	"chapter.E654FD52F0D52365.title": "Twilight Forest"
+	"chapter.6654FD52F0D52365.title": "Twilight Forest"
 	"quest.431FCC33F88E6799.title": "La Naga"
 	"quest.431FCC33F88E6799.quest_desc": [
 		"Le premier gardien de la forêt. Son écaille ouvre la suite."
 	]
-	"quest.DEC6A09C989003C0.title": "La Liche"
-	"quest.DEC6A09C989003C0.quest_desc": [
+	"quest.5EC6A09C989003C0.title": "La Liche"
+	"quest.5EC6A09C989003C0.quest_desc": [
 		"Dans sa tour. Elle se cache derrière des clones."
 	]
 	"quest.0C3DEFC45F7CC076.title": "Le Minoshroom"
 	"quest.0C3DEFC45F7CC076.quest_desc": [
 		"Au fond du labyrinthe des champignons."
 	]
-	"quest.FA0A577E0C056A09.title": "L'Hydre"
-	"quest.FA0A577E0C056A09.quest_desc": [
+	"quest.7A0A577E0C056A09.title": "L'Hydre"
+	"quest.7A0A577E0C056A09.quest_desc": [
 		"Trois têtes, un marais de feu."
 	]
 	"quest.0C015150BE93835C.title": "Les chevaliers fantômes"
 	"quest.0C015150BE93835C.quest_desc": [
 		"Dans la forteresse noire."
 	]
-	"quest.D6F538F5C72DE9EF.title": "Le Yéti alpha"
-	"quest.D6F538F5C72DE9EF.quest_desc": [
+	"quest.56F538F5C72DE9EF.title": "Le Yéti alpha"
+	"quest.56F538F5C72DE9EF.quest_desc": [
 		"Dans sa grotte de glace."
 	]
 	"quest.449C0DDFB1A6C2AD.title": "La Reine des neiges"
 	"quest.449C0DDFB1A6C2AD.quest_desc": [
 		"Au sommet du palais de glace."
 	]
-	"chapter.AB92377EE70CA723.title": "The Aether"
-	"quest.F63D8DD553A66DB2.title": "Bois du ciel"
-	"quest.F63D8DD553A66DB2.quest_desc": [
+	"chapter.2B92377EE70CA723.title": "The Aether"
+	"quest.763D8DD553A66DB2.title": "Bois du ciel"
+	"quest.763D8DD553A66DB2.quest_desc": [
 		"Tout commence avec le skyroot."
 	]
 	"quest.24E73EF5E024CF32.title": "Zanite"
 	"quest.24E73EF5E024CF32.quest_desc": [
 		"Le fer du ciel : plus il s'use, plus il frappe."
 	]
-	"quest.F3649CCE280991C8.title": "Clé de bronze"
-	"quest.F3649CCE280991C8.quest_desc": [
+	"quest.73649CCE280991C8.title": "Clé de bronze"
+	"quest.73649CCE280991C8.quest_desc": [
 		"Le donjon de bronze et son Slider."
 	]
 	"quest.1CCC9435251F46B8.title": "Clé d'argent"
 	"quest.1CCC9435251F46B8.quest_desc": [
 		"Le donjon d'argent et la Valkyrie reine."
 	]
-	"quest.9682477D6E833830.title": "Clé d'or"
-	"quest.9682477D6E833830.quest_desc": [
+	"quest.1682477D6E833830.title": "Clé d'or"
+	"quest.1682477D6E833830.quest_desc": [
 		"Le Roi du Soleil."
 	]
-	"chapter.CFDB4EF5EA2623DE.title": "Profondeurs (Deeper and Darker, Undergarden)"
+	"chapter.4FDB4EF5EA2623DE.title": "Profondeurs (Deeper and Darker, Undergarden)"
 	"quest.330CC5CF4D446FCB.title": "Le catalyseur"
 	"quest.330CC5CF4D446FCB.quest_desc": [
 		"La porte vers l'Undergarden."
@@ -2094,21 +2945,21 @@
 	"quest.616CB636291B95DD.quest_desc": [
 		"Au fond des cités anciennes, il y a pire que le Warden."
 	]
-	"quest.CA65C94E8EFF9846.title": "Cœur des profondeurs"
-	"quest.CA65C94E8EFF9846.quest_desc": [
+	"quest.4A65C94E8EFF9846.title": "Cœur des profondeurs"
+	"quest.4A65C94E8EFF9846.quest_desc": [
 		"Ce qui ouvre l'Otherside."
 	]
-	"chapter.E14E01DD2B0566E2.title": "Farmer's Delight"
-	"quest.DB7BD7F14EF83460.title": "Planche à découper"
-	"quest.DB7BD7F14EF83460.quest_desc": [
+	"chapter.614E01DD2B0566E2.title": "Farmer's Delight"
+	"quest.5B7BD7F14EF83460.title": "Planche à découper"
+	"quest.5B7BD7F14EF83460.quest_desc": [
 		"Découper donne plus que casser."
 	]
-	"quest.C38ECBC8BACF433F.title": "La marmite"
-	"quest.C38ECBC8BACF433F.quest_desc": [
+	"quest.438ECBC8BACF433F.title": "La marmite"
+	"quest.438ECBC8BACF433F.quest_desc": [
 		"Les vrais plats. Avec Destins, ils rendent vie et mana."
 	]
-	"quest.D7EA99A9C58EEE08.title": "Terre riche"
-	"quest.D7EA99A9C58EEE08.quest_desc": [
+	"quest.57EA99A9C58EEE08.title": "Terre riche"
+	"quest.57EA99A9C58EEE08.quest_desc": [
 		"Tout y pousse mieux."
 	]
 	"quest.304CA6E68A9165A3.title": "Un vrai repas"
@@ -2116,29 +2967,29 @@
 		"Ragoût de bœuf : la base."
 	]
 	"chapter.012C3B47ACF69841.title": "Apotheosis"
-	"quest.B77AEBE9ED26788E.title": "Première gemme"
-	"quest.B77AEBE9ED26788E.quest_desc": [
+	"quest.377AEBE9ED26788E.title": "Première gemme"
+	"quest.377AEBE9ED26788E.quest_desc": [
 		"Les gemmes se sertissent dans l'équipement."
 	]
-	"quest.E89E3CBEA744476F.title": "Table de recyclage"
-	"quest.E89E3CBEA744476F.quest_desc": [
+	"quest.689E3CBEA744476F.title": "Table de recyclage"
+	"quest.689E3CBEA744476F.quest_desc": [
 		"Démonte l'équipement inutile en matériaux."
 	]
-	"quest.B13CA9203A448FC5.title": "Table de reforge"
-	"quest.B13CA9203A448FC5.quest_desc": [
+	"quest.313CA9203A448FC5.title": "Table de reforge"
+	"quest.313CA9203A448FC5.quest_desc": [
 		"Retire au sort les affixes d'une arme."
 	]
-	"quest.BD06739AD1364B41.title": "Tailler les gemmes"
-	"quest.BD06739AD1364B41.quest_desc": [
+	"quest.3D06739AD1364B41.title": "Tailler les gemmes"
+	"quest.3D06739AD1364B41.quest_desc": [
 		"Monte tes gemmes en rareté."
 	]
 	"chapter.0DDABD0C266B30A8.title": "Artifacts"
-	"quest.E23B92D77A4EA232.title": "Premier artefact"
-	"quest.E23B92D77A4EA232.quest_desc": [
+	"quest.623B92D77A4EA232.title": "Premier artefact"
+	"quest.623B92D77A4EA232.quest_desc": [
 		"Ils dorment dans les coffres des grottes et des donjons. Certains coffres mordent."
 	]
-	"quest.CC0992E122B62058.title": "Gant de puissance"
-	"quest.CC0992E122B62058.quest_desc": [
+	"quest.4C0992E122B62058.title": "Gant de puissance"
+	"quest.4C0992E122B62058.quest_desc": [
 		"Un coup de poing qui compte."
 	]
 	"quest.46B2C0A4C0FE9559.title": "Cœur de cristal"

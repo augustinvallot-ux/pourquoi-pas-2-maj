@@ -2,15 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_aether"
-	group: ""
-	id: "AB92377EE70CA723"
-	order_index: 7
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "aether:skyroot_planks"
+	}
+	id: "2B92377EE70CA723"
+	order_index: 73
 	quest_links: [ ]
 	quests: [
 		{
-			id: "F63D8DD553A66DB2"
+			id: "763D8DD553A66DB2"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "aether:skyroot_planks"
+			}
 			tasks: [
 				{
 					id: "640AD29820C31762"
@@ -24,7 +32,7 @@
 			]
 			rewards: [
 				{
-					id: "EA6C872C9E056C5F"
+					id: "6A6C872C9E056C5F"
 					type: "command"
 					command: "/destins xp add {p} 100"
 					elevate_perms: true
@@ -37,8 +45,12 @@
 			x: 2.0d
 			y: 0.8d
 			dependencies: [
-				"F63D8DD553A66DB2"
+				"763D8DD553A66DB2"
 			]
+			icon: {
+				count: 1
+				id: "aether:zanite_gemstone"
+			}
 			tasks: [
 				{
 					id: "45FE88DA1017077F"
@@ -61,15 +73,19 @@
 			]
 		}
 		{
-			id: "F3649CCE280991C8"
+			id: "73649CCE280991C8"
 			x: 4.0d
 			y: 0.0d
 			dependencies: [
 				"24E73EF5E024CF32"
 			]
+			icon: {
+				count: 1
+				id: "aether:bronze_dungeon_key"
+			}
 			tasks: [
 				{
-					id: "D26219FBB00C252F"
+					id: "526219FBB00C252F"
 					type: "item"
 					item: {
 						count: 1
@@ -93,8 +109,12 @@
 			x: 6.0d
 			y: 0.8d
 			dependencies: [
-				"F3649CCE280991C8"
+				"73649CCE280991C8"
 			]
+			icon: {
+				count: 1
+				id: "aether:silver_dungeon_key"
+			}
 			tasks: [
 				{
 					id: "3A9434434038C641"
@@ -117,12 +137,16 @@
 			]
 		}
 		{
-			id: "9682477D6E833830"
+			id: "1682477D6E833830"
 			x: 8.0d
 			y: 0.0d
 			dependencies: [
 				"1CCC9435251F46B8"
 			]
+			icon: {
+				count: 1
+				id: "aether:gold_dungeon_key"
+			}
 			tasks: [
 				{
 					id: "186CD3D8C7A8F8F9"
@@ -136,7 +160,7 @@
 			]
 			rewards: [
 				{
-					id: "D80D3D69D8AD587D"
+					id: "580D3D69D8AD587D"
 					type: "command"
 					command: "/destins xp add {p} 3000"
 					elevate_perms: true

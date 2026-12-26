@@ -2,15 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_twilight"
-	group: ""
-	id: "E654FD52F0D52365"
-	order_index: 6
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "minecraft:wither_skeleton_skull"
+	}
+	id: "6654FD52F0D52365"
+	order_index: 72
 	quest_links: [ ]
 	quests: [
 		{
 			id: "431FCC33F88E6799"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
 					id: "19B02BA17FEDDF41"
@@ -21,7 +29,7 @@
 			]
 			rewards: [
 				{
-					id: "EAB0EC8B348B71EF"
+					id: "6AB0EC8B348B71EF"
 					type: "command"
 					command: "/destins xp add {p} 800"
 					elevate_perms: true
@@ -30,12 +38,16 @@
 			]
 		}
 		{
-			id: "DEC6A09C989003C0"
+			id: "5EC6A09C989003C0"
 			x: 2.0d
 			y: 0.8d
 			dependencies: [
 				"431FCC33F88E6799"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
 					id: "03D8FA639528254C"
@@ -59,11 +71,15 @@
 			x: 4.0d
 			y: 0.0d
 			dependencies: [
-				"DEC6A09C989003C0"
+				"5EC6A09C989003C0"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
-					id: "B18D77796743D9F6"
+					id: "318D77796743D9F6"
 					type: "kill"
 					entity: "twilightforest:minoshroom"
 					value: 1L
@@ -80,15 +96,19 @@
 			]
 		}
 		{
-			id: "FA0A577E0C056A09"
+			id: "7A0A577E0C056A09"
 			x: 6.0d
 			y: 0.8d
 			dependencies: [
 				"0C3DEFC45F7CC076"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
-					id: "DDABF4963983C61C"
+					id: "5DABF4963983C61C"
 					type: "kill"
 					entity: "twilightforest:hydra"
 					value: 1L
@@ -116,11 +136,15 @@
 			x: 8.0d
 			y: 0.0d
 			dependencies: [
-				"FA0A577E0C056A09"
+				"7A0A577E0C056A09"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
-					id: "A63EC73A7660EE5E"
+					id: "263EC73A7660EE5E"
 					type: "kill"
 					entity: "twilightforest:knight_phantom"
 					value: 6L
@@ -137,12 +161,16 @@
 			]
 		}
 		{
-			id: "D6F538F5C72DE9EF"
+			id: "56F538F5C72DE9EF"
 			x: 10.0d
 			y: 0.8d
 			dependencies: [
 				"0C015150BE93835C"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
 					id: "2F35832E3905CB51"
@@ -153,7 +181,7 @@
 			]
 			rewards: [
 				{
-					id: "C55C40268FF9A467"
+					id: "455C40268FF9A467"
 					type: "command"
 					command: "/destins xp add {p} 2000"
 					elevate_perms: true
@@ -166,11 +194,15 @@
 			x: 12.0d
 			y: 0.0d
 			dependencies: [
-				"D6F538F5C72DE9EF"
+				"56F538F5C72DE9EF"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
-					id: "9C467374974DBC31"
+					id: "1C467374974DBC31"
 					type: "kill"
 					entity: "twilightforest:snow_queen"
 					value: 1L
@@ -178,14 +210,14 @@
 			]
 			rewards: [
 				{
-					id: "E88A4387072F8A3B"
+					id: "688A4387072F8A3B"
 					type: "command"
 					command: "/destins xp add {p} 3000"
 					elevate_perms: true
 					silent: true
 				}
 				{
-					id: "CAB56C1E9F85FAAC"
+					id: "4AB56C1E9F85FAAC"
 					type: "command"
 					command: "/destins bonusperso {p} 2 30"
 					elevate_perms: true

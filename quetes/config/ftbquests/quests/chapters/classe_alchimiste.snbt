@@ -1,0 +1,377 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classe_alchimiste"
+	group: "2216134EFF8D9151"
+	icon: {
+		count: 1
+		id: "minecraft:brewing_stand"
+	}
+	id: "43B1C117873AD4F9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1892BEB08BEA77EB"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:brewing_stand"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "6DCDF8F92E6D1C74"
+					type: "gamestage"
+					stage: "destins:classe_alchimiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3C1B4E2CDF230CC8"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5F0B779EF3A17ECF"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"1892BEB08BEA77EB"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "2AB3FA6EF85204E7"
+					type: "gamestage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7C04B0873C05DEDC"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1534F5D69DDEFD6F"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"5F0B779EF3A17ECF"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "62031B6EE11FEBA8"
+					type: "gamestage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "718A92E29AC92B4D"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7CD228450B1321B1"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"1534F5D69DDEFD6F"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "63F9B0B8AE2FF6CB"
+					type: "gamestage"
+					stage: "destins:prestige_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "514436B658877A82"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3CF1608415A06F5F"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"7CD228450B1321B1"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "67A6C267C7E21967"
+					type: "gamestage"
+					stage: "destins:prestige_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0877BDA60F2C5CE9"
+					type: "command"
+					command: "/destins xp add {p} 5000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "161FB9F7F949A514"
+			x: 10.0d
+			y: 0.0d
+			dependencies: [
+				"3CF1608415A06F5F"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "7EA1B2744C1FEF9C"
+					type: "gamestage"
+					stage: "destins:prestige_4"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3A1DF145D6271650"
+					type: "command"
+					command: "/destins xp add {p} 8000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2DE296FF76F8E748"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"5F0B779EF3A17ECF"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "193E77C0A1363DC0"
+					type: "gamestage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "69C8A2DDDB5B0559"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "53F24BE8F7678E44"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"5F0B779EF3A17ECF"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "2F3867FB9C2F1FDF"
+					type: "gamestage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "106986CDE57B9099"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "132CD7F98508968D"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"5F0B779EF3A17ECF"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "5CF7A803278C3CB9"
+					type: "gamestage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5113F7B5EE564F14"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "5B73C7D1931916A2"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"1534F5D69DDEFD6F"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:brewing_stand"
+			}
+			tasks: [
+				{
+					id: "665F749617D5546C"
+					type: "gamestage"
+					stage: "destins:specialisation_herboriste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "59A613275C94ACF1"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1C49196C858DD38B"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"1534F5D69DDEFD6F"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:brewing_stand"
+			}
+			tasks: [
+				{
+					id: "0DA6733112383B8C"
+					type: "gamestage"
+					stage: "destins:specialisation_empoisonneur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "544547461B015111"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "11C6E8D2B2468CCE"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"1534F5D69DDEFD6F"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:brewing_stand"
+			}
+			tasks: [
+				{
+					id: "7FC291150E40FBA3"
+					type: "gamestage"
+					stage: "destins:specialisation_transmutateur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "621A2188FFAC7FA1"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

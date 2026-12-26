@@ -1,0 +1,13 @@
+name = "Ore Veinminer Enchantment"
+filename = "ore-veinminer-enchant-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b14d74bb2a035b9acf2cb4706c72831456872b7b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7312092
+project-id = 1401208

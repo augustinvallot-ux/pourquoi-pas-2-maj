@@ -1,0 +1,13 @@
+name = "Better Multiplayer Sleep"
+filename = "BetterMultiplayerSleep 1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa157e88dd7b16a53bb072382a09fb2abfb1b9e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7742758
+project-id = 1423693

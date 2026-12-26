@@ -2,7 +2,7 @@
 	version: 13
 	default_quest_shape: "circle"
 	default_reward_team: false
-	default_autoclaim_rewards: "disabled"
+	default_autoclaim_rewards: "enabled"
 	emergency_items_cooldown: 300
 	drop_loot_crates: false
 	pause_game: false

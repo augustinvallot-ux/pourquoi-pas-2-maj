@@ -1,0 +1,134 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "origine_elfe_noir"
+	group: "1F85617E076BCC4A"
+	icon: {
+		count: 1
+		id: "minecraft:player_head"
+	}
+	id: "354BB5E75B8CCE43"
+	order_index: 38
+	quest_links: [ ]
+	quests: [
+		{
+			id: "256249DC7067475A"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:player_head"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "2183EBB81CB66307"
+					type: "gamestage"
+					stage: "destins:origine_elfe_noir"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5F7B07D7D382AAF8"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "46E56C0A8C275433"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"256249DC7067475A"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			tasks: [
+				{
+					id: "218F38EC529AF880"
+					type: "gamestage"
+					stage: "destins:eveil_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1CCD504BE2F780F7"
+					type: "command"
+					command: "/destins xp add {p} 200"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4D4A7FCCCB69901B"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"46E56C0A8C275433"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			tasks: [
+				{
+					id: "1766B9A50794A645"
+					type: "gamestage"
+					stage: "destins:eveil_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4A0CA63E7AF9A234"
+					type: "command"
+					command: "/destins xp add {p} 400"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "000A59837A70CA91"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"4D4A7FCCCB69901B"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			tasks: [
+				{
+					id: "1053FA5DB9B689E3"
+					type: "gamestage"
+					stage: "destins:eveil_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "548863711C3385E4"
+					type: "command"
+					command: "/destins xp add {p} 600"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

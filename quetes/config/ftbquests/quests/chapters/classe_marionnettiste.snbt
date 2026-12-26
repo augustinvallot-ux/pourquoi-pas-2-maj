@@ -1,0 +1,377 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classe_marionnettiste"
+	group: "2216134EFF8D9151"
+	icon: {
+		count: 1
+		id: "minecraft:armor_stand"
+	}
+	id: "36CC4409FB36639D"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7EE70D2432AD2B69"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:armor_stand"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "5BFCD741CC6305E0"
+					type: "gamestage"
+					stage: "destins:classe_marionnettiste"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5F42B88CE8670B20"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2BD76CAB04021C8A"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"7EE70D2432AD2B69"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "4CB4061CEC0A3D54"
+					type: "gamestage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "37A98E6F993FEB7A"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6A36F0909B45A2FA"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"2BD76CAB04021C8A"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "5C7F0E38FD544EB5"
+					type: "gamestage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "674D3E4F6EFB943A"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2AC51A170FAC6784"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"6A36F0909B45A2FA"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "6EF8D053EA1EBB79"
+					type: "gamestage"
+					stage: "destins:prestige_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "146EF0775FE7BD88"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6907E4BB0CD6F649"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"2AC51A170FAC6784"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "649AB5226B3E5F7F"
+					type: "gamestage"
+					stage: "destins:prestige_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6B049F3D9E0334E4"
+					type: "command"
+					command: "/destins xp add {p} 5000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7ADFF32B5DD652B9"
+			x: 10.0d
+			y: 0.0d
+			dependencies: [
+				"6907E4BB0CD6F649"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "0A9DE03BE8FB1DEF"
+					type: "gamestage"
+					stage: "destins:prestige_4"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3A75D8FB0DC81769"
+					type: "command"
+					command: "/destins xp add {p} 8000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "746F2DE79C0C5A8D"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"2BD76CAB04021C8A"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "65CF1B10E169AEEA"
+					type: "gamestage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "06941B5BDD42133C"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "700EF2EFCA653B15"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"2BD76CAB04021C8A"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "2264A9D97EB5DE3C"
+					type: "gamestage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1D6DEA7505D7DB09"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4EBE0AF3DD6397E5"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"2BD76CAB04021C8A"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "25368916CA6F2E80"
+					type: "gamestage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "34772A5EF3707E34"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0AC808C3F27802CA"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"6A36F0909B45A2FA"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:armor_stand"
+			}
+			tasks: [
+				{
+					id: "1D7C382A7DFD1437"
+					type: "gamestage"
+					stage: "destins:specialisation_maitre_des_golems"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "166F04FF4B3E7BBE"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7FF43E43540D0836"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"6A36F0909B45A2FA"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:armor_stand"
+			}
+			tasks: [
+				{
+					id: "4E040E4674A53E73"
+					type: "gamestage"
+					stage: "destins:specialisation_ventriloque"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7AFD0A8F58C81D6F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2CEFC1833B2C97B6"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"6A36F0909B45A2FA"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:armor_stand"
+			}
+			tasks: [
+				{
+					id: "58580538C2F40D5B"
+					type: "gamestage"
+					stage: "destins:specialisation_chirurgien_des_ames"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "16AD625CD506C4D1"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

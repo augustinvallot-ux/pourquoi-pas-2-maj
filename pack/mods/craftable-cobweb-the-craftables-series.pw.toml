@@ -1,0 +1,13 @@
+name = "Craftable Cobweb - The Craftables Series"
+filename = "Craftable Cobweb (1.21.1).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "33308e31f569601ae134a50479a8c1245cb68d17"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5991177
+project-id = 866168

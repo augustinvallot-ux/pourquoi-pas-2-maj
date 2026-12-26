@@ -1,0 +1,377 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classe_cuisinier"
+	group: "2216134EFF8D9151"
+	icon: {
+		count: 1
+		id: "minecraft:cooked_beef"
+	}
+	id: "6AAFDDAA46C257D9"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2C19AA7B883F4B3E"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "67879711A398C429"
+					type: "gamestage"
+					stage: "destins:classe_cuisinier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7F78A708750FA3D5"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "023D3DA28E772709"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"2C19AA7B883F4B3E"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "57493482B7F3FF99"
+					type: "gamestage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2BC43570CA115AF2"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "394DB91F58E26903"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"023D3DA28E772709"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "4201389FA2FA6B41"
+					type: "gamestage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "45F56AFB6D632CCC"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1F81BD1A06839FC7"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"394DB91F58E26903"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "179C777066FA3E9A"
+					type: "gamestage"
+					stage: "destins:prestige_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3FCD2E2D3E8146F7"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3EFEF1A3DB4A97F9"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"1F81BD1A06839FC7"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "1E8F7D5AA9D881F4"
+					type: "gamestage"
+					stage: "destins:prestige_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "22F2C83A12E4822D"
+					type: "command"
+					command: "/destins xp add {p} 5000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1967246181632C8C"
+			x: 10.0d
+			y: 0.0d
+			dependencies: [
+				"3EFEF1A3DB4A97F9"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "248479E4FCE62EA5"
+					type: "gamestage"
+					stage: "destins:prestige_4"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4A7BD558A47163CB"
+					type: "command"
+					command: "/destins xp add {p} 8000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "78F8AB8CA9B9E551"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"023D3DA28E772709"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "2BF95B7B218FDA00"
+					type: "gamestage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "63F8E719DF449810"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4329FEAD7FF15234"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"023D3DA28E772709"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "1C5E9EBB120EFCAC"
+					type: "gamestage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "397DA3EA643F1B53"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2DCF3B34D8111F3A"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"023D3DA28E772709"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "4352FDAAAA744C75"
+					type: "gamestage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "013656A816CCF43F"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0851CA8C42E5D2BB"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"394DB91F58E26903"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			tasks: [
+				{
+					id: "10ACDD8CAA234A8C"
+					type: "gamestage"
+					stage: "destins:specialisation_chef_de_guerre"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6AE276A809ED656C"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0A1676A0ABE9A1A5"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"394DB91F58E26903"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			tasks: [
+				{
+					id: "000367F4133F4B7C"
+					type: "gamestage"
+					stage: "destins:specialisation_patissier"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1394A08D73D587D5"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "549C73E3AD24BEEB"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"394DB91F58E26903"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			tasks: [
+				{
+					id: "5144E2FFF0A19310"
+					type: "gamestage"
+					stage: "destins:specialisation_chef_des_betes"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6233634BC9581887"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

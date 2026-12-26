@@ -2,18 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_cataclysm"
-	group: ""
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "minecraft:wither_skeleton_skull"
+	}
 	id: "01B3AED06913BBAE"
-	order_index: 5
+	order_index: 71
 	quest_links: [ ]
 	quests: [
 		{
-			id: "F9488A1986F1FC91"
+			id: "79488A1986F1FC91"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
-					id: "86AB2BE7C58DE889"
+					id: "06AB2BE7C58DE889"
 					type: "kill"
 					entity: "cataclysm:the_harbinger"
 					value: 1L
@@ -30,12 +38,16 @@
 			]
 		}
 		{
-			id: "C2537B72038A20A6"
+			id: "42537B72038A20A6"
 			x: 2.0d
 			y: 0.8d
 			dependencies: [
-				"F9488A1986F1FC91"
+				"79488A1986F1FC91"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
 					id: "3B4D3336A359002D"
@@ -46,7 +58,7 @@
 			]
 			rewards: [
 				{
-					id: "D7DA7A6617C3376C"
+					id: "57DA7A6617C3376C"
 					type: "command"
 					command: "/destins xp add {p} 3000"
 					elevate_perms: true
@@ -66,8 +78,12 @@
 			x: 4.0d
 			y: 0.0d
 			dependencies: [
-				"C2537B72038A20A6"
+				"42537B72038A20A6"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
 					id: "355699FB77E5F2D6"
@@ -78,7 +94,7 @@
 			]
 			rewards: [
 				{
-					id: "CCC26297756C69A2"
+					id: "4CC26297756C69A2"
 					type: "command"
 					command: "/destins xp add {p} 3000"
 					elevate_perms: true
@@ -93,9 +109,13 @@
 			dependencies: [
 				"53824221AA34E629"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
 			tasks: [
 				{
-					id: "E284C9EC2F82326B"
+					id: "6284C9EC2F82326B"
 					type: "kill"
 					entity: "cataclysm:ender_guardian"
 					value: 1L
@@ -103,7 +123,7 @@
 			]
 			rewards: [
 				{
-					id: "B2DE7BD8B16781D8"
+					id: "32DE7BD8B16781D8"
 					type: "command"
 					command: "/destins xp add {p} 3000"
 					elevate_perms: true
@@ -118,9 +138,13 @@
 			dependencies: [
 				"646131D0C1C800D7"
 			]
+			icon: {
+				count: 1
+				id: "cataclysm:ignitium_ingot"
+			}
 			tasks: [
 				{
-					id: "DCB098CF8F9559BF"
+					id: "5CB098CF8F9559BF"
 					type: "item"
 					item: {
 						count: 1
@@ -140,7 +164,7 @@
 			]
 			rewards: [
 				{
-					id: "8CA954D9FC916322"
+					id: "0CA954D9FC916322"
 					type: "command"
 					command: "/destins bonusperso {p} 2 60"
 					elevate_perms: true

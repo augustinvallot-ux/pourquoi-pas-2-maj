@@ -1,0 +1,377 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classe_chasseur_de_demons"
+	group: "2216134EFF8D9151"
+	icon: {
+		count: 1
+		id: "minecraft:netherite_sword"
+	}
+	id: "7D2C88BB2243F3B6"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7DF747FFA2B840C9"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:netherite_sword"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "150300279ECE5121"
+					type: "gamestage"
+					stage: "destins:classe_chasseur_de_demons"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2A51D95D97E193ED"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "53F8E8B86327715E"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"7DF747FFA2B840C9"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "1E154C70A6F91F3C"
+					type: "gamestage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "74F62F4AF6E94238"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "04DFF689239C6099"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"53F8E8B86327715E"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "75B112BC6F9C0773"
+					type: "gamestage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "68DA4CC61A5ADE01"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "05501620CA837EA0"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"04DFF689239C6099"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "7D9200699D6FA97B"
+					type: "gamestage"
+					stage: "destins:prestige_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2855EB8C0B2F45C4"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "652109F12160A0E7"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"05501620CA837EA0"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "1C95FF32898020AF"
+					type: "gamestage"
+					stage: "destins:prestige_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1EF259FAE5DC137D"
+					type: "command"
+					command: "/destins xp add {p} 5000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3183756682290ABA"
+			x: 10.0d
+			y: 0.0d
+			dependencies: [
+				"652109F12160A0E7"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "66DA45CEF651ACFE"
+					type: "gamestage"
+					stage: "destins:prestige_4"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "25772057E10A74F4"
+					type: "command"
+					command: "/destins xp add {p} 8000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "53F4851F72A8E174"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"53F8E8B86327715E"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "5AFC48D219F5C450"
+					type: "gamestage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6389208A378ECAEB"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "36F339E6247711EA"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"53F8E8B86327715E"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "0B460A606FF11C89"
+					type: "gamestage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "10D167FD83767CF4"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2DBC0B624ECCDEAE"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"53F8E8B86327715E"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "16A9A43DA34DB063"
+					type: "gamestage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "309D47F951FB74D9"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3B9F436C8D79232A"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"04DFF689239C6099"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_sword"
+			}
+			tasks: [
+				{
+					id: "7C2D42C3AE9C7CBF"
+					type: "gamestage"
+					stage: "destins:specialisation_devastation"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "02672429D5ECB987"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "673D061DCF5D4B28"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"04DFF689239C6099"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_sword"
+			}
+			tasks: [
+				{
+					id: "2BACE357AF4C73B4"
+					type: "gamestage"
+					stage: "destins:specialisation_vengeance"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7BD7FF5D87F2FC2E"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "51CBD05BEFEF596B"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"04DFF689239C6099"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_sword"
+			}
+			tasks: [
+				{
+					id: "16C7E59A6A181182"
+					type: "gamestage"
+					stage: "destins:specialisation_souffle"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3DCE6B2210D52879"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

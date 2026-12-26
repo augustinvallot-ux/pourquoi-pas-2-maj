@@ -1,12 +1,12 @@
 name = "Pourquoi pas 2"
 author = "Augustin"
-version = "0.1.0"
+version = "1.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "771589b6d2f62084d77e28ceceffd4bcf066d9dbb4913278cb031fb1b5a15067"
+hash = "6892ba992e5505019ddd0b7452dc106fceebb7caf2c7f6870b40518bd100c809"
 
 [versions]
 minecraft = "1.21.1"

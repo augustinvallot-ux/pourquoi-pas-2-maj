@@ -1,0 +1,13 @@
+name = "Silk Touch Spawner"
+filename = "silk_touch_spawner-neoforge-1.21.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f424cc2e54030316d1c29f79fa4bf621eea5c04c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8806401
+project-id = 1678725

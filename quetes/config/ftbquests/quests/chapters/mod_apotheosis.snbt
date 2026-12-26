@@ -2,15 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_apotheosis"
-	group: ""
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "apotheosis:gem"
+	}
 	id: "012C3B47ACF69841"
-	order_index: 10
+	order_index: 76
 	quest_links: [ ]
 	quests: [
 		{
-			id: "B77AEBE9ED26788E"
+			id: "377AEBE9ED26788E"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "apotheosis:gem"
+			}
 			tasks: [
 				{
 					id: "016BA0FA581B3370"
@@ -34,12 +42,16 @@
 			]
 		}
 		{
-			id: "E89E3CBEA744476F"
+			id: "689E3CBEA744476F"
 			x: 2.0d
 			y: 0.8d
 			dependencies: [
-				"B77AEBE9ED26788E"
+				"377AEBE9ED26788E"
 			]
+			icon: {
+				count: 1
+				id: "apotheosis:salvaging_table"
+			}
 			tasks: [
 				{
 					id: "64C5E7ACC5E81627"
@@ -62,12 +74,16 @@
 			]
 		}
 		{
-			id: "B13CA9203A448FC5"
+			id: "313CA9203A448FC5"
 			x: 4.0d
 			y: 0.0d
 			dependencies: [
-				"E89E3CBEA744476F"
+				"689E3CBEA744476F"
 			]
+			icon: {
+				count: 1
+				id: "apotheosis:reforging_table"
+			}
 			tasks: [
 				{
 					id: "30F753C9919A78D7"
@@ -90,15 +106,19 @@
 			]
 		}
 		{
-			id: "BD06739AD1364B41"
+			id: "3D06739AD1364B41"
 			x: 6.0d
 			y: 0.8d
 			dependencies: [
-				"B13CA9203A448FC5"
+				"313CA9203A448FC5"
 			]
+			icon: {
+				count: 1
+				id: "apotheosis:gem_cutting_table"
+			}
 			tasks: [
 				{
-					id: "E14DE8AB3C5DCDDE"
+					id: "614DE8AB3C5DCDDE"
 					type: "item"
 					item: {
 						count: 1
@@ -109,7 +129,7 @@
 			]
 			rewards: [
 				{
-					id: "FEC194F5C0A80514"
+					id: "7EC194F5C0A80514"
 					type: "command"
 					command: "/destins xp add {p} 1200"
 					elevate_perms: true

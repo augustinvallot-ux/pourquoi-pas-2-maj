@@ -2,15 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_sous_terre"
-	group: ""
-	id: "CFDB4EF5EA2623DE"
-	order_index: 8
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "undergarden:catalyst"
+	}
+	id: "4FDB4EF5EA2623DE"
+	order_index: 74
 	quest_links: [ ]
 	quests: [
 		{
 			id: "330CC5CF4D446FCB"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "undergarden:catalyst"
+			}
 			tasks: [
 				{
 					id: "46C1B9FCB357FCA4"
@@ -39,6 +47,10 @@
 			dependencies: [
 				"330CC5CF4D446FCB"
 			]
+			icon: {
+				count: 1
+				id: "undergarden:cloggrum_ingot"
+			}
 			tasks: [
 				{
 					id: "2B4D3DEF42A644C8"
@@ -67,9 +79,13 @@
 			dependencies: [
 				"4C7C065B80240E20"
 			]
+			icon: {
+				count: 1
+				id: "undergarden:forgotten_ingot"
+			}
 			tasks: [
 				{
-					id: "B3FEA176EE634C66"
+					id: "33FEA176EE634C66"
 					type: "item"
 					item: {
 						count: 1
@@ -80,7 +96,7 @@
 			]
 			rewards: [
 				{
-					id: "E20BD236A60F798E"
+					id: "620BD236A60F798E"
 					type: "command"
 					command: "/destins xp add {p} 1500"
 					elevate_perms: true
@@ -95,9 +111,13 @@
 			dependencies: [
 				"082DD859DA0362C1"
 			]
+			icon: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
 			tasks: [
 				{
-					id: "8CEC48229BAD5126"
+					id: "0CEC48229BAD5126"
 					type: "item"
 					item: {
 						count: 1
@@ -117,12 +137,16 @@
 			]
 		}
 		{
-			id: "CA65C94E8EFF9846"
+			id: "4A65C94E8EFF9846"
 			x: 8.0d
 			y: 0.0d
 			dependencies: [
 				"616CB636291B95DD"
 			]
+			icon: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
 			tasks: [
 				{
 					id: "6B434F86D2E38B17"
@@ -143,7 +167,7 @@
 					silent: true
 				}
 				{
-					id: "F9D0AB8B5BEF5B6D"
+					id: "79D0AB8B5BEF5B6D"
 					type: "command"
 					command: "/destins bonusperso {p} 2 30"
 					elevate_perms: true

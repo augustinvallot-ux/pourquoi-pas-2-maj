@@ -1,0 +1,377 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classe_ensorceleur"
+	group: "2216134EFF8D9151"
+	icon: {
+		count: 1
+		id: "minecraft:enchanted_book"
+	}
+	id: "27A094EA9373255E"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "54EF5B9C0E08E498"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "25FFC82DDDB34449"
+					type: "gamestage"
+					stage: "destins:classe_ensorceleur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7EC457ABF58B5ED1"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "66D09D0A70D7575E"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"54EF5B9C0E08E498"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "2307EAAFFCCDCD4F"
+					type: "gamestage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "4E289E6438C821E8"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2BC7675E30FFD738"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"66D09D0A70D7575E"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "0646903BC966AE54"
+					type: "gamestage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7FA8B8CE4FB46C38"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4B0DF46F2A176C6A"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"2BC7675E30FFD738"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "0E9A9DCA8F9970C0"
+					type: "gamestage"
+					stage: "destins:prestige_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "12F54C61E51814C8"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "08BC3F4E23BA2C4E"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"4B0DF46F2A176C6A"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "22A257C1E1D17EB3"
+					type: "gamestage"
+					stage: "destins:prestige_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5FDDBB85A51390E8"
+					type: "command"
+					command: "/destins xp add {p} 5000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "480623BE35A3E515"
+			x: 10.0d
+			y: 0.0d
+			dependencies: [
+				"08BC3F4E23BA2C4E"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "04CC72F0DDCA7C13"
+					type: "gamestage"
+					stage: "destins:prestige_4"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "68F9317E41355458"
+					type: "command"
+					command: "/destins xp add {p} 8000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "356048FE6816EF28"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"66D09D0A70D7575E"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "048A2BF9E68AA827"
+					type: "gamestage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1B3A2AFAA66F66E3"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6D293A2984437A90"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"66D09D0A70D7575E"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "36A3F07374E21723"
+					type: "gamestage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "72E824920ED94F66"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "694D33CDF5D88892"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"66D09D0A70D7575E"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "7DBDA51575E3EB08"
+					type: "gamestage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "558288FD04CE2856"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0790B3075C91F8FE"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"2BC7675E30FFD738"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			tasks: [
+				{
+					id: "07ECC1A17D27861A"
+					type: "gamestage"
+					stage: "destins:specialisation_lignee_draconique"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3886848F5BD64DAB"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4AABEDB9D18E2A29"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"2BC7675E30FFD738"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			tasks: [
+				{
+					id: "15C15D95ACE7F5EE"
+					type: "gamestage"
+					stage: "destins:specialisation_ame_divine"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1345A3B44AF5205F"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0A6E62CA02037597"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"2BC7675E30FFD738"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			tasks: [
+				{
+					id: "5519283C4EC5ECAC"
+					type: "gamestage"
+					stage: "destins:specialisation_magie_sauvage"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "23F0FC527592A235"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

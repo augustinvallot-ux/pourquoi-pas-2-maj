@@ -1,0 +1,13 @@
+name = "Craftable Enchanted Golden Apple - The Craftables Series"
+filename = "Craftable Enchanted Golden Apple (1.21.1).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e6bb8abba13ae18899f65f95ff8748717306eefc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5991209
+project-id = 789233

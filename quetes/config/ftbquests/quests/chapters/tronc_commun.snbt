@@ -3,6 +3,10 @@
 	default_quest_shape: ""
 	filename: "tronc_commun"
 	group: ""
+	icon: {
+		count: 1
+		id: "minecraft:nether_star"
+	}
 	id: "57C808ED2EDD12B2"
 	order_index: 0
 	quest_links: [ ]
@@ -12,24 +16,22 @@
 			x: 0.0d
 			y: 0.0d
 			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			size: 1.5d
 			tasks: [
 				{
-					id: "F22A0B7DD2882D47"
-					type: "stage"
+					id: "722A0B7DD2882D47"
+					type: "gamestage"
 					stage: "destins:classe"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "8B919BB01FED208E"
-					type: "command"
-					command: "/destins xp add {p} 100"
-					elevate_perms: true
-					silent: true
-				}
-				{
-					id: "E835AC808058DA02"
+					id: "0B919BB01FED208E"
 					type: "item"
 					item: {
 						count: 16
@@ -39,23 +41,118 @@
 			]
 		}
 		{
-			id: "A6C97C0E1D7D892C"
+			id: "26C97C0E1D7D892C"
 			x: 2.0d
-			y: -1.0d
+			y: 0.0d
 			dependencies: [
 				"02EC97EF59FDB3C0"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:player_head"
+			}
 			tasks: [
 				{
 					id: "67335765E8EB6A01"
-					type: "stage"
+					type: "gamestage"
 					stage: "destins:origine"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "8745760E7C248F2C"
+					id: "0745760E7C248F2C"
+					type: "item"
+					item: {
+						count: 16
+						id: "minecraft:torch"
+					}
+				}
+			]
+		}
+		{
+			id: "0A9991FCC0E06AE1"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"26C97C0E1D7D892C"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:blaze_powder"
+			}
+			tasks: [
+				{
+					id: "44F700B3DB0AA31C"
+					type: "gamestage"
+					stage: "destins:competence_lancee"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "5C64A6A20140D62D"
+					type: "command"
+					command: "/destins xp add {p} 50"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6B1BF305EEE6B5A0"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"0A9991FCC0E06AE1"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			tasks: [
+				{
+					id: "58C54343FCB1D477"
+					type: "gamestage"
+					stage: "destins:niveau_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2C71E0255D71F79C"
+					type: "item"
+					item: {
+						count: 8
+						id: "minecraft:cooked_beef"
+					}
+				}
+			]
+		}
+		{
+			id: "202B370D320F9A5A"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"6B1BF305EEE6B5A0"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:oak_sapling"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "3005D585ABE23809"
+					type: "gamestage"
+					stage: "destins:premier_achat"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "72E68B0BE92757D8"
 					type: "command"
 					command: "/destins xp add {p} 100"
 					elevate_perms: true
@@ -64,15 +161,19 @@
 			]
 		}
 		{
-			id: "C7CB88B885F68AC1"
-			x: 2.0d
-			y: 1.0d
+			id: "47CB88B885F68AC1"
+			x: 10.0d
+			y: 0.0d
 			dependencies: [
-				"02EC97EF59FDB3C0"
+				"202B370D320F9A5A"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:iron_pickaxe"
+			}
 			tasks: [
 				{
-					id: "EE05C32DE9C184C9"
+					id: "6E05C32DE9C184C9"
 					type: "item"
 					item: {
 						count: 1
@@ -92,34 +193,82 @@
 			]
 			rewards: [
 				{
-					id: "B48DA1277EB3164E"
+					id: "348DA1277EB3164E"
 					type: "item"
 					item: {
 						count: 32
 						id: "minecraft:torch"
 					}
 				}
+				{
+					id: "4A9DD2B2F1091803"
+					type: "item"
+					item: {
+						count: 8
+						id: "minecraft:iron_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "6D9FC43AB384335A"
+			x: 12.0d
+			y: 0.0d
+			dependencies: [
+				"47CB88B885F68AC1"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:zombie_head"
+			}
+			tasks: [
+				{
+					id: "49F70D0725A0DA2F"
+					type: "gamestage"
+					stage: "destins:chasseur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "160ED907418C9B86"
+					type: "command"
+					command: "/destins xp add {p} 150"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "6218CFC77CC96370"
+					type: "item"
+					item: {
+						count: 32
+						id: "minecraft:arrow"
+					}
+				}
 			]
 		}
 		{
 			id: "04650A1EBDCB5E54"
-			x: 4.0d
+			x: 14.0d
 			y: 0.0d
 			dependencies: [
-				"A6C97C0E1D7D892C"
-				"C7CB88B885F68AC1"
+				"6D9FC43AB384335A"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
 			tasks: [
 				{
 					id: "55591CD5577DAEE0"
-					type: "stage"
+					type: "gamestage"
 					stage: "destins:niveau_5"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "D7FEB8BE22D7756B"
+					id: "57FEB8BE22D7756B"
 					type: "command"
 					command: "/destins xp add {p} 150"
 					elevate_perms: true
@@ -136,16 +285,20 @@
 			]
 		}
 		{
-			id: "CE1417C70A30EF99"
-			x: 6.0d
+			id: "4E1417C70A30EF99"
+			x: 16.0d
 			y: 0.0d
 			dependencies: [
 				"04650A1EBDCB5E54"
 			]
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
 			tasks: [
 				{
 					id: "03E1B2B1204DA9CF"
-					type: "stage"
+					type: "gamestage"
 					stage: "destins:niveau_10"
 					team_stage: false
 				}
@@ -170,11 +323,15 @@
 		}
 		{
 			id: "0057AFE0DBE3E215"
-			x: 6.0d
-			y: 2.0d
+			x: 16.0d
+			y: 3.0d
 			dependencies: [
-				"04650A1EBDCB5E54"
+				"4E1417C70A30EF99"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
 			tasks: [
 				{
 					id: "65D403BE756F60DE"
@@ -188,7 +345,7 @@
 			]
 			rewards: [
 				{
-					id: "A135905E27FCC481"
+					id: "2135905E27FCC481"
 					type: "item"
 					item: {
 						count: 2
@@ -198,23 +355,56 @@
 			]
 		}
 		{
-			id: "407D5EE28E248D0B"
-			x: 8.0d
-			y: -2.0d
+			id: "156F703293DF385C"
+			x: 14.0d
+			y: 3.0d
 			dependencies: [
-				"CE1417C70A30EF99"
+				"0057AFE0DBE3E215"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:cherry_sapling"
+			}
 			tasks: [
 				{
-					id: "BBEA666507FE2583"
-					type: "stage"
+					id: "6CDB04404EAFD7D4"
+					type: "gamestage"
+					stage: "destins:cinq_achats"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "1875C24F2BB690A3"
+					type: "command"
+					command: "/destins xp add {p} 400"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "407D5EE28E248D0B"
+			x: 12.0d
+			y: 3.0d
+			dependencies: [
+				"156F703293DF385C"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			tasks: [
+				{
+					id: "3BEA666507FE2583"
+					type: "gamestage"
 					stage: "destins:explorateur"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "EC71FDF7D4E52AAF"
+					id: "6C71FDF7D4E52AAF"
 					type: "command"
 					command: "/destins xp add {p} 400"
 					elevate_perms: true
@@ -231,16 +421,22 @@
 			]
 		}
 		{
-			id: "97A6573AF8388839"
-			x: 8.0d
-			y: 0.0d
+			id: "17A6573AF8388839"
+			x: 10.0d
+			y: 3.0d
 			dependencies: [
-				"CE1417C70A30EF99"
+				"407D5EE28E248D0B"
 			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
+			size: 1.5d
 			tasks: [
 				{
-					id: "F84A27A45633C7C8"
-					type: "stage"
+					id: "784A27A45633C7C8"
+					type: "gamestage"
 					stage: "destins:premier_boss"
 					team_stage: false
 				}
@@ -264,48 +460,27 @@
 			]
 		}
 		{
-			id: "0913C59C148C11FD"
-			x: 8.0d
-			y: 2.0d
-			dependencies: [
-				"0057AFE0DBE3E215"
-			]
-			tasks: [
-				{
-					id: "F75DB61067D7A545"
-					type: "dimension"
-					dimension: "minecraft:the_nether"
-				}
-			]
-			rewards: [
-				{
-					id: "D737FFF4CA48AB97"
-					type: "item"
-					item: {
-						count: 8
-						id: "minecraft:fire_charge"
-					}
-				}
-			]
-		}
-		{
 			id: "523377B2620B4DD6"
-			x: 10.0d
-			y: 0.0d
+			x: 8.0d
+			y: 3.0d
 			dependencies: [
-				"97A6573AF8388839"
+				"17A6573AF8388839"
 			]
+			icon: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
 			tasks: [
 				{
 					id: "1D700C158F5F243C"
-					type: "stage"
+					type: "gamestage"
 					stage: "destins:niveau_20"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "F6CD9FD61E51D925"
+					id: "76CD9FD61E51D925"
 					type: "command"
 					command: "/destins xp add {p} 800"
 					elevate_perms: true
@@ -314,124 +489,31 @@
 			]
 		}
 		{
-			id: "A9F7A130E2498D2F"
-			x: 12.0d
-			y: 0.0d
+			id: "05E5DA4BA483115C"
+			x: 6.0d
+			y: 3.0d
 			dependencies: [
 				"523377B2620B4DD6"
 			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "B6AB184A9360BD13"
-					type: "stage"
-					stage: "destins:voie"
-					team_stage: false
-				}
-			]
-			rewards: [
-				{
-					id: "18D7D6AE2943B37C"
-					type: "command"
-					command: "/destins xp add {p} 1500"
-					elevate_perms: true
-					silent: true
-				}
-				{
-					id: "8875E72A0FAD21D6"
-					type: "command"
-					command: "/destins bonusperso {p} 2 30"
-					elevate_perms: true
-					silent: true
-				}
-				{
-					id: "BC927700ACDD5155"
-					type: "item"
-					item: {
-						count: 16
-						id: "minecraft:experience_bottle"
-					}
-				}
-			]
-		}
-		{
-			id: "20E35EE3FC10D409"
-			x: 14.0d
-			y: -2.0d
-			dependencies: [
-				"A9F7A130E2498D2F"
-			]
-			tasks: [
-				{
-					id: "F7A299518993E2FA"
-					type: "stage"
-					stage: "destins:cinq_boss"
-					team_stage: false
-				}
-			]
-			rewards: [
-				{
-					id: "142559ACF247559E"
-					type: "command"
-					command: "/destins xp add {p} 2500"
-					elevate_perms: true
-					silent: true
-				}
-				{
-					id: "B1EEA273499DD7AD"
-					type: "command"
-					command: "/destins relique hasard {p}"
-					elevate_perms: true
-					silent: true
-				}
-			]
-		}
-		{
-			id: "8911C6BDA7C51B04"
-			x: 14.0d
-			y: 2.0d
-			dependencies: [
-				"0913C59C148C11FD"
-			]
-			tasks: [
-				{
-					id: "CD23F33D147AB52D"
-					type: "dimension"
-					dimension: "minecraft:the_end"
-				}
-			]
-			rewards: [
-				{
-					id: "6C1DDFB3EBE28353"
-					type: "item"
-					item: {
-						count: 8
-						id: "minecraft:ender_pearl"
-					}
-				}
-			]
-		}
-		{
-			id: "05E5DA4BA483115C"
-			x: 16.0d
-			y: 0.0d
-			dependencies: [
-				"A9F7A130E2498D2F"
-			]
 			shape: "octagon"
+			icon: {
+				count: 1
+				id: "minecraft:beacon"
+			}
+			size: 1.5d
 			tasks: [
 				{
-					id: "AEF7C4FDDAD9EA58"
-					type: "stage"
+					id: "2EF7C4FDDAD9EA58"
+					type: "gamestage"
 					stage: "destins:prestige_1"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "BF8BB3C405ED1DB9"
+					id: "3F8BB3C405ED1DB9"
 					type: "command"
-					command: "/destins xp add {p} 3000"
+					command: "/destins xp add {p} 1500"
 					elevate_perms: true
 					silent: true
 				}
@@ -461,86 +543,118 @@
 			]
 		}
 		{
-			id: "2E79A943144A8235"
-			x: 18.0d
-			y: -2.0d
+			id: "29F7A130E2498D2F"
+			x: 4.0d
+			y: 3.0d
 			dependencies: [
 				"05E5DA4BA483115C"
 			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			size: 1.5d
 			tasks: [
 				{
-					id: "A549512980BE6706"
-					type: "dimension"
-					dimension: "twilightforest:twilight_forest"
+					id: "36AB184A9360BD13"
+					type: "gamestage"
+					stage: "destins:voie"
+					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "EB8C610295329488"
+					id: "18D7D6AE2943B37C"
 					type: "command"
-					command: "/destins xp add {p} 1000"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "0875E72A0FAD21D6"
+					type: "item"
+					item: {
+						count: 16
+						id: "minecraft:experience_bottle"
+					}
+				}
+			]
+		}
+		{
+			id: "20E35EE3FC10D409"
+			x: 2.0d
+			y: 3.0d
+			dependencies: [
+				"29F7A130E2498D2F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:dragon_head"
+			}
+			tasks: [
+				{
+					id: "77A299518993E2FA"
+					type: "gamestage"
+					stage: "destins:cinq_boss"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "142559ACF247559E"
+					type: "command"
+					command: "/destins xp add {p} 2500"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "31EEA273499DD7AD"
+					type: "command"
+					command: "/destins relique hasard {p}"
 					elevate_perms: true
 					silent: true
 				}
 			]
 		}
 		{
-			id: "342D9CCC19CF0D4B"
-			x: 18.0d
-			y: 2.0d
+			id: "3DAABA7B6A6AFEED"
+			x: 0.0d
+			y: 3.0d
 			dependencies: [
-				"05E5DA4BA483115C"
-			]
-			tasks: [
-				{
-					id: "998415385F1F496D"
-					type: "dimension"
-					dimension: "aether:the_aether"
-				}
-			]
-			rewards: [
-				{
-					id: "A44EE763BF615999"
-					type: "command"
-					command: "/destins xp add {p} 1000"
-					elevate_perms: true
-					silent: true
-				}
-			]
-		}
-		{
-			id: "BDAABA7B6A6AFEED"
-			x: 20.0d
-			y: 0.0d
-			dependencies: [
-				"05E5DA4BA483115C"
+				"20E35EE3FC10D409"
 			]
 			shape: "octagon"
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			size: 1.5d
 			tasks: [
 				{
-					id: "B929A9D8B6E9F57F"
-					type: "stage"
+					id: "3929A9D8B6E9F57F"
+					type: "gamestage"
 					stage: "destins:prestige_2"
 					team_stage: false
 				}
 			]
 			rewards: [
 				{
-					id: "F184012F5C40D028"
+					id: "7184012F5C40D028"
 					type: "command"
 					command: "/destins xp add {p} 6000"
 					elevate_perms: true
 					silent: true
 				}
 				{
-					id: "9ED90925E7EDFE99"
+					id: "1ED90925E7EDFE99"
 					type: "command"
 					command: "/destins bonusperso {p} 3 30"
 					elevate_perms: true
 					silent: true
 				}
 				{
-					id: "910B95AC56BA0E43"
+					id: "110B95AC56BA0E43"
 					type: "command"
 					command: "/destins relique hasard {p}"
 					elevate_perms: true
@@ -553,6 +667,124 @@
 						count: 1
 						id: "sophisticatedbackpacks:gold_backpack"
 					}
+				}
+			]
+		}
+		{
+			id: "0913C59C148C11FD"
+			x: 16.0d
+			y: 5.0d
+			dependencies: [
+				"0057AFE0DBE3E215"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:netherrack"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "775DB61067D7A545"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "5737FFF4CA48AB97"
+					type: "item"
+					item: {
+						count: 8
+						id: "minecraft:fire_charge"
+					}
+				}
+			]
+		}
+		{
+			id: "0911C6BDA7C51B04"
+			x: 14.0d
+			y: 5.0d
+			dependencies: [
+				"0913C59C148C11FD"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:end_stone"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "4D23F33D147AB52D"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+			rewards: [
+				{
+					id: "6C1DDFB3EBE28353"
+					type: "item"
+					item: {
+						count: 8
+						id: "minecraft:ender_pearl"
+					}
+				}
+			]
+		}
+		{
+			id: "2E79A943144A8235"
+			x: 4.0d
+			y: 5.0d
+			dependencies: [
+				"05E5DA4BA483115C"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:dark_oak_sapling"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "2549512980BE6706"
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "6B8C610295329488"
+					type: "command"
+					command: "/destins xp add {p} 1000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "342D9CCC19CF0D4B"
+			x: 2.0d
+			y: 5.0d
+			dependencies: [
+				"05E5DA4BA483115C"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "198415385F1F496D"
+					type: "dimension"
+					dimension: "aether:the_aether"
+				}
+			]
+			rewards: [
+				{
+					id: "244EE763BF615999"
+					type: "command"
+					command: "/destins xp add {p} 1000"
+					elevate_perms: true
+					silent: true
 				}
 			]
 		}

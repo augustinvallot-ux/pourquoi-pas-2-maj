@@ -1,0 +1,377 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classe_barde"
+	group: "2216134EFF8D9151"
+	icon: {
+		count: 1
+		id: "minecraft:note_block"
+	}
+	id: "1C1CEAE2A8298F4B"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1C67278458D6964E"
+			x: 0.0d
+			y: 0.0d
+			invisible: true
+			shape: "gear"
+			icon: {
+				count: 1
+				id: "minecraft:note_block"
+			}
+			size: 1.5d
+			tasks: [
+				{
+					id: "79A8318F969CE163"
+					type: "gamestage"
+					stage: "destins:classe_barde"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "3CE13BF55FDEB4E4"
+					type: "command"
+					command: "/destins xp add {p} 100"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4EC51EA6BCAC3D67"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"1C67278458D6964E"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "6EA561886E82ED48"
+					type: "gamestage"
+					stage: "destins:niveau_10"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "11CE6E21834E6D63"
+					type: "command"
+					command: "/destins xp add {p} 300"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "1C3BC08C6D888DB4"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"4EC51EA6BCAC3D67"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "6F0888BF7C3B1FD9"
+					type: "gamestage"
+					stage: "destins:prestige_1"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "30C4D8093E66A8C4"
+					type: "command"
+					command: "/destins xp add {p} 1500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "4D78720CDD69653D"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"1C3BC08C6D888DB4"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "1C2138385620046E"
+					type: "gamestage"
+					stage: "destins:prestige_2"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "619D5A48FF967729"
+					type: "command"
+					command: "/destins xp add {p} 3000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "2418B773556FB5CA"
+			x: 8.0d
+			y: 0.0d
+			dependencies: [
+				"4D78720CDD69653D"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "79824262E7A1EF3C"
+					type: "gamestage"
+					stage: "destins:prestige_3"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "6535FCD694C7492C"
+					type: "command"
+					command: "/destins xp add {p} 5000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "471BACC436227FCC"
+			x: 10.0d
+			y: 0.0d
+			dependencies: [
+				"2418B773556FB5CA"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "2DB0FFCD92CE516D"
+					type: "gamestage"
+					stage: "destins:prestige_4"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7A9EAC9B634932FC"
+					type: "command"
+					command: "/destins xp add {p} 8000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "3BD47386B8292740"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"4EC51EA6BCAC3D67"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "3378091609AA8FA9"
+					type: "gamestage"
+					stage: "destins:voie_fusion"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "569AF373E2D6D686"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "6AC63D22EA66786F"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"4EC51EA6BCAC3D67"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "35F15B53DC1E94C2"
+					type: "gamestage"
+					stage: "destins:voie_deux"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "2C8214FE6E7FACAA"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "0A1C2D10907CCE80"
+			x: 4.0d
+			y: 1.5d
+			dependencies: [
+				"4EC51EA6BCAC3D67"
+			]
+			invisible: true
+			shape: "diamond"
+			icon: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			tasks: [
+				{
+					id: "09D90ABB3619DC9F"
+					type: "gamestage"
+					stage: "destins:voie_seul"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "76CD39FC120DECC8"
+					type: "command"
+					command: "/destins xp add {p} 500"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "45E92F07A452BA9A"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"1C3BC08C6D888DB4"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:note_block"
+			}
+			tasks: [
+				{
+					id: "679B25997282D14C"
+					type: "gamestage"
+					stage: "destins:specialisation_menestrel"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "7E46F1B1AC268846"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "774328A428F57A4B"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"1C3BC08C6D888DB4"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:note_block"
+			}
+			tasks: [
+				{
+					id: "54DFDEFE05AEFDC1"
+					type: "gamestage"
+					stage: "destins:specialisation_skalde"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "685C77B55049E300"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+		{
+			id: "7309AD25CD80AC25"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"1C3BC08C6D888DB4"
+			]
+			invisible: true
+			icon: {
+				count: 1
+				id: "minecraft:note_block"
+			}
+			tasks: [
+				{
+					id: "6414E582AC857014"
+					type: "gamestage"
+					stage: "destins:specialisation_charmeur"
+					team_stage: false
+				}
+			]
+			rewards: [
+				{
+					id: "0447D3B31DC1D9EA"
+					type: "command"
+					command: "/destins xp add {p} 2000"
+					elevate_perms: true
+					silent: true
+				}
+			]
+		}
+	]
+}

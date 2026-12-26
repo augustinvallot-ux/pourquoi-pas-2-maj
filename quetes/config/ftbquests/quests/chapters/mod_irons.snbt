@@ -2,18 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_irons"
-	group: ""
-	id: "9D1495B5A70E9A30"
-	order_index: 3
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "irons_spellbooks:inscription_table"
+	}
+	id: "1D1495B5A70E9A30"
+	order_index: 70
 	quest_links: [ ]
 	quests: [
 		{
-			id: "F291422B01FF887F"
+			id: "7291422B01FF887F"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "irons_spellbooks:inscription_table"
+			}
 			tasks: [
 				{
-					id: "F4AA40DC2433DB96"
+					id: "74AA40DC2433DB96"
 					type: "item"
 					item: {
 						count: 1
@@ -24,7 +32,7 @@
 			]
 			rewards: [
 				{
-					id: "90031015B082FDB7"
+					id: "10031015B082FDB7"
 					type: "command"
 					command: "/destins xp add {p} 200"
 					elevate_perms: true
@@ -37,8 +45,12 @@
 			x: 2.0d
 			y: 0.8d
 			dependencies: [
-				"F291422B01FF887F"
+				"7291422B01FF887F"
 			]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:arcane_essence"
+			}
 			tasks: [
 				{
 					id: "5A1658AB6242CA7A"
@@ -68,6 +80,10 @@
 			dependencies: [
 				"6B6F036728C29151"
 			]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:iron_spell_book"
+			}
 			tasks: [
 				{
 					id: "0EC5640EF926AABE"
@@ -81,7 +97,7 @@
 			]
 			rewards: [
 				{
-					id: "D34DD8FCC5D81CEB"
+					id: "534DD8FCC5D81CEB"
 					type: "command"
 					command: "/destins xp add {p} 500"
 					elevate_perms: true
@@ -90,12 +106,16 @@
 			]
 		}
 		{
-			id: "C79350BE38B00487"
+			id: "479350BE38B00487"
 			x: 6.0d
 			y: 0.8d
 			dependencies: [
 				"009E0BD0CF793E39"
 			]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:arcane_anvil"
+			}
 			tasks: [
 				{
 					id: "00FF77A5AE937C3B"
@@ -109,7 +129,7 @@
 			]
 			rewards: [
 				{
-					id: "AFC4A1EEF68891B4"
+					id: "2FC4A1EEF68891B4"
 					type: "item"
 					item: {
 						count: 1
@@ -119,15 +139,19 @@
 			]
 		}
 		{
-			id: "AFDEDD8133CFFDAF"
+			id: "2FDEDD8133CFFDAF"
 			x: 8.0d
 			y: 0.0d
 			dependencies: [
-				"C79350BE38B00487"
+				"479350BE38B00487"
 			]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:gold_spell_book"
+			}
 			tasks: [
 				{
-					id: "AC3BC81416B05922"
+					id: "2C3BC81416B05922"
 					type: "item"
 					item: {
 						count: 1
@@ -138,7 +162,7 @@
 			]
 			rewards: [
 				{
-					id: "822C2EF2CAF9EA2E"
+					id: "022C2EF2CAF9EA2E"
 					type: "command"
 					command: "/destins xp add {p} 1500"
 					elevate_perms: true

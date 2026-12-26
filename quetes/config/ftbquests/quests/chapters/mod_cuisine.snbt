@@ -2,15 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mod_cuisine"
-	group: ""
-	id: "E14E01DD2B0566E2"
-	order_index: 9
+	group: "4273094694ED1483"
+	icon: {
+		count: 1
+		id: "farmersdelight:cutting_board"
+	}
+	id: "614E01DD2B0566E2"
+	order_index: 75
 	quest_links: [ ]
 	quests: [
 		{
-			id: "DB7BD7F14EF83460"
+			id: "5B7BD7F14EF83460"
 			x: 0.0d
 			y: 0.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
 			tasks: [
 				{
 					id: "5617C8C843D170AF"
@@ -33,12 +41,16 @@
 			]
 		}
 		{
-			id: "C38ECBC8BACF433F"
+			id: "438ECBC8BACF433F"
 			x: 2.0d
 			y: 0.8d
 			dependencies: [
-				"DB7BD7F14EF83460"
+				"5B7BD7F14EF83460"
 			]
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
 			tasks: [
 				{
 					id: "151A4C417A24F635"
@@ -61,12 +73,16 @@
 			]
 		}
 		{
-			id: "D7EA99A9C58EEE08"
+			id: "57EA99A9C58EEE08"
 			x: 4.0d
 			y: 0.0d
 			dependencies: [
-				"C38ECBC8BACF433F"
+				"438ECBC8BACF433F"
 			]
+			icon: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
 			tasks: [
 				{
 					id: "6C1CB4F5CA0DB40C"
@@ -94,8 +110,12 @@
 			x: 6.0d
 			y: 0.8d
 			dependencies: [
-				"D7EA99A9C58EEE08"
+				"57EA99A9C58EEE08"
 			]
+			icon: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
 			tasks: [
 				{
 					id: "465AB57B4CA00510"

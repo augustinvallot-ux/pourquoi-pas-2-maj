@@ -1,0 +1,13 @@
+name = "Nether Wart Blocks to Nether Warts [Fabric/Forge/NeoForge]"
+filename = "netherwartblock-neoforge-1.21.1-8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc5e03f453d1abd5ba7988551752fa206e14696c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8762305
+project-id = 517690
